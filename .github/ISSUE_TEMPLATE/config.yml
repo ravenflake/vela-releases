@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/ravenflake/vela-releases/security/advisories/new
+    about: Report a vulnerability privately. Only the maintainer can see it. Please don't open a public issue for it.
+  - name: Vela manual
+    url: https://github.com/ravenflake/vela-releases#readme
+    about: How to use Vela, where your data lives and how to uninstall it.

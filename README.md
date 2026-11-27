@@ -1,7 +1,159 @@
-# Vela releases
+# Vela
 
-Installers and the auto-update feed for **Vela**, a keyboard-first launcher for Windows.
+Vela is a keyboard-first launcher for Windows. Press a hotkey, type what you want, press Enter.
 
-Download the latest `Vela-Setup-<version>-x64.exe` from [Releases](https://github.com/ravenflake/vela-releases/releases/latest). Installed copies update themselves from this feed.
+**[Download the latest version](https://github.com/ravenflake/vela-releases/releases/latest)** · Windows 11, 64-bit
+(x64) · free during the beta
 
-The installer is not code-signed yet, so Windows SmartScreen may warn on first run (More info → Run anyway).
+## Install
+
+1. Download `Vela-Setup-<version>-x64.exe` from the
+   [releases page](https://github.com/ravenflake/vela-releases/releases/latest).
+2. Run it. Vela installs for your Windows user only, into `%LOCALAPPDATA%\Programs\Vela`, and needs no
+   administrator rights.
+3. The installer isn't code-signed yet, so Windows SmartScreen may warn you. Choose More info → Run anyway.
+
+The Welcome window opens on the first start. It shows the hotkey, a short tour and what the beta includes, and lets
+you choose a theme, Launch at Login, Clipboard History and usage statistics. To open it again, type "Welcome to
+Vela" in the launcher.
+
+## The beta
+
+Vela 0.9 is a beta. Vela Pro isn't for sale yet, and while Vela is in beta its Pro features are free to try. They
+carry a small PRO mark: Vela AI and AI tools. Settings → Beta shows what the beta includes and your Vela AI credits.
+
+## The launcher
+
+- **Open and close:** Alt+Space. Change the hotkey in Settings → General.
+- **Search:** type part of a name. Apps, commands, files, Windows Settings pages and quicklinks all show up, and
+  results you pick often move up.
+- **Run:** Enter runs the selected result.
+- **More actions:** Ctrl+K opens the action panel for the selected result.
+- **Quick keys:** hold Alt to see numbers on the rows, and press Alt+1…9 to open one.
+- **Back:** Esc goes back one step, then clears the search, then hides the launcher.
+- **Ask AI:** type a question and press Tab.
+- **Calculate:** type math, a conversion ("20 usd in eur", "5 km in miles") or a time ("12pm in tokyo"). Enter
+  copies the answer.
+
+To give a command an alias, a hotkey or a place in Favorites, select it and press Ctrl+K.
+
+## Tools
+
+- **Clipboard History** keeps what you copy once you turn it on: text, links, colors, images and files. Pin and
+  rename entries, search the text in images, or paste several entries one after another. History stays on this PC
+  and isn't encrypted. Copies that password managers mark as private are skipped, and so are API keys and tokens
+  that Vela recognizes. Other passwords you copy are recorded, so turn recording off when you need to.
+- **Snippets** expand as you type their keyword in any app. Create one with "Create Snippet".
+- **Quicklinks** open a web page or a folder, with arguments you type in the search bar.
+- **Notes** is a small Markdown notepad. Ctrl+N creates a note, Ctrl+P browses them.
+- **Search Files** uses Windows Search, or Everything when it's running. Ctrl+P filters by type and date.
+- **Window management** moves the front window to halves, thirds, quarters, other displays and more. Assign hotkeys
+  in Settings → Shortcuts.
+- **Script Commands** turn your own scripts into commands. Put them in `%USERPROFILE%\Vela\Scripts`, or choose
+  another folder in Settings → Advanced. A script that refreshes itself stops refreshing after you edit it; run it
+  once to resume.
+
+## AI
+
+Vela AI runs Claude Haiku 5.5 and Claude Sonnet 5.5, hosted by Ferrate, with nothing to set up and no sign-in. During
+the beta, each PC gets 500 credits a month. Credits renew on the 1st of each month and unused credits expire. Longer
+answers, images and web searches use more.
+
+- **Quick AI:** type a question in the launcher and press Tab.
+- **AI Chat:** a window for longer conversations. Type "AI Chat" in the launcher.
+- **AI Commands:** select text in any app, then run a command such as "Fix Spelling and Grammar".
+- **Translate:** translate text you type or select.
+- **AI tools:** with tools on, the AI can search your files, your clipboard history (while Clipboard History is on)
+  and more, without asking each time. Anything that changes your PC asks first. Once an answer has read your data,
+  Vela asks before the AI uses the web again, so your data can't leave your PC through a search without your OK.
+
+Every AI feature in Vela runs on Vela AI, including extensions that ask AI.
+
+**Credits.** Your balance is in Settings → AI, Settings → Beta and AI Chat's model menu, and each answer shows what
+it used. When a request needs more credits than you have left, Vela tells you when they renew. If you send many
+requests in a row, or Vela AI is busy, Vela tells you when to try again.
+
+**When Vela AI can't help.** Claude declines requests that break Anthropic's Usage Policy. Three declined requests
+within 24 hours pause Vela AI on that PC for 24 hours.
+
+**Privacy.** What you send to AI goes through Ferrate's server to Anthropic and isn't stored by Ferrate. Vela AI
+knows this PC only by a device id, not by your name, and uses your IP address only as a salted hash to limit abuse.
+**Delete My Vela AI Data** (Settings → Beta or Settings → AI) deletes this PC's record on Ferrate's server; this
+month's spent credits stay counted until the month ends. Your chats stay on your PC.
+
+## Extensions
+
+Install an extension from a folder or a .zip in Settings → Extensions. Extensions run with your Windows user's
+rights, so install only those you trust.
+
+## Updates
+
+Vela checks for updates shortly after it starts and then every 6 hours. Updates download in the background and
+install when you quit Vela or choose Restart to Update (in the tray menu or Settings → About). To check now,
+open Settings → About → Check for Updates. If an update can't be checked, downloaded or installed, Settings → About says
+why. A download that doesn't match its release is never installed.
+
+To go back to an earlier version, quit Vela, then download and run that version's Setup from the releases page. If
+the newer version changed the data format, the older one won't open it and says so. In that case, while Vela is
+closed, rename the copy Vela made before the update (`vela.db.bak-v<number>`, next to `vela.db`) to `vela.db`.
+
+## Where your data lives
+
+| What | Where |
+|---|---|
+| Settings, clipboard history, notes, snippets, quicklinks, AI chats, passwords and tokens (encrypted), backups, logs, installed extensions | `%APPDATA%\Vela` |
+| Your Script Commands (unless you chose another folder) | `%USERPROFILE%\Vela\Scripts` |
+| Downloaded updates waiting to install | `%LOCALAPPDATA%\vela-updater` |
+| The app | `%LOCALAPPDATA%\Programs\Vela` |
+
+To copy your data, run "Export Data" in the launcher. Clipboard History is included only if you select it. Run
+history is included unless you deselect it; it records commands as you typed them, so their arguments may contain
+passwords. Recognized API keys and tokens are left out. Vela also keeps its last 7 daily database backups in
+`%APPDATA%\Vela\backups`.
+
+## Usage statistics
+
+Usage statistics are off unless you turn them on. While they are on, Vela sends anonymous usage statistics once a
+day: how often each built-in feature was used, AI requests and error
+codes per feature, how many extensions are installed, and the Vela version, Windows build, processor type, language,
+theme and interface style. Never what you type, copy, ask or open, no names or files, and no id that identifies you
+or your PC.
+
+To turn them on or off, use **Share Anonymous Usage Statistics** in Welcome or in Settings → Advanced → Privacy.
+Vela stops at once and deletes the counts it hasn't sent. **Show What's Sent**, in the same place, shows the last
+report exactly as it was sent.
+
+## Uninstall
+
+1. Open Windows Settings → Apps → Installed apps.
+2. Find Vela, choose ⋯ → Uninstall, and confirm.
+3. Vela asks whether to delete your data too. Choose **No** (the default) to keep it, for example to use it again if
+   you reinstall, or **Yes** to delete `%APPDATA%\Vela`.
+
+The uninstaller also removes the app, its Start menu shortcut, the `vela://` link handler, the Launch at Login entry
+and downloaded updates. It doesn't touch your Script Commands folder or files you exported.
+
+To remove your data after uninstalling with No, or after a silent uninstall (`/S`, which always keeps it):
+
+1. Quit Vela if it's still running.
+2. Press Win+R, type `%APPDATA%` and press Enter.
+3. Delete the `Vela` folder.
+
+## Help and feedback
+
+- **Send Feedback** in the launcher opens a new issue on GitHub. Issues are public, so don't include personal data,
+  keys or clipboard contents.
+- **Security problems:** report them privately, not in a public issue. See
+  [SECURITY.md](https://github.com/ravenflake/vela-releases/blob/main/SECURITY.md).
+- **Support and privacy questions:** contact@ferrate.app.
+- **What's new:** the [release notes](https://github.com/ravenflake/vela-releases/releases).
+- **Third-Party Notices:** the licenses of the software Vela includes, in Settings → About.
+
+## Terms and privacy
+
+By installing or using Vela you accept the
+[Terms of Use](https://github.com/ravenflake/vela-releases/blob/main/TERMS.md). The
+[Privacy Policy](https://github.com/ravenflake/vela-releases/blob/main/PRIVACY.md) explains what Vela and Vela AI send
+and keep. You must be 18 or older to use Vela.
+
+Vela is published by Ferrate. © 2026 Ferrate. All rights reserved.

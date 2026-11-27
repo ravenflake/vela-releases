@@ -1,0 +1,62 @@
+name: Bug report
+description: Something in Vela doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Issues here are **public**: leave out personal data, API keys,
+        clipboard contents and file paths you'd rather not share.
+
+        For a security problem, don't open an issue. Report it privately instead (see "Report a security problem"
+        on the previous page).
+  - type: input
+    id: version
+    attributes:
+      label: Vela version
+      description: Settings → About shows it, or run "Copy Vela Version" in the launcher.
+      placeholder: "0.9.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and build
+      description: Press Win+R, type `winver` and press Enter. For example "Windows 11 24H2, build 26100.2314".
+      placeholder: "Windows 11 24H2, build 26100.2314"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, one step per line.
+      placeholder: |
+        1. Open the launcher with Alt+Space
+        2. Type "…"
+        3. Press Enter
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Error messages, and a screenshot if it helps.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: |
+        For example your keyboard layout, display scaling, or the AI feature or extension involved. Logs are in
+        `%APPDATA%\Vela\logs` ("Reveal Logs" in the launcher). Vela removes paths and names from them, but please
+        check them before you attach them.
+    validations:
+      required: false

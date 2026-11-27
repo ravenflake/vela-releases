@@ -1,0 +1,362 @@
+# Vela Privacy Policy
+
+**Effective date:** 27 November 2026
+**Applies to:** Vela 0.9 beta for Windows, and the Vela AI service it uses.
+
+Polska wersja: [Polityka prywatności](https://github.com/ravenflake/vela-releases/blob/main/PRIVACY.pl.md)
+
+## Summary
+
+- **Most of what Vela stores never leaves your PC.** Settings, clipboard history, notes, snippets, quicklinks, AI
+  chats, backups and logs stay on this PC. We can't see them.
+- **There are no accounts.** Vela doesn't ask for your name or email address.
+- **Vela AI sends your requests to Anthropic.** When you use an AI feature, your prompt, your attachments and what AI
+  tools read go through our server to Anthropic, which runs the Claude models. Our server doesn't store prompts or
+  answers.
+- **Our server knows this PC only by a pseudonymous device id**, not by your name, and keeps track of its credits.
+  Your IP address is used only in hashed form, to prevent abuse. You can delete this PC's record with **Delete My
+  Vela AI Data**, and it is deleted automatically after 12 months without Vela AI use.
+- **Anonymous usage statistics are off unless you turn them on.** If you do, Vela sends counts once a day, such as
+  how often you used Clipboard History, with no id and no content. You can turn them on or off in Welcome or in
+  Settings → Advanced → Privacy.
+- **You have rights under the GDPR**, including access, deletion and objection. Write to **contact@ferrate.app**.
+
+## Who we are
+
+Vela is published by **Ferrate**, a software developer based in Poland. Ferrate is a trading name. Ferrate is the
+controller of your personal data. For privacy requests and questions, write to **contact@ferrate.app**. We have not
+appointed a data protection officer.
+
+In this policy, "we" and "us" mean Ferrate. "Vela" means the Vela app for Windows. "Vela AI" means the AI service that
+Vela uses, which we run on Cloudflare and which is powered by Anthropic's Claude models.
+
+## What stays on your PC
+
+Vela stores its data in `%APPDATA%\Vela` on your PC:
+
+- settings and shortcuts;
+- clipboard history, if you turn it on (it is off until you do);
+- notes, snippets and quicklinks;
+- AI chats and their attachments;
+- automatic backups of its database;
+- extensions you install, their settings and their data;
+- log files, from which Vela removes paths, user and PC names, email addresses, keys and long numbers.
+
+This data is not encrypted, except passwords and tokens (such as extension passwords, MCP server credentials and the
+Vela AI device token), which Windows encrypts for your user account. Anyone who can sign in as you on this PC, and any
+program you run, can read the rest. Exports you make are saved where you choose. We don't receive any of this data
+unless you send it to Vela AI.
+
+When you uninstall Vela, you can choose to delete this folder. You can also delete it yourself at any time.
+
+## What leaves your PC
+
+| What | Sent to | When | Purpose and legal basis |
+|---|---|---|---|
+| Vela AI requests: prompts, attachments, tool results, web searches | Our server, then Anthropic | When you use an AI feature | To answer your request (contract, Art. 6(1)(b) GDPR) |
+| Device id, app version, Windows build | Our server | When this PC first uses Vela AI or shows its balance | To give this PC its own credits (contract, Art. 6(1)(b)) |
+| Device token and app version | Our server | With every Vela AI request, and when the balance is shown | To identify this PC's credits and keep Vela AI working with this version (contract, Art. 6(1)(b)) |
+| IP address, used only as a hash | Our server | With every Vela AI request | To prevent abuse of free credits (legitimate interest, Art. 6(1)(f)) |
+| Hashed device ids, declined-request times, blocks and pauses | Our server, our alert emails | When Vela AI is used | To enforce Vela AI's limits and Anthropic's Usage Policy, and to keep the service secure (legitimate interest, Art. 6(1)(f)) |
+| Anonymous usage statistics | Our server (Cloudflare Workers Analytics Engine) | Once a day, only if you turn them on | To learn which features are used and what fails. Counting on your PC and sending the counts need your consent (Art. 5(3) of the ePrivacy Directive 2002/58/EC; in Poland, art. 399 of the Electronic Communications Law). The reports are anonymous, so once we receive them they aren't personal data |
+| Update checks and downloads | GitHub | Shortly after Vela starts, then about every 6 hours | To keep Vela up to date and secure (legitimate interest, Art. 6(1)(f)) |
+| Fixed request for the latest USD-based currency rates (no query parameters), with your IP address and standard request data | ExchangeRate-API | When the launcher loads (normally when Vela starts), unless Vela has rates from the last 6 hours, and when you choose Refresh Currency Rates | To have currency conversions ready at once (legitimate interest, Art. 6(1)(f)) |
+| Fixed USD-based request for current cryptocurrency rates; currency or coin codes and dates for price history | Coinbase, Frankfurter | When you look up a coin or a price history | To answer your request (contract, Art. 6(1)(b)) |
+| Requests for images that extensions show | The website hosting each image, and Google's favicon service | When an extension shows an image or a website's icon | To show the image (legitimate interest, Art. 6(1)(f)) |
+| Whatever an extension or MCP server sends | Its own services | When you use it | Governed by its own terms (see below) |
+
+Vela doesn't collect crash reports. If you write to us, we use your email and message to answer you (legitimate
+interest, Art. 6(1)(f)) and keep them as long as needed for that and to defend legal claims. We disclose data to
+authorities only where the law requires it (legal obligation, Art. 6(1)(c)).
+
+You don't have to provide any of this data. Without the device id and device token, Vela AI can't work; the rest of
+Vela works without it.
+
+**Your right to object.** Where we rely on legitimate interests, you can object at any time on grounds relating to
+your particular situation (Art. 21 GDPR).
+
+**Withdrawing consent.** You can withdraw your consent to usage statistics at any time, as easily as you can give it,
+by turning them off in Settings → Advanced → Privacy. Withdrawal doesn't affect the lawfulness of what was done on the
+basis of your consent before you withdrew it (Art. 7(3) GDPR).
+
+### Vela AI
+
+Vela AI is the only AI in Vela. It powers Quick AI, AI Chat, AI Commands, Translate, AI tools and extensions that ask
+AI. When you use one of these, Vela sends the request to our server at `vela-ai.ferrate.app`, which forwards it to
+Anthropic and streams the answer back.
+
+**A request can contain:**
+
+- what you type, and the earlier messages of the conversation;
+- attachments you add, such as images, files and screenshots;
+- the list of tools the AI may use, and what those tools read. Once you turn AI tools on, or pick tools with "@" for
+  a request, the AI can read without asking each time: it can search your clipboard history (while Clipboard History
+  is on), find files by name and read text files in your user folder, search your snippets and quicklinks, list the
+  titles of your open windows, calculate, and get the date and time. Tools that change something, such as creating a
+  note, copying or opening a link, ask you first, and so do MCP server tools unless the server marks them as
+  read-only or you chose Always Allow for them;
+- what MCP servers you set up return. MCP servers receive what the AI asks of them, under their own terms;
+- web searches and web pages the AI asks for. Anthropic runs these searches and fetches these pages, not your PC, so
+  the websites receive Anthropic's requests, not your IP address.
+
+Send only what you are comfortable having processed by Anthropic. A request contains personal data about you or
+others only if you or the content you share puts it there.
+
+**What our server does with it.** It checks the request, calculates its cost in credits and passes it on. It does not
+store or log prompts, attachments or answers. Its logs hold short event lines, such as one per completed request,
+with a result code, the model, the number of tokens, the credits charged, whether the model declined the request,
+and a shortened hash of the device id. They contain no content and no IP address.
+
+With each request, our server gives Anthropic a pseudonymous id for this PC: a keyed hash of the device id, made with
+a secret only our server holds. It lets Anthropic report misuse by a PC without revealing who you are, and lets us
+block that PC.
+
+**When the model declines.** Claude may decline a request that breaks Anthropic's Usage Policy; Vela then shows "Vela
+AI can't help with that." Our server records the time of each declined request for the PC, never the request
+itself. Three declined requests within 24 hours pause Vela AI on that PC for 24 hours, and we may receive an email
+with the PC's shortened hashed id and when the pause ends.
+
+**What Anthropic does with it.** Anthropic processes requests for us under its
+[Commercial Terms](https://www.anthropic.com/legal/commercial-terms) and
+[Data Processing Addendum](https://www.anthropic.com/legal/data-processing-addendum). Under those terms, as published
+when this policy was written:
+
+- Anthropic may not train its models on what you send through Vela AI or on the answers;
+- under its standard retention, Anthropic deletes API inputs and outputs within 30 days;
+- if Anthropic's automated safety systems flag a request as breaking its
+  [Usage Policy](https://www.anthropic.com/legal/aup), Anthropic may keep that request and its answer for up to
+  2 years, and safety scores for up to 7 years;
+- Anthropic may keep data longer where the law requires it.
+
+Anthropic is responsible for its own processing under those terms and its
+[Privacy Center](https://privacy.claude.com). We don't control it.
+
+### Your device id and credits
+
+There is no sign-in. Vela AI gives credits to each PC, so Vela creates a pseudonymous device id for this PC. It is
+derived from Windows' machine id (MachineGuid) with a one-way function specific to Vela, so it can't be turned back
+into the machine id or matched with ids that other apps derive from it. If the machine id can't be read, Vela uses
+the id it saved earlier, or a random id.
+
+When this PC first uses Vela AI or shows its balance, Vela sends the device id, the app version and the Windows build
+to our server, which replies with a device token. Vela stores the token encrypted on this PC (or only in memory, if
+Windows encryption isn't available) and sends it, with the app version, with every Vela AI request and whenever it
+shows the balance. Our server doesn't store the app version or the Windows build.
+
+Our server stores, for each device:
+
+- the device id, and whether it is registered or blocked;
+- the credits spent each month, and the credits reserved by requests still running;
+- for about a day, the ids of finished requests, so that no request is charged twice;
+- when the PC last used Vela AI, including showing its balance;
+- the times of declined requests, and a pause, if there is one;
+- the two hashed forms of the device id (the one in our logs and the one Anthropic receives), in an index that lets
+  us find the device's record from them, for example to block a PC that Anthropic reports. The index holds no device
+  ids.
+
+**Delete My Vela AI Data** (Settings → Beta, or Settings → AI) deletes this PC's record on our server at once,
+including its usage counters, its declined requests and its entries in the index. Two things remain, so that
+deleting can't be used to get around limits: the amount of credits spent this month, as a single number, until the
+month ends; and a block or a pause, if there is one (a pause until it ends). Your chats on this PC are not affected.
+The next time you use Vela AI, this PC registers again, which counts as a new device toward your network's limits.
+Deleted data can remain in Cloudflare's storage recovery history for up to 30 days.
+
+### Your IP address
+
+Every connection reveals your IP address. Our server uses it only to prevent abuse, for example to limit how many
+new devices one network can register and how many free credits one network can use each month.
+
+Our server never stores your IP address. It stores only a keyed hash of it (an HMAC with a secret key). IPv6
+addresses are grouped by their first half (/64), and everyone sharing an address or a /64 counts as one network. Under
+that hash it keeps the times of new-device registrations for 30 days, a per-minute request counter and the network's
+credit spend for the month. It deletes all of them once they have expired, within about a month of the network's
+last use of Vela AI.
+
+Cloudflare, which hosts our server, processes connection data, including your IP address, to deliver and protect the
+service. We have turned off Cloudflare's request logs for our server.
+
+### Anonymous usage statistics
+
+Usage statistics are **off unless you turn them on** (in Welcome or in Settings → Advanced → Privacy). While they
+are on, Vela sends a small report once a day, to show us which features people use and what goes wrong. It
+contains:
+
+- the app version and update channel;
+- the Windows build, processor architecture and display language;
+- the interface style and theme;
+- how many times each built-in feature was used that day;
+- how many times extension commands were used, as one number for all of them;
+- how many extensions are installed (not which ones);
+- how many AI requests were made from each part of the app;
+- how many times each error code occurred.
+
+It contains no install id, no device id and no content: no searches, clipboard contents, files or prompts. Our
+endpoint doesn't read, hash, store or log your IP address. Each report is stored as separate counts, without a report
+id, and they are kept for three months. Reports for days when Vela couldn't send them are sent later.
+
+Counting on your PC and sending the reports from it need your consent, which you give by turning usage statistics on
+(Art. 5(3) of the ePrivacy Directive; in Poland, art. 399 of the Electronic Communications Law). The reports
+themselves are anonymous, so once we receive them they aren't personal data.
+
+You can turn usage statistics off at any time in **Settings → Advanced → Privacy**. Vela then sends nothing more and
+deletes the counts it hadn't sent. While they are off, Vela doesn't count anything. **Show What's Sent**, in the same place, shows the last report exactly as it was
+sent. Because reports carry no id, we can't link a report to you or delete one person's reports.
+
+### Updates
+
+Vela checks GitHub for a new version shortly after it starts and then about every 6 hours while it runs, and
+downloads it if Download Updates Automatically is on (Settings → About) or when you choose to update. GitHub, Inc.
+receives your IP address and standard request data, under the
+[GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+### Currency and cryptocurrency rates
+
+So that currency conversions answer at once, Vela fetches the latest currency rates from open.er-api.com
+(ExchangeRate-API) when the launcher loads (normally when Vela starts), unless it already has rates from the last 6
+hours, and when you choose Refresh Currency Rates. Vela sends a fixed request for the latest USD-based rates, without
+query parameters; ExchangeRate-API receives your IP address and standard request data.
+
+When you look up a coin or a price history, Vela fetches directly from your PC (current cryptocurrency rates with a
+fixed USD-based request, price history with the currency or coin codes and dates):
+
+- cryptocurrency rates from api.coinbase.com and price history from api.exchange.coinbase.com (Coinbase);
+- currency price history from api.frankfurter.dev (Frankfurter, based on European Central Bank rates).
+
+These requests contain no other data from you. Each provider receives your IP address and standard request data, under
+its own privacy policy. We don't receive any of it.
+
+### Images shown by extensions
+
+Extensions with network permission can show images from any https address. Vela fetches each image from your PC, so
+the website hosting it receives your IP address and standard request data. When an extension shows a website's icon,
+Vela may fetch it from Google's favicon service, which receives the website's domain name (for example
+`example.com`), your IP address and standard request data, under
+[Google's Privacy Policy](https://policies.google.com/privacy).
+
+### Extensions, MCP servers and links
+
+Extensions and MCP servers are made by others, not by us. An extension with network permission, or an MCP server you
+add, can send data to its own services, under their own terms and privacy policies, which we don't control. Review
+them before you install. When an extension asks AI, that request goes through Vela AI as described above.
+
+Links you open from Vela open in your browser, and the websites you visit handle your data under their own policies.
+
+## Who receives data
+
+We don't sell your data or share it for advertising. These providers process data for us as processors, under data
+processing agreements:
+
+| Provider | Purpose | Location |
+|---|---|---|
+| Cloudflare, Inc. | Hosts our server, its storage and usage statistics | Global network; company in the USA |
+| Anthropic (Anthropic Ireland, Limited, and Anthropic, PBC) | Runs the Claude models, web search and web fetch for Vela AI | USA and other countries |
+
+These receive data directly from your PC and process it as independent controllers under their own privacy
+policies: GitHub (updates), ExchangeRate-API, Coinbase and Frankfurter (rates), Google and the websites extensions
+show images from, and the services of extensions and MCP servers you install.
+
+We may also disclose data where the law requires it.
+
+## Transfers outside the EEA
+
+Cloudflare and Anthropic process data in the United States and other countries outside the European Economic Area.
+These transfers are protected by:
+
+- **Anthropic:** the European Commission's Standard Contractual Clauses in Anthropic's Data Processing Addendum;
+- **Cloudflare:** the EU-U.S. Data Privacy Framework, under which Cloudflare is certified, and the Standard
+  Contractual Clauses in Cloudflare's Data Processing Addendum.
+
+You can ask us for a copy of these safeguards at contact@ferrate.app.
+
+## How long we keep data
+
+| Data | Kept |
+|---|---|
+| Prompts, attachments and answers (our server) | Not stored; passed through only |
+| Prompts, attachments and answers (Anthropic) | Up to 30 days; up to 2 years if flagged for a Usage Policy breach |
+| Device record (device id, status, credits, last use, hashed ids) | Until you delete it with Delete My Vela AI Data, or 12 months after this PC last used Vela AI or showed its balance. A block stays until we lift it |
+| This month's spent credits after Delete My Vela AI Data (one number) | Until the end of the month |
+| A device's monthly credit spend | Deleted at the PC's next Vela AI use after the month ends, or with the record |
+| Times of declined requests | Deleted at the PC's next Vela AI use after 24 hours, or with the record; a pause lasts 24 hours |
+| Ids of finished requests | About 1 day |
+| Hashed IP counters | Until they expire, within about a month of the network's last use |
+| Server logs (no content, no IP address) | Up to 7 days, under Cloudflare's log retention |
+| Alert emails to us (amounts spent, error codes, the hashed id of a paused PC) | Up to 90 days |
+| Emails you send us | As long as needed to answer and to defend legal claims |
+| Usage statistics | Three months |
+| Data on your PC | Until you delete it |
+
+## Your rights
+
+Under the GDPR, you have the right to:
+
+- **access** the personal data we hold about you and receive a copy;
+- **rectify** it if it is inaccurate;
+- **erase** it;
+- **restrict** its processing;
+- **object** to processing based on our legitimate interests;
+- **data portability**: to receive the personal data you provided to us in a structured, commonly used and
+  machine-readable format and to transmit it to another controller or, where technically feasible, to have us transmit
+  it directly to that controller, where we process it by automated means on the basis of your consent or a contract
+  (Art. 20).
+
+To exercise them, write to **contact@ferrate.app**. We reply without undue delay and in any case within one month of
+receiving your request. Where needed, taking into account the complexity and number of requests, we may extend this by
+two further months; if we do, we'll tell you, with the reasons, within one month of receiving your request (Art. 12(3)
+GDPR).
+
+**Deleting your data yourself.** Use **Delete My Vela AI Data** on the PC concerned. It proves that it is that PC with
+the PC's device token and deletes its record on our server at once (see "Your device id and credits"). Data on your
+PC is deleted when you delete it in Vela or remove `%APPDATA%\Vela`.
+
+**Identifying you.** There are no accounts, so we can't find your data by name or email address. We can't identify you
+from hashed IP counters, or from a device record until you show which PC it belongs to. Where we can demonstrate that
+we can't identify you in such data, the rights in Art. 15 to 20 GDPR apply if you give us additional information that
+lets us identify you in them (Art. 11(2) GDPR). For this PC's Vela AI device record, the app does this for you: Delete
+My Vela AI Data uses the device token to authenticate the deletion request for that PC's record. For other requests,
+write to us from the PC concerned or tell us how to identify the record, and we may ask you to confirm the request
+from that PC. If we still can't identify your data, we'll tell you where possible. Usage statistics are anonymous and
+carry no id, so we can't find or delete one person's statistics.
+
+We handle requests for data that Anthropic and Cloudflare process for us. For data that GitHub, the rate providers,
+Google and other independent providers hold, contact them directly.
+
+**Complaints.** You can lodge a complaint with a supervisory authority, in particular in the EU member state of your
+habitual residence, your place of work or the place of the alleged infringement (Art. 77 GDPR). In Poland, that is the
+President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych),
+[uodo.gov.pl](https://uodo.gov.pl).
+
+## Automated decisions
+
+We don't make decisions about you based solely on automated processing that produce legal or similarly significant
+effects. Vela AI's automatic limits, such as a network's monthly limit or the 24-hour pause after declined requests,
+only pause free AI use for a time. Blocking a PC is decided by us, not automatically. Write to us if you believe a
+pause or a block was wrong.
+
+## Children
+
+Vela is for adults aged 18 or older. We don't knowingly process data of anyone under 18. If you believe a minor has
+used Vela AI, write to us and we'll delete what we can.
+
+## Security
+
+Our server runs on Cloudflare and is reached over encrypted connections (HTTPS). Its keys are stored as encrypted
+Cloudflare secrets. Device tokens are signed by our server and stored encrypted on your PC. No system is completely
+secure. If a breach occurs, we'll notify the supervisory authority and affected people as the GDPR requires.
+
+## Our responsibility
+
+We are responsible for our processing of your data as described in this policy. What you choose to send to Vela AI,
+extensions, MCP servers or other services is your decision. Independent providers, such as GitHub, the rate
+providers, Google, extension and MCP server authors and websites, are responsible for their own processing, and so
+is Anthropic for processing it does under its own terms.
+
+## Changes to this policy
+
+We may update this policy, for example when Vela adds features, when the beta ends or when the law changes. The date
+at the top shows the current version. We'll announce significant changes in Vela or in the release notes before
+they take effect.
+
+## Contact
+
+Ferrate, Poland · **contact@ferrate.app**
