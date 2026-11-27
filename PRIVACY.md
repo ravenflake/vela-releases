@@ -60,7 +60,7 @@ When you uninstall Vela, you can choose to delete this folder. You can also dele
 | Hashed device ids, declined-request times, blocks and pauses | Our server, our alert emails | When Vela AI is used | To enforce Vela AI's limits and Anthropic's Usage Policy, and to keep the service secure (legitimate interest, Art. 6(1)(f)) |
 | Anonymous usage statistics | Our server (Cloudflare Workers Analytics Engine) | Once a day, only if you turn them on | To learn which features are used and what fails. Counting on your PC and sending the counts need your consent (Art. 5(3) of the ePrivacy Directive 2002/58/EC; in Poland, art. 399 of the Electronic Communications Law). The reports are anonymous, so once we receive them they aren't personal data |
 | Update checks and downloads | GitHub | Shortly after Vela starts, then about every 6 hours | To keep Vela up to date and secure (legitimate interest, Art. 6(1)(f)) |
-| Fixed request for the latest USD-based currency rates (no query parameters), with your IP address and standard request data | ExchangeRate-API | When the launcher loads (normally when Vela starts), unless Vela has rates from the last 6 hours, and when you choose Refresh Currency Rates | To have currency conversions ready at once (legitimate interest, Art. 6(1)(f)) |
+| Fixed request for the latest USD-based currency rates (only the base currency, USD, as a parameter), with your IP address and standard request data | Frankfurter | When the launcher loads (normally when Vela starts), unless Vela has rates from the last 6 hours, and when you choose Refresh Currency Rates | To have currency conversions ready at once (legitimate interest, Art. 6(1)(f)) |
 | Fixed USD-based request for current cryptocurrency rates; currency or coin codes and dates for price history | Coinbase, Frankfurter | When you look up a coin or a price history | To answer your request (contract, Art. 6(1)(b)) |
 | Requests for images that extensions show | The website hosting each image, and Google's favicon service | When an extension shows an image or a website's icon | To show the image (legitimate interest, Art. 6(1)(f)) |
 | Whatever an extension or MCP server sends | Its own services | When you use it | Governed by its own terms (see below) |
@@ -211,10 +211,10 @@ receives your IP address and standard request data, under the
 
 ### Currency and cryptocurrency rates
 
-So that currency conversions answer at once, Vela fetches the latest currency rates from open.er-api.com
-(ExchangeRate-API) when the launcher loads (normally when Vela starts), unless it already has rates from the last 6
-hours, and when you choose Refresh Currency Rates. Vela sends a fixed request for the latest USD-based rates, without
-query parameters; ExchangeRate-API receives your IP address and standard request data.
+So that currency conversions answer at once, Vela fetches the latest currency rates from api.frankfurter.dev
+(Frankfurter) when the launcher loads (normally when Vela starts), unless it already has rates from the last 6 hours,
+and when you choose Refresh Currency Rates. Vela sends a fixed request for the latest USD-based rates, with no other
+parameter; Frankfurter receives your IP address and standard request data.
 
 When you look up a coin or a price history, Vela fetches directly from your PC (current cryptocurrency rates with a
 fixed USD-based request, price history with the currency or coin codes and dates):
@@ -252,7 +252,7 @@ processing agreements:
 | Anthropic (Anthropic Ireland, Limited, and Anthropic, PBC) | Runs the Claude models, web search and web fetch for Vela AI | USA and other countries |
 
 These receive data directly from your PC and process it as independent controllers under their own privacy
-policies: GitHub (updates), ExchangeRate-API, Coinbase and Frankfurter (rates), Google and the websites extensions
+policies: GitHub (updates), Frankfurter and Coinbase (rates), Google and the websites extensions
 show images from, and the services of extensions and MCP servers you install.
 
 We may also disclose data where the law requires it.

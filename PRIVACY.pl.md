@@ -68,7 +68,7 @@ samodzielnie.
 | Skróty identyfikatorów urządzeń, znaczniki czasu odrzuconych zapytań, blokady i wstrzymania | Nasz serwer, wysyłane do nas e-maile z alertami | Podczas korzystania z Vela AI | Egzekwowanie limitów Vela AI i Usage Policy firmy Anthropic oraz zapewnienie bezpieczeństwa usługi (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
 | Anonimowe statystyki użytkowania | Nasz serwer (Cloudflare Workers Analytics Engine) | Raz dziennie, tylko jeżeli je włączysz | Ustalenie, z których funkcji korzystają użytkownicy i co nie działa. Zliczanie na Twoim komputerze i wysyłanie wyników zliczania wymagają Twojej zgody (art. 5 ust. 3 dyrektywy 2002/58/WE o prywatności i łączności elektronicznej; w Polsce art. 399 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej). Raporty są anonimowe, więc po ich otrzymaniu nie stanowią danych osobowych |
 | Sprawdzanie dostępności i pobieranie aktualizacji | GitHub | Wkrótce po uruchomieniu Vela, a następnie mniej więcej co 6 godzin | Zapewnienie aktualności i bezpieczeństwa Vela (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
-| Stałe żądanie pobrania aktualnych kursów walut względem USD (bez parametrów zapytania) wraz z Twoim adresem IP i standardowymi danymi żądania | ExchangeRate-API | Przy wczytaniu launchera (zwykle przy uruchomieniu Vela), chyba że Vela ma kursy z ostatnich 6 godzin, oraz gdy wybierzesz Refresh Currency Rates (Odśwież kursy walut) | Zapewnienie natychmiastowego przeliczania walut (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
+| Stałe żądanie pobrania aktualnych kursów walut względem USD (jedynym parametrem jest waluta bazowa, USD) wraz z Twoim adresem IP i standardowymi danymi żądania | Frankfurter | Przy wczytaniu launchera (zwykle przy uruchomieniu Vela), chyba że Vela ma kursy z ostatnich 6 godzin, oraz gdy wybierzesz Refresh Currency Rates (Odśwież kursy walut) | Zapewnienie natychmiastowego przeliczania walut (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
 | Stałe żądanie aktualnych kursów kryptowalut względem USD; kody walut lub kryptowalut oraz daty przy pobieraniu historii kursów | Coinbase, Frankfurter | Gdy sprawdzasz kryptowalutę lub historię kursu | Udzielenie odpowiedzi na Twoje zapytanie (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
 | Żądania pobrania obrazów wyświetlanych przez rozszerzenia | Strona internetowa, na której znajduje się dany obraz, oraz usługa favicon Google | Gdy rozszerzenie wyświetla obraz lub ikonę strony internetowej | Wyświetlenie obrazu (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
 | Wszelkie dane wysyłane przez rozszerzenie lub serwer MCP | Jego własne usługi | Gdy z niego korzystasz | Na zasadach określonych w jego własnych warunkach (zob. niżej) |
@@ -239,10 +239,10 @@ Statement](https://docs.github.com/en/site-policy/privacy-policies/github-genera
 
 ### Kursy walut i kryptowalut
 
-Aby przeliczanie walut działało natychmiast, Vela pobiera aktualne kursy walut z open.er-api.com (ExchangeRate-API)
+Aby przeliczanie walut działało natychmiast, Vela pobiera aktualne kursy walut z api.frankfurter.dev (Frankfurter)
 przy wczytaniu launchera (zwykle przy uruchomieniu Vela), chyba że ma już kursy z ostatnich 6 godzin, a także gdy
 wybierzesz Refresh Currency Rates (Odśwież kursy walut). Vela wysyła stałe żądanie aktualnych kursów względem USD, bez
-parametrów zapytania; ExchangeRate-API otrzymuje Twój adres IP i standardowe dane żądania.
+innych parametrów; Frankfurter otrzymuje Twój adres IP i standardowe dane żądania.
 
 Gdy sprawdzasz kryptowalutę lub historię kursu, Vela wysyła z Twojego komputera zapytania bezpośrednio do
 następujących dostawców (aktualne kursy kryptowalut – stałym żądaniem względem USD, historię kursów – z kodami walut
@@ -284,7 +284,7 @@ naszym imieniu jako podmioty przetwarzające, na podstawie umów powierzenia prz
 | Anthropic (Anthropic Ireland, Limited oraz Anthropic, PBC) | Obsługa modeli Claude, wyszukiwania w internecie i pobierania stron internetowych dla Vela AI | USA i inne państwa |
 
 Następujące podmioty otrzymują dane bezpośrednio z Twojego komputera i przetwarzają je jako odrębni administratorzy na
-podstawie własnych polityk prywatności: GitHub (aktualizacje), ExchangeRate-API, Coinbase i Frankfurter (kursy),
+podstawie własnych polityk prywatności: GitHub (aktualizacje), Frankfurter i Coinbase (kursy),
 Google i strony internetowe, z których rozszerzenia wyświetlają obrazy, oraz usługi instalowanych przez Ciebie
 rozszerzeń i serwerów MCP.
 
