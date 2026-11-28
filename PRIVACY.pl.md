@@ -1,6 +1,6 @@
 # Polityka prywatności Vela
 
-**Data wejścia w życie:** 27 listopada 2026 r.
+**Data wejścia w życie:** 28 listopada 2026 r.
 **Dotyczy:** Vela 0.9 beta dla systemu Windows oraz usługi Vela AI, z której korzysta aplikacja.
 
 English version: [Privacy Policy](https://github.com/ravenflake/vela-releases/blob/main/PRIVACY.md)
@@ -46,6 +46,7 @@ Vela przechowuje swoje dane w folderze `%APPDATA%\Vela` na Twoim komputerze:
 - czaty AI i ich załączniki;
 - automatyczne kopie zapasowe swojej bazy danych;
 - zainstalowane przez Ciebie rozszerzenia, ich ustawienia i dane;
+- ostatnie prognozy pogody dla zaokrąglonych współrzędnych miejsc, dla których sprawdzano pogodę;
 - pliki logów, z których Vela usuwa ścieżki, nazwy użytkowników i komputerów, adresy e-mail, klucze i długie liczby.
 
 Dane te nie są szyfrowane, z wyjątkiem haseł i tokenów (takich jak hasła rozszerzeń, dane uwierzytelniające serwerów
@@ -64,12 +65,14 @@ samodzielnie.
 | Zapytania do Vela AI: prompty, załączniki, wyniki działania narzędzi, wyszukiwania w internecie | Nasz serwer, a następnie Anthropic | Gdy korzystasz z funkcji AI | Udzielenie odpowiedzi na Twoje zapytanie (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
 | Identyfikator urządzenia, wersja aplikacji, numer kompilacji systemu Windows | Nasz serwer | Gdy ten komputer po raz pierwszy korzysta z Vela AI lub wyświetla swoje saldo | Przyznanie temu komputerowi własnej puli kredytów (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
 | Token urządzenia i wersja aplikacji | Nasz serwer | Przy każdym zapytaniu do Vela AI oraz przy wyświetlaniu salda | Ustalenie, która pula kredytów jest przypisana do tego komputera, i zapewnienie działania Vela AI z tą wersją (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
-| Adres IP, wykorzystywany wyłącznie w postaci skrótu | Nasz serwer | Przy każdym zapytaniu do Vela AI | Zapobieganie nadużyciom bezpłatnych kredytów (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
+| Adres IP, wykorzystywany wyłącznie w postaci skrótu | Nasz serwer | Przy każdym zapytaniu do Vela AI i każdym sprawdzeniu pogody | Zapobieganie nadużyciom bezpłatnych kredytów i usługi pogodowej (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
 | Skróty identyfikatorów urządzeń, znaczniki czasu odrzuconych zapytań, blokady i wstrzymania | Nasz serwer, wysyłane do nas e-maile z alertami | Podczas korzystania z Vela AI | Egzekwowanie limitów Vela AI i Usage Policy firmy Anthropic oraz zapewnienie bezpieczeństwa usługi (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
 | Anonimowe statystyki użytkowania | Nasz serwer (Cloudflare Workers Analytics Engine) | Raz dziennie, tylko jeżeli je włączysz | Ustalenie, z których funkcji korzystają użytkownicy i co nie działa. Zliczanie na Twoim komputerze i wysyłanie wyników zliczania wymagają Twojej zgody (art. 5 ust. 3 dyrektywy 2002/58/WE o prywatności i łączności elektronicznej; w Polsce art. 399 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej). Raporty są anonimowe, więc po ich otrzymaniu nie stanowią danych osobowych |
 | Sprawdzanie dostępności i pobieranie aktualizacji | GitHub | Wkrótce po uruchomieniu Vela, a następnie mniej więcej co 6 godzin | Zapewnienie aktualności i bezpieczeństwa Vela (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
 | Stałe żądanie pobrania aktualnych kursów walut względem USD (jedynym parametrem jest waluta bazowa, USD) wraz z Twoim adresem IP i standardowymi danymi żądania | Frankfurter | Przy wczytaniu launchera (zwykle przy uruchomieniu Vela), chyba że Vela ma kursy z ostatnich 6 godzin, oraz gdy wybierzesz Refresh Currency Rates (Odśwież kursy walut) | Zapewnienie natychmiastowego przeliczania walut (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
 | Stałe żądanie aktualnych kursów kryptowalut względem USD; kody walut lub kryptowalut oraz daty przy pobieraniu historii kursów | Coinbase, Frankfurter | Gdy sprawdzasz kryptowalutę lub historię kursu | Udzielenie odpowiedzi na Twoje zapytanie (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
+| Szerokość i długość geograficzna miejsca, którego pogodę sprawdzasz, zaokrąglone do ok. 1 km, wraz z Twoim adresem IP i standardowymi danymi żądania | Nasz serwer, który pobiera prognozę od MET Norway, przekazując wyłącznie współrzędne | Gdy sprawdzasz pogodę, najwyżej raz dla danego miejsca do czasu aktualizacji prognozy (co najmniej 30 minut w krajach nordyckich, 3 godziny w pozostałych) | Udzielenie odpowiedzi na Twoje zapytanie (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
+| Stałe żądanie bez parametrów o publiczny adres IP widoczny z internetu, wraz z Twoim adresem IP i standardowymi danymi żądania | Cloudflare (1.1.1.1) | Tylko gdy w launcherze pytasz o swój publiczny adres IP („public ip”), nie częściej niż raz na minutę | Udzielenie odpowiedzi na Twoje zapytanie (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
 | Żądania pobrania obrazów wyświetlanych przez rozszerzenia | Strona internetowa, na której znajduje się dany obraz, oraz usługa favicon Google | Gdy rozszerzenie wyświetla obraz lub ikonę strony internetowej | Wyświetlenie obrazu (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
 | Wszelkie dane wysyłane przez rozszerzenie lub serwer MCP | Jego własne usługi | Gdy z niego korzystasz | Na zasadach określonych w jego własnych warunkach (zob. niżej) |
 
@@ -254,6 +257,43 @@ lub kryptowalut oraz datami):
 Zapytania te nie zawierają żadnych innych Twoich danych. Każdy dostawca otrzymuje Twój adres IP i standardowe dane
 żądania, na zasadach określonych we własnej polityce prywatności. My nie otrzymujemy żadnych z tych danych.
 
+### Pogoda
+
+Gdy sprawdzasz pogodę w launcherze („weather”, „paris weather”, „pogoda w Krakowie”), Vela pobiera prognozę z naszego
+serwera. Zapytanie jest wysyłane, gdy przestaniesz pisać, i zawiera wyłącznie szerokość i długość geograficzną
+miejsca, zaokrąglone do dwóch miejsc po przecinku (ok. 1 km). Nasz serwer pobiera prognozę z api.met.no, prowadzonego
+przez Norweski Instytut Meteorologiczny (MET Norway), norweski organ publiczny, i przekazuje MET Norway wyłącznie te
+zaokrąglone współrzędne oraz nazwę Vela, której warunki MET Norway wymagają od każdej aplikacji. MET Norway nigdy nie
+otrzymuje w tych zapytaniach Twojego adresu IP ani żadnych innych informacji o Tobie. (Działania karty **Open Forecast
+in Browser** i **Data from MET Norway** otwierają w przeglądarce strony Yr i MET Norway, jak każdy inny link.)
+
+Nasz serwer przechowuje każdą prognozę w pamięci podręcznej Cloudflare, wyłącznie pod jej zaokrąglonymi
+współrzędnymi, przez maksymalnie dobę, dzięki czemu wszyscy pytający o to samo miejsce otrzymują tę samą kopię do czasu
+aktualizacji prognozy wskazanego przez MET Norway (co najmniej 30 minut w krajach nordyckich i 3 godziny w
+pozostałych, zgodnie z warunkami MET Norway). Serwer nie zapisuje tych zapytań w logach ani nie
+przechowuje Twojego adresu IP. Aby jedna sieć nie mogła przeciążyć usługi, zlicza zapytania o pogodę z danej sieci
+przez minutę pod tym samym skrótem adresu IP z kluczem, którego używa Vela AI (zob. „Twój adres IP”), w mechanizmie
+ograniczania liczby zapytań Cloudflare. Cloudflare, który hostuje nasz serwer, widzi Twój adres IP i zaokrąglone
+współrzędne podczas dostarczania zapytania. Ostatnie prognozy są też przechowywane na Twoim komputerze, aby można było
+pokazać ostatnią z nich bez dostępu do internetu lub gdy nasz serwer jest niedostępny.
+
+Miejsca są wyszukiwane na liście dołączonej do Vela, a godziny wschodu i zachodu słońca są obliczane na Twoim
+komputerze: żadna z tych czynności niczego nie wysyła. Gdy wyszukiwanie nie wskazuje miejsca, Vela używa miasta
+odpowiadającego strefie czasowej Windows albo miejsca wybranego w Settings → Weather (Ustawienia → Pogoda). Vela
+nigdy nie ustala Twojego położenia na podstawie adresu IP ani usług lokalizacji Windows.
+
+### Twój publiczny adres IP
+
+Odpowiedzi o tym komputerze w launcherze (bateria, miejsce na dyskach, czas pracy, Wi-Fi, lokalny adres IP, pamięć,
+procesor, wersja Windows, ekrany) oraz odpowiedzi o datach są obliczane na Twoim komputerze i nigdzie nie są wysyłane.
+Jedynym wyjątkiem jest Twój publiczny adres IP: komputer go nie zna, więc gdy o niego zapytasz (na przykład wpisując
+„public ip”), Vela wysyła jedno stałe żądanie, bez parametrów, plików cookie ani identyfikatorów, na adres
+https://1.1.1.1/cdn-cgi/trace (a gdy nie ma połączenia IPv4 – na adres IPv6 tej samej usługi Cloudflare). Cloudflare,
+Inc. otrzymuje Twój adres IP i standardowe dane żądania i odpowiada adresem, który widzi, oraz kodem kraju; Vela je
+wyświetla i przechowuje w pamięci przez minutę, nie zapisuje ich. Cloudflare przetwarza to żądanie jako odrębny
+administrator na zasadach określonych w [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/). My nie
+otrzymujemy żadnych z tych danych.
+
 ### Obrazy wyświetlane przez rozszerzenia
 
 Rozszerzenia z uprawnieniem dostępu do sieci mogą wyświetlać obrazy z dowolnego adresu https. Każdy obraz jest
@@ -284,7 +324,8 @@ naszym imieniu jako podmioty przetwarzające, na podstawie umów powierzenia prz
 | Anthropic (Anthropic Ireland, Limited oraz Anthropic, PBC) | Obsługa modeli Claude, wyszukiwania w internecie i pobierania stron internetowych dla Vela AI | USA i inne państwa |
 
 Następujące podmioty otrzymują dane bezpośrednio z Twojego komputera i przetwarzają je jako odrębni administratorzy na
-podstawie własnych polityk prywatności: GitHub (aktualizacje), Frankfurter i Coinbase (kursy),
+podstawie własnych polityk prywatności: GitHub (aktualizacje), Frankfurter i Coinbase (kursy), Cloudflare
+(sprawdzanie publicznego adresu IP),
 Google i strony internetowe, z których rozszerzenia wyświetlają obrazy, oraz usługi instalowanych przez Ciebie
 rozszerzeń i serwerów MCP.
 
@@ -314,6 +355,7 @@ Możesz otrzymać kopię dokumentów określających te zabezpieczenia, pisząc 
 | Znaczniki czasu odrzuconych zapytań | Usuwane przy pierwszym skorzystaniu z Vela AI przez ten komputer po upływie 24 godzin lub wraz z rekordem; wstrzymanie trwa 24 godziny |
 | Identyfikatory zakończonych zapytań | Około 1 doby |
 | Liczniki powiązane ze skrótem adresu IP | Do ich wygaśnięcia, w ciągu około miesiąca od ostatniego skorzystania z usługi w danej sieci |
+| Prognozy pogody w pamięci podręcznej (zaokrąglone współrzędne i prognoza, bez informacji o Tobie) | Do 1 doby |
 | Logi serwera (bez treści, bez adresów IP) | Do 7 dni, zgodnie z zasadami przechowywania logów Cloudflare |
 | Wysyłane do nas e-maile z alertami (kwoty wydatków, kody błędów, skrót identyfikatora wstrzymanego komputera) | Do 90 dni |
 | E-maile, które do nas wysyłasz | Tak długo, jak jest to potrzebne do udzielenia odpowiedzi i obrony przed roszczeniami |

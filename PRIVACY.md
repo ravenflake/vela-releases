@@ -1,6 +1,6 @@
 # Vela Privacy Policy
 
-**Effective date:** 27 November 2026
+**Effective date:** 28 November 2026
 **Applies to:** Vela 0.9 beta for Windows, and the Vela AI service it uses.
 
 Polska wersja: [Polityka prywatności](https://github.com/ravenflake/vela-releases/blob/main/PRIVACY.pl.md)
@@ -40,6 +40,7 @@ Vela stores its data in `%APPDATA%\Vela` on your PC:
 - AI chats and their attachments;
 - automatic backups of its database;
 - extensions you install, their settings and their data;
+- recent weather forecasts, for the rounded coordinates of the places you looked up;
 - log files, from which Vela removes paths, user and PC names, email addresses, keys and long numbers.
 
 This data is not encrypted, except passwords and tokens (such as extension passwords, MCP server credentials and the
@@ -56,12 +57,14 @@ When you uninstall Vela, you can choose to delete this folder. You can also dele
 | Vela AI requests: prompts, attachments, tool results, web searches | Our server, then Anthropic | When you use an AI feature | To answer your request (contract, Art. 6(1)(b) GDPR) |
 | Device id, app version, Windows build | Our server | When this PC first uses Vela AI or shows its balance | To give this PC its own credits (contract, Art. 6(1)(b)) |
 | Device token and app version | Our server | With every Vela AI request, and when the balance is shown | To identify this PC's credits and keep Vela AI working with this version (contract, Art. 6(1)(b)) |
-| IP address, used only as a hash | Our server | With every Vela AI request | To prevent abuse of free credits (legitimate interest, Art. 6(1)(f)) |
+| IP address, used only as a hash | Our server | With every Vela AI request and weather lookup | To prevent abuse of free credits and of the weather service (legitimate interest, Art. 6(1)(f)) |
 | Hashed device ids, declined-request times, blocks and pauses | Our server, our alert emails | When Vela AI is used | To enforce Vela AI's limits and Anthropic's Usage Policy, and to keep the service secure (legitimate interest, Art. 6(1)(f)) |
 | Anonymous usage statistics | Our server (Cloudflare Workers Analytics Engine) | Once a day, only if you turn them on | To learn which features are used and what fails. Counting on your PC and sending the counts need your consent (Art. 5(3) of the ePrivacy Directive 2002/58/EC; in Poland, art. 399 of the Electronic Communications Law). The reports are anonymous, so once we receive them they aren't personal data |
 | Update checks and downloads | GitHub | Shortly after Vela starts, then about every 6 hours | To keep Vela up to date and secure (legitimate interest, Art. 6(1)(f)) |
 | Fixed request for the latest USD-based currency rates (only the base currency, USD, as a parameter), with your IP address and standard request data | Frankfurter | When the launcher loads (normally when Vela starts), unless Vela has rates from the last 6 hours, and when you choose Refresh Currency Rates | To have currency conversions ready at once (legitimate interest, Art. 6(1)(f)) |
 | Fixed USD-based request for current cryptocurrency rates; currency or coin codes and dates for price history | Coinbase, Frankfurter | When you look up a coin or a price history | To answer your request (contract, Art. 6(1)(b)) |
+| Latitude and longitude of the place you ask the weather for, rounded to about 1 km, with your IP address and standard request data | Our server, which asks MET Norway for the forecast with the coordinates only | When you look up the weather, at most once per place until the forecast's update time (at least 30 minutes in the Nordic countries, 3 hours elsewhere) | To answer your request (contract, Art. 6(1)(b)) |
+| Fixed request with no parameters for the public IP address as seen from the internet, with your IP address and standard request data | Cloudflare (1.1.1.1) | Only when you ask for your public IP address in the launcher ("public ip"), at most once a minute | To answer your request (contract, Art. 6(1)(b)) |
 | Requests for images that extensions show | The website hosting each image, and Google's favicon service | When an extension shows an image or a website's icon | To show the image (legitimate interest, Art. 6(1)(f)) |
 | Whatever an extension or MCP server sends | Its own services | When you use it | Governed by its own terms (see below) |
 
@@ -225,6 +228,40 @@ fixed USD-based request, price history with the currency or coin codes and dates
 These requests contain no other data from you. Each provider receives your IP address and standard request data, under
 its own privacy policy. We don't receive any of it.
 
+### Weather
+
+When you look up the weather in the launcher ("weather", "paris weather", "will it rain tomorrow"), Vela asks our
+server for the forecast. The request is sent once you stop typing and contains only the place's latitude and
+longitude, rounded to two decimals (about 1 km). Our server gets the forecast from api.met.no, run by the Norwegian
+Meteorological Institute (MET Norway), a public body in Norway, and sends MET Norway only those rounded coordinates and
+Vela's name, which MET Norway's terms ask every app to give. MET Norway never receives your IP address or anything
+else about you with these requests. (The card's **Open Forecast in Browser** and **Data from MET Norway** actions open
+Yr's and MET Norway's websites in your browser, like any other link.)
+
+Our server keeps each forecast in Cloudflare's cache, under its rounded coordinates only, for up to a day, so everyone
+asking for the same place gets the same copy until MET Norway's update time (at least 30 minutes in the Nordic
+countries and 3 hours elsewhere, as MET Norway's terms require). It doesn't log
+these requests or store your IP address. To stop one network from flooding the service, it counts weather requests
+per network for one minute under the same keyed hash of your IP address that Vela AI uses (see "Your IP address"),
+in Cloudflare's rate limiter. Cloudflare, which hosts our server, sees your IP address and the rounded coordinates
+while delivering the request. The most recent forecasts are also kept on your PC, so the last one can be shown when
+you are offline or our server can't be reached.
+
+Places are found in a list included in Vela, and sunrise and sunset are computed on your PC: neither sends anything.
+When a search names no place, Vela uses the city of your Windows time zone, or the place you choose in Settings →
+Weather. Vela never uses your IP address or Windows location services to find where you are.
+
+### Your public IP address
+
+Answers about this PC in the launcher (battery, storage, uptime, Wi-Fi, local IP address, memory, processor, Windows
+version, displays) and date answers are worked out on your PC and are not sent anywhere. The one exception is your
+public IP address: your PC can't know it, so when you ask for it (for example by typing "public ip"), Vela sends one
+fixed request with no parameters, cookies or identifiers to https://1.1.1.1/cdn-cgi/trace (or, without an IPv4
+connection, to Cloudflare's IPv6 address for the same service). Cloudflare, Inc. receives your IP address and standard
+request data and answers with the address it sees and its country code, which Vela shows and keeps in memory for a
+minute; it isn't stored. Cloudflare processes this request as an independent controller under the
+[Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/). We don't receive any of it.
+
 ### Images shown by extensions
 
 Extensions with network permission can show images from any https address. Vela fetches each image from your PC, so
@@ -252,8 +289,8 @@ processing agreements:
 | Anthropic (Anthropic Ireland, Limited, and Anthropic, PBC) | Runs the Claude models, web search and web fetch for Vela AI | USA and other countries |
 
 These receive data directly from your PC and process it as independent controllers under their own privacy
-policies: GitHub (updates), Frankfurter and Coinbase (rates), Google and the websites extensions
-show images from, and the services of extensions and MCP servers you install.
+policies: GitHub (updates), Frankfurter and Coinbase (rates), Cloudflare (the public IP address lookup), Google and the websites extensions show images from, and the services of extensions and MCP servers you
+install.
 
 We may also disclose data where the law requires it.
 
@@ -280,6 +317,7 @@ You can ask us for a copy of these safeguards at contact@ferrate.app.
 | Times of declined requests | Deleted at the PC's next Vela AI use after 24 hours, or with the record; a pause lasts 24 hours |
 | Ids of finished requests | About 1 day |
 | Hashed IP counters | Until they expire, within about a month of the network's last use |
+| Cached weather forecasts (rounded coordinates and the forecast, nothing about you) | Up to 1 day |
 | Server logs (no content, no IP address) | Up to 7 days, under Cloudflare's log retention |
 | Alert emails to us (amounts spent, error codes, the hashed id of a paused PC) | Up to 90 days |
 | Emails you send us | As long as needed to answer and to defend legal claims |
