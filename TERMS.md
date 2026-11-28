@@ -1,6 +1,6 @@
 # Vela Terms of Use
 
-**Effective date:** 27 November 2026
+**Effective date:** 28 November 2026
 **Applies to:** Vela 0.9 beta for Windows, and the Vela AI service it uses.
 
 Polska wersja: [Regulamin](https://github.com/ravenflake/vela-releases/blob/main/TERMS.pl.md)

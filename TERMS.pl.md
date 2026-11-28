@@ -1,6 +1,6 @@
 # Regulamin Vela
 
-**Data wejścia w życie:** 27 listopada 2026 r.
+**Data wejścia w życie:** 28 listopada 2026 r.
 **Dotyczy:** Vela 0.9 beta dla systemu Windows oraz usługi Vela AI, z której korzysta aplikacja.
 
 English version: [Terms of Use](https://github.com/ravenflake/vela-releases/blob/main/TERMS.md)
