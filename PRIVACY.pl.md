@@ -20,8 +20,8 @@ English version: [Privacy Policy](https://github.com/ravenflake/vela-releases/bl
   Data** (Usuń moje dane Vela AI); jest on też usuwany automatycznie po 12 miesiącach bez korzystania z Vela AI.
 - **Anonimowe statystyki użytkowania są wyłączone, dopóki ich nie włączysz.** Jeżeli je włączysz, Vela raz dziennie
   wysyła liczniki, np. ile razy użyto funkcji Clipboard History (historia schowka), bez identyfikatora i bez treści.
-  Możesz je włączyć lub wyłączyć na ekranie Welcome (ekran powitalny) lub w Settings → Advanced → Privacy (Ustawienia
-  → Zaawansowane → Prywatność).
+  Możesz je włączyć lub wyłączyć na ekranie Welcome (ekran powitalny) lub w Settings → Privacy (Ustawienia →
+  Prywatność).
 - **Przysługują Ci prawa wynikające z RODO** (rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 – ogólnego
   rozporządzenia o ochronie danych), w tym prawo dostępu do danych, ich usunięcia i wniesienia sprzeciwu. Napisz na
   adres **contact@ferrate.app**.
@@ -88,7 +88,7 @@ działać; pozostałe funkcje Vela działają bez nich.
 wnieść sprzeciw z przyczyn związanych z Twoją szczególną sytuacją (art. 21 RODO).
 
 **Wycofanie zgody.** Możesz w każdej chwili wycofać zgodę na statystyki użytkowania, równie łatwo, jak możesz jej
-udzielić, wyłączając je w Settings → Advanced → Privacy. Wycofanie zgody nie wpływa na zgodność z prawem działań
+udzielić, wyłączając je w Settings → Privacy. Wycofanie zgody nie wpływa na zgodność z prawem działań
 podjętych na podstawie zgody przed jej wycofaniem (art. 7 ust. 3 RODO).
 
 ### Vela AI
@@ -169,7 +169,7 @@ wyświetleniu salda. Nasz serwer nie przechowuje wersji aplikacji ani numeru kom
 Dla każdego urządzenia nasz serwer przechowuje:
 
 - identyfikator urządzenia oraz informację, czy urządzenie jest zarejestrowane lub zablokowane;
-- kredyty wykorzystane w każdym miesiącu oraz kredyty zarezerwowane przez zapytania, które są jeszcze w toku;
+- kredyty wykorzystane w każdym tygodniu oraz kredyty zarezerwowane przez zapytania, które są jeszcze w toku;
 - przez około dobę – identyfikatory zakończonych zapytań, aby żadne zapytanie nie zostało rozliczone dwukrotnie;
 - informację, kiedy komputer ostatnio korzystał z Vela AI, w tym kiedy ostatnio wyświetlał saldo;
 - znaczniki czasu odrzuconych zapytań oraz ewentualne wstrzymanie;
@@ -180,7 +180,7 @@ Dla każdego urządzenia nasz serwer przechowuje:
 **Delete My Vela AI Data** (Usuń moje dane Vela AI; Settings → Beta lub Settings → AI) natychmiast usuwa rekord tego
 komputera z naszego serwera, w tym liczniki użycia tego komputera, znaczniki czasu odrzuconych zapytań oraz wpisy w
 indeksie. Pozostają dwie informacje, aby usuwania danych nie można było wykorzystać do obchodzenia limitów: liczba
-kredytów wykorzystanych w bieżącym miesiącu, jako pojedyncza liczba, do końca miesiąca; oraz ewentualna blokada lub
+kredytów wykorzystanych w bieżącym tygodniu, jako pojedyncza liczba, do końca tygodnia; oraz ewentualna blokada lub
 ewentualne wstrzymanie (wstrzymanie – do jego zakończenia). Nie ma to wpływu na Twoje czaty na tym komputerze. Gdy
 następnym razem skorzystasz z Vela AI, komputer zarejestruje się ponownie, co jest liczone jako nowe urządzenie w
 ramach limitów Twojej sieci. Usunięte dane mogą pozostawać w historii magazynu Cloudflare umożliwiającej odzyskiwanie
@@ -190,13 +190,13 @@ danych przez maksymalnie 30 dni.
 
 Każde połączenie ujawnia Twój adres IP. Nasz serwer wykorzystuje go wyłącznie w celu zapobiegania nadużyciom, np. aby
 ograniczyć liczbę nowych urządzeń, które może zarejestrować jedna sieć, oraz liczbę bezpłatnych kredytów, które jedna
-sieć może wykorzystać w miesiącu.
+sieć może wykorzystać w tygodniu.
 
 Nasz serwer nigdy nie przechowuje Twojego adresu IP. Przechowuje wyłącznie jego skrót z kluczem (HMAC z tajnym
 kluczem). Adresy IPv6 są grupowane według pierwszej połowy (/64), a wszyscy korzystający z tego samego adresu lub tej
 samej podsieci /64 są traktowani jako jedna sieć. Pod tym skrótem serwer przechowuje przez 30 dni znaczniki czasu
 rejestracji nowych urządzeń, a ponadto licznik zapytań na minutę oraz liczbę kredytów wykorzystanych przez sieć w
-danym miesiącu. Usuwa je wszystkie po ich wygaśnięciu, w ciągu około miesiąca od ostatniego skorzystania z Vela AI w
+danym tygodniu. Usuwa je wszystkie po ich wygaśnięciu, w ciągu około miesiąca od ostatniego skorzystania z Vela AI w
 danej sieci.
 
 Cloudflare, który hostuje nasz serwer, przetwarza dane połączeń, w tym Twój adres IP, w celu dostarczania i ochrony
@@ -226,7 +226,7 @@ Zliczanie na Twoim komputerze i wysyłanie z niego raportów wymagają Twojej zg
 statystyki użytkowania (art. 5 ust. 3 dyrektywy 2002/58/WE; w Polsce art. 399 Prawa komunikacji elektronicznej). Same
 raporty są anonimowe, więc po ich otrzymaniu nie stanowią danych osobowych.
 
-Możesz w każdej chwili wyłączyć statystyki użytkowania w **Settings → Advanced → Privacy**. Vela nie wysyła wtedy już
+Możesz w każdej chwili wyłączyć statystyki użytkowania w **Settings → Privacy**. Vela nie wysyła wtedy już
 niczego i usuwa niewysłane liczniki. Gdy statystyki są wyłączone, Vela niczego nie zlicza. Opcja **Show What's Sent**
 (Pokaż, co jest wysyłane), dostępna w tym samym miejscu, pokazuje ostatni raport dokładnie w takiej postaci, w jakiej
 został wysłany. Ponieważ raporty nie zawierają identyfikatora, nie możemy powiązać raportu z Tobą ani usunąć raportów
@@ -350,8 +350,8 @@ Możesz otrzymać kopię dokumentów określających te zabezpieczenia, pisząc 
 | Prompty, załączniki i odpowiedzi (nasz serwer) | Nie są przechowywane; są jedynie przekazywane dalej |
 | Prompty, załączniki i odpowiedzi (Anthropic) | Do 30 dni; do 2 lat, jeżeli zostaną oznaczone jako naruszające Usage Policy |
 | Rekord urządzenia (identyfikator urządzenia, status, kredyty, ostatnie użycie, skróty identyfikatorów) | Do czasu usunięcia za pomocą Delete My Vela AI Data albo do upływu 12 miesięcy od ostatniego skorzystania z Vela AI lub wyświetlenia salda na tym komputerze. Blokada obowiązuje do czasu jej zniesienia przez nas |
-| Liczba kredytów wykorzystanych w bieżącym miesiącu po użyciu Delete My Vela AI Data (jedna liczba) | Do końca miesiąca |
-| Liczba kredytów wykorzystanych przez urządzenie w miesiącu | Usuwana przy pierwszym skorzystaniu z Vela AI przez ten komputer po zakończeniu miesiąca lub wraz z rekordem |
+| Liczba kredytów wykorzystanych w bieżącym tygodniu po użyciu Delete My Vela AI Data (jedna liczba) | Do końca tygodnia |
+| Liczba kredytów wykorzystanych przez urządzenie w tygodniu | Usuwana przy pierwszym skorzystaniu z Vela AI przez ten komputer po zakończeniu tygodnia lub wraz z rekordem |
 | Znaczniki czasu odrzuconych zapytań | Usuwane przy pierwszym skorzystaniu z Vela AI przez ten komputer po upływie 24 godzin lub wraz z rekordem; wstrzymanie trwa 24 godziny |
 | Identyfikatory zakończonych zapytań | Około 1 doby |
 | Liczniki powiązane ze skrótem adresu IP | Do ich wygaśnięcia, w ciągu około miesiąca od ostatniego skorzystania z usługi w danej sieci |
@@ -408,7 +408,7 @@ Urzędu Ochrony Danych Osobowych (Prezes UODO), [uodo.gov.pl](https://uodo.gov.p
 ## Zautomatyzowane podejmowanie decyzji
 
 Nie podejmujemy wobec Ciebie decyzji, które opierają się wyłącznie na zautomatyzowanym przetwarzaniu i wywołują skutki
-prawne lub w podobny sposób istotnie na Ciebie wpływają. Automatyczne limity Vela AI, takie jak miesięczny limit sieci
+prawne lub w podobny sposób istotnie na Ciebie wpływają. Automatyczne limity Vela AI, takie jak tygodniowy limit sieci
 lub 24-godzinne wstrzymanie po odrzuconych zapytaniach, jedynie czasowo wstrzymują bezpłatne korzystanie z AI. O
 zablokowaniu komputera decydujemy my, a nie system automatyczny. Napisz do nas, jeżeli uważasz, że wstrzymanie lub
 blokada były niezasadne.

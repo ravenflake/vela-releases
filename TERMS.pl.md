@@ -9,7 +9,7 @@ English version: [Terms of Use](https://github.com/ravenflake/vela-releases/blob
 
 - Vela jest bezpłatną wersją beta. Jest udostępniana w stanie, w jakim się znajduje („as is”), bez jakichkolwiek
   gwarancji, i może zostać zmieniona lub zakończona.
-- W okresie beta Vela AI przyznaje każdemu komputerowi 500 bezpłatnych kredytów miesięcznie. Kredyty nie mają wartości
+- W okresie beta Vela AI przyznaje każdemu komputerowi 100 bezpłatnych kredytów tygodniowo. Kredyty nie mają wartości
   pieniężnej, a przyznawana pula i limity mogą ulec zmianie.
 - Odpowiedzi AI mogą być błędne. Sprawdzaj je, zanim się na nich oprzesz, i przestrzegaj Usage Policy (zasad
   korzystania) firmy Anthropic.
@@ -147,16 +147,17 @@ przechowywane.
 
 ### Kredyty
 
-- W okresie beta każdy komputer otrzymuje obecnie 500 bezpłatnych kredytów na miesiąc kalendarzowy (według czasu UTC).
+- W okresie beta każdy komputer otrzymuje obecnie 100 bezpłatnych kredytów na tydzień kalendarzowy (od poniedziałku,
+  według czasu UTC).
   Zapytanie zużywa kredyty odpowiednio do jego rzeczywistego kosztu; dłuższe odpowiedzi, obrazy i wyszukiwania w
   internecie zużywają ich więcej. Za zapytanie, które przerwiesz lub którego wykonania model odmówi, naliczane są
   kredyty zużyte do tego momentu.
-- Niewykorzystane kredyty wygasają z końcem każdego miesiąca.
+- Niewykorzystane kredyty wygasają z końcem każdego tygodnia.
 - Kredyty stanowią bezpłatną pulę użytkowania. Nie mają wartości pieniężnej, nie można ich kupić, sprzedać, przenieść,
   wymienić ani uzyskać ich zwrotu i są przypisane do komputera, a nie do osoby.
 - Limity obowiązują w odniesieniu do każdego komputera, każdej sieci oraz usługi jako całości, a po osiągnięciu
   któregokolwiek z nich Vela AI może być niedostępna.
-- Możemy zmienić miesięczną pulę kredytów i limity z przyczyn wskazanych w pkt 16, ogłaszając to w Vela lub w
+- Możemy zmienić tygodniową pulę kredytów i limity z przyczyn wskazanych w pkt 16, ogłaszając to w Vela lub w
   informacjach o wydaniu. Możemy ze skutkiem natychmiastowym zmniejszyć lub cofnąć kredyty albo wstrzymać działanie
   Vela AI, jeżeli jest to konieczne, aby zapobiec nadużyciom, chronić bezpieczeństwo lub utrzymać Vela AI w granicach
   jej budżetu.

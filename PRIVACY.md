@@ -18,7 +18,7 @@ Polska wersja: [Polityka prywatności](https://github.com/ravenflake/vela-releas
   Vela AI Data**, and it is deleted automatically after 12 months without Vela AI use.
 - **Anonymous usage statistics are off unless you turn them on.** If you do, Vela sends counts once a day, such as
   how often you used Clipboard History, with no id and no content. You can turn them on or off in Welcome or in
-  Settings → Advanced → Privacy.
+  Settings → Privacy.
 - **You have rights under the GDPR**, including access, deletion and objection. Write to **contact@ferrate.app**.
 
 ## Who we are
@@ -79,7 +79,7 @@ Vela works without it.
 your particular situation (Art. 21 GDPR).
 
 **Withdrawing consent.** You can withdraw your consent to usage statistics at any time, as easily as you can give it,
-by turning them off in Settings → Advanced → Privacy. Withdrawal doesn't affect the lawfulness of what was done on the
+by turning them off in Settings → Privacy. Withdrawal doesn't affect the lawfulness of what was done on the
 basis of your consent before you withdrew it (Art. 7(3) GDPR).
 
 ### Vela AI
@@ -149,7 +149,7 @@ shows the balance. Our server doesn't store the app version or the Windows build
 Our server stores, for each device:
 
 - the device id, and whether it is registered or blocked;
-- the credits spent each month, and the credits reserved by requests still running;
+- the credits spent each week, and the credits reserved by requests still running;
 - for about a day, the ids of finished requests, so that no request is charged twice;
 - when the PC last used Vela AI, including showing its balance;
 - the times of declined requests, and a pause, if there is one;
@@ -159,20 +159,20 @@ Our server stores, for each device:
 
 **Delete My Vela AI Data** (Settings → Beta, or Settings → AI) deletes this PC's record on our server at once,
 including its usage counters, its declined requests and its entries in the index. Two things remain, so that
-deleting can't be used to get around limits: the amount of credits spent this month, as a single number, until the
-month ends; and a block or a pause, if there is one (a pause until it ends). Your chats on this PC are not affected.
+deleting can't be used to get around limits: the amount of credits spent this week, as a single number, until the
+week ends; and a block or a pause, if there is one (a pause until it ends). Your chats on this PC are not affected.
 The next time you use Vela AI, this PC registers again, which counts as a new device toward your network's limits.
 Deleted data can remain in Cloudflare's storage recovery history for up to 30 days.
 
 ### Your IP address
 
 Every connection reveals your IP address. Our server uses it only to prevent abuse, for example to limit how many
-new devices one network can register and how many free credits one network can use each month.
+new devices one network can register and how many free credits one network can use each week.
 
 Our server never stores your IP address. It stores only a keyed hash of it (an HMAC with a secret key). IPv6
 addresses are grouped by their first half (/64), and everyone sharing an address or a /64 counts as one network. Under
 that hash it keeps the times of new-device registrations for 30 days, a per-minute request counter and the network's
-credit spend for the month. It deletes all of them once they have expired, within about a month of the network's
+credit spend for the week. It deletes all of them once they have expired, within about a month of the network's
 last use of Vela AI.
 
 Cloudflare, which hosts our server, processes connection data, including your IP address, to deliver and protect the
@@ -180,7 +180,7 @@ service. We have turned off Cloudflare's request logs for our server.
 
 ### Anonymous usage statistics
 
-Usage statistics are **off unless you turn them on** (in Welcome or in Settings → Advanced → Privacy). While they
+Usage statistics are **off unless you turn them on** (in Welcome or in Settings → Privacy). While they
 are on, Vela sends a small report once a day, to show us which features people use and what goes wrong. It
 contains:
 
@@ -201,7 +201,7 @@ Counting on your PC and sending the reports from it need your consent, which you
 (Art. 5(3) of the ePrivacy Directive; in Poland, art. 399 of the Electronic Communications Law). The reports
 themselves are anonymous, so once we receive them they aren't personal data.
 
-You can turn usage statistics off at any time in **Settings → Advanced → Privacy**. Vela then sends nothing more and
+You can turn usage statistics off at any time in **Settings → Privacy**. Vela then sends nothing more and
 deletes the counts it hadn't sent. While they are off, Vela doesn't count anything. **Show What's Sent**, in the same place, shows the last report exactly as it was
 sent. Because reports carry no id, we can't link a report to you or delete one person's reports.
 
@@ -312,8 +312,8 @@ You can ask us for a copy of these safeguards at contact@ferrate.app.
 | Prompts, attachments and answers (our server) | Not stored; passed through only |
 | Prompts, attachments and answers (Anthropic) | Up to 30 days; up to 2 years if flagged for a Usage Policy breach |
 | Device record (device id, status, credits, last use, hashed ids) | Until you delete it with Delete My Vela AI Data, or 12 months after this PC last used Vela AI or showed its balance. A block stays until we lift it |
-| This month's spent credits after Delete My Vela AI Data (one number) | Until the end of the month |
-| A device's monthly credit spend | Deleted at the PC's next Vela AI use after the month ends, or with the record |
+| This week's spent credits after Delete My Vela AI Data (one number) | Until the end of the week |
+| A device's weekly credit spend | Deleted at the PC's next Vela AI use after the week ends, or with the record |
 | Times of declined requests | Deleted at the PC's next Vela AI use after 24 hours, or with the record; a pause lasts 24 hours |
 | Ids of finished requests | About 1 day |
 | Hashed IP counters | Until they expire, within about a month of the network's last use |
@@ -367,7 +367,7 @@ President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych 
 ## Automated decisions
 
 We don't make decisions about you based solely on automated processing that produce legal or similarly significant
-effects. Vela AI's automatic limits, such as a network's monthly limit or the 24-hour pause after declined requests,
+effects. Vela AI's automatic limits, such as a network's weekly limit or the 24-hour pause after declined requests,
 only pause free AI use for a time. Blocking a PC is decided by us, not automatically. Write to us if you believe a
 pause or a block was wrong.
 

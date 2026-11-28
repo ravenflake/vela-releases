@@ -8,7 +8,7 @@ Polska wersja: [Regulamin](https://github.com/ravenflake/vela-releases/blob/main
 ## Summary
 
 - Vela is a free beta. It is provided as is, without warranties, and it can change or end.
-- Vela AI gives each PC 500 free credits a month during the beta. Credits have no cash value, and the allowance and
+- Vela AI gives each PC 100 free credits a week during the beta. Credits have no cash value, and the allowance and
   limits can change.
 - AI answers can be wrong. Check them before you rely on them, and follow Anthropic's Usage Policy.
 - Extensions, MCP servers and scripts are yours to choose and run at your own risk. Keep your own backups.
@@ -122,14 +122,14 @@ kept.
 
 ### Credits
 
-- During the beta, each PC currently gets 500 free credits per calendar month (UTC). A request uses credits according
+- During the beta, each PC currently gets 100 free credits per calendar week (from Monday, UTC). A request uses credits according
   to its actual cost; longer answers, images and web searches use more. A request that you stop, or that the model
   declines, uses the credits it has consumed.
-- Unused credits expire at the end of each month.
+- Unused credits expire at the end of each week.
 - Credits are a free usage allowance. They have no cash value, can't be bought, sold, transferred, exchanged or
   refunded, and belong to a PC, not a person.
 - Limits apply per PC, per network and to the service as a whole, and Vela AI may be unavailable when one is reached.
-- We may change the monthly allowance and the limits for the reasons in section 16, and announce it in Vela or in the
+- We may change the weekly allowance and the limits for the reasons in section 16, and announce it in Vela or in the
   release notes. We may reduce or withdraw credits, or pause Vela AI, immediately where needed to prevent abuse, to
   protect security, or to keep Vela AI within its budget.
 

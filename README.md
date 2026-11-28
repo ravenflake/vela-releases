@@ -70,7 +70,7 @@ To give a command an alias, a hotkey or a place in Favorites, select it and pres
 ## AI
 
 Vela AI runs Claude Haiku 5.5 and Claude Sonnet 5.5, hosted by Ferrate, with nothing to set up and no sign-in. During
-the beta, each PC gets 500 credits a month. Credits renew on the 1st of each month and unused credits expire. Longer
+the beta, each PC gets 100 credits a week. Credits renew every Monday (00:00 UTC) and unused credits expire. Longer
 answers, images and web searches use more.
 
 - **Quick AI:** type a question in the launcher and press Tab.
@@ -93,7 +93,7 @@ within 24 hours pause Vela AI on that PC for 24 hours.
 **Privacy.** What you send to AI goes through Ferrate's server to Anthropic and isn't stored by Ferrate. Vela AI
 knows this PC only by a device id, not by your name, and uses your IP address only as a salted hash to limit abuse.
 **Delete My Vela AI Data** (Settings → Beta or Settings → AI) deletes this PC's record on Ferrate's server; this
-month's spent credits stay counted until the month ends. Your chats stay on your PC.
+week's spent credits stay counted until the week ends. Your chats stay on your PC.
 
 ## Extensions
 
@@ -133,7 +133,7 @@ codes per feature, how many extensions are installed, and the Vela version, Wind
 theme and interface style. Never what you type, copy, ask or open, no names or files, and no id that identifies you
 or your PC.
 
-To turn them on or off, use **Share Anonymous Usage Statistics** in Welcome or in Settings → Advanced → Privacy.
+To turn them on or off, use **Share Anonymous Usage Statistics** in Welcome or in Settings → Privacy.
 Vela stops at once and deletes the counts it hasn't sent. **Show What's Sent**, in the same place, shows the last
 report exactly as it was sent.
 
