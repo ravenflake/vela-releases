@@ -34,6 +34,13 @@ carry a small PRO mark: Vela AI and AI tools. Settings → Beta shows what the b
 - **Ask AI:** type a question and press Tab.
 - **Calculate:** type math, a conversion ("20 usd in eur", "5 km in miles") or a time ("12pm in tokyo"). Enter
   copies the answer.
+- **Instant answers:** dates ("days until christmas", "what day is 3 march 2027", "week number"), this PC ("battery",
+  "disk space", "my wifi", "ip", "ram") and the weather ("weather", "paris weather", "will it rain tomorrow",
+  "sunset") answer as you type. With an answer on screen, Tab keeps it instead of asking AI. Only the weather and
+  "public ip" use the internet: forecasts come from MET Norway through Ferrate's server, and your public IP address
+  from Cloudflare. Set your place and units in Settings → Weather.
+- **Tips:** short tips show where they help, such as a hotkey for a command you open often. Press Tab to use one, or
+  turn them off in Settings → Launcher → Show Tips. After an update, What's New lists what's worth trying.
 
 To give a command an alias, a hotkey or a place in Favorites, select it and press Ctrl+K.
 
@@ -49,6 +56,13 @@ To give a command an alias, a hotkey or a place in Favorites, select it and pres
 - **Search Files** uses Windows Search, or Everything when it's running. Ctrl+P filters by type and date.
 - **Window management** moves the front window to halves, thirds, quarters, other displays and more. Assign hotkeys
   in Settings → Shortcuts.
+- **Timers and reminders** start from the search bar: type "timer 10 min", "pasta timer 9 min" or "remind me at
+  15:00 to call mum" and press Enter. Press the Vela hotkey within 4 seconds to undo it. Times follow Windows' clock
+  format, and a time that has already passed today means tomorrow (the card says so). When one ends, Windows shows a
+  notification with Snooze. Timers ring with an alarm until you answer and reminders chime once; Settings → Timers
+  changes either sound (or turns it off) and how long Snooze waits. "Timers" lists what's running, where you can
+  pause, add a minute or cancel, and "Stopwatch" times laps. They keep running when the launcher closes and
+  after Vela restarts; one that ended while Vela wasn't running tells you when it ended. Nothing leaves your PC.
 - **Script Commands** turn your own scripts into commands. Put them in `%USERPROFILE%\Vela\Scripts`, or choose
   another folder in Settings → Advanced. A script that refreshes itself stops refreshing after you edit it; run it
   once to resume.
