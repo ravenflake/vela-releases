@@ -15,7 +15,7 @@ body:
     attributes:
       label: Vela version
       description: Settings → About shows it, or run "Copy Vela Version" in the launcher.
-      placeholder: "0.9.0"
+      placeholder: "0.9.3"
     validations:
       required: true
   - type: input

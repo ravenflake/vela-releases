@@ -1,0 +1,23 @@
+name: Idea or feedback
+description: Something Vela could do, or do better.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues here are **public**: leave out personal data, keys and anything you copied that you'd rather not share.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What you'd like Vela to do, and what it would help you with.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Vela version (optional)
+      description: Settings → About shows it.
+      placeholder: "0.9.3"
+    validations:
+      required: false

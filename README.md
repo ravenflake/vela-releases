@@ -5,13 +5,37 @@ Vela is a keyboard-first launcher for Windows. Press a hotkey, type what you wan
 **[Download the latest version](https://github.com/ravenflake/vela-releases/releases/latest)** · Windows 11, 64-bit
 (x64) · free during the beta
 
+![The Vela launcher: one search bar for apps, commands, files and AI](screenshots/launcher-root.png)
+
+| | |
+|---|---|
+| ![Clipboard History with a pinned color and its details](screenshots/clipboard-history.png) | ![Quick AI answering a PowerShell question](screenshots/quick-ai.png) |
+| **Clipboard History**: everything you copy, a keystroke away | **Quick AI**: type a question and press Tab |
+| ![Snippets with a date placeholder](screenshots/snippets.png) | ![Settings, General page](screenshots/settings.png) |
+| **Snippets** expand as you type | **Settings**: search finds every setting |
+
 ## Install
 
-1. Download `Vela-Setup-<version>-x64.exe` from the
-   [releases page](https://github.com/ravenflake/vela-releases/releases/latest).
-2. Run it. Vela installs for your Windows user only, into `%LOCALAPPDATA%\Programs\Vela`, and needs no
-   administrator rights.
-3. The installer isn't code-signed yet, so Windows SmartScreen may warn you. Choose More info → Run anyway.
+1. On the [latest release](https://github.com/ravenflake/vela-releases/releases/latest), under **Assets**, download
+   `Vela-Setup-<version>-x64.exe` (about 150 MB). The `.blockmap` and `latest.yml` files are for updates; you don't
+   need them.
+2. If Edge says the file isn't commonly downloaded, point at the download, choose **⋯** → **Keep**, then
+   **Show more** → **Keep anyway**. New releases are downloaded by few people at first, so Edge doesn't know them yet.
+3. Run it. It isn't code-signed yet, so Windows SmartScreen may say "Windows protected your PC" and show "Unknown
+   publisher". Choose **More info** → **Run anyway**.
+4. Vela installs for your Windows user only, into `%LOCALAPPDATA%\Programs\Vela`, and needs no administrator rights.
+
+If Smart App Control is on, Windows blocks unsigned apps without offering Run anyway, so Vela can't run on that PC
+until it's code-signed.
+
+**Check your download (optional).** Each release ends its notes with the installer's SHA-256. To compare, run this
+in PowerShell (change `~\Downloads` if you saved it somewhere else):
+
+```powershell
+Get-FileHash ~\Downloads\Vela-Setup-*-x64.exe
+```
+
+The `Hash` it prints must match the release's SHA-256. If it doesn't, delete the file and download it again.
 
 The Welcome window opens on the first start. It shows the hotkey, a short tour and what the beta includes, and lets
 you choose a theme, Launch at Login, Clipboard History and usage statistics. To open it again, type "Welcome to

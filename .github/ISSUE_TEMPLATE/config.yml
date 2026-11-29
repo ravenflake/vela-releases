@@ -6,3 +6,6 @@ contact_links:
   - name: Vela manual
     url: https://github.com/ravenflake/vela-releases#readme
     about: How to use Vela, where your data lives and how to uninstall it.
+  - name: No GitHub account?
+    url: https://github.com/ravenflake/vela-releases#readme
+    about: Write to contact@ferrate.app with a bug, an idea or a question.
