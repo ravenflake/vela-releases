@@ -1,6 +1,6 @@
 # Polityka prywatności Vela
 
-**Data wejścia w życie:** 28 listopada 2026 r.
+**Data wejścia w życie:** 29 listopada 2026 r.
 **Dotyczy:** Vela 0.9 beta dla systemu Windows oraz usługi Vela AI, z której korzysta aplikacja.
 
 English version: [Privacy Policy](https://github.com/ravenflake/vela-releases/blob/main/PRIVACY.md)
@@ -20,8 +20,8 @@ English version: [Privacy Policy](https://github.com/ravenflake/vela-releases/bl
   Data** (Usuń moje dane Vela AI); jest on też usuwany automatycznie po 12 miesiącach bez korzystania z Vela AI.
 - **Anonimowe statystyki użytkowania są wyłączone, dopóki ich nie włączysz.** Jeżeli je włączysz, Vela raz dziennie
   wysyła liczniki, np. ile razy użyto funkcji Clipboard History (historia schowka), bez identyfikatora i bez treści.
-  Możesz je włączyć lub wyłączyć na ekranie Welcome (ekran powitalny) lub w Settings → Privacy (Ustawienia →
-  Prywatność).
+  Vela pyta o nie na ekranie Welcome (ekran powitalny) i, jeżeli nie udzielisz odpowiedzi, jeszcze raz po kilku dniach
+  korzystania. W każdej chwili możesz je włączyć lub wyłączyć w Settings → Privacy (Ustawienia → Prywatność).
 - **Przysługują Ci prawa wynikające z RODO** (rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 – ogólnego
   rozporządzenia o ochronie danych), w tym prawo dostępu do danych, ich usunięcia i wniesienia sprzeciwu. Napisz na
   adres **contact@ferrate.app**.
@@ -67,7 +67,7 @@ samodzielnie.
 | Token urządzenia i wersja aplikacji | Nasz serwer | Przy każdym zapytaniu do Vela AI oraz przy wyświetlaniu salda | Ustalenie, która pula kredytów jest przypisana do tego komputera, i zapewnienie działania Vela AI z tą wersją (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
 | Adres IP, wykorzystywany wyłącznie w postaci skrótu | Nasz serwer | Przy każdym zapytaniu do Vela AI i każdym sprawdzeniu pogody | Zapobieganie nadużyciom bezpłatnych kredytów i usługi pogodowej (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
 | Skróty identyfikatorów urządzeń, znaczniki czasu odrzuconych zapytań, blokady i wstrzymania | Nasz serwer, wysyłane do nas e-maile z alertami | Podczas korzystania z Vela AI | Egzekwowanie limitów Vela AI i Usage Policy firmy Anthropic oraz zapewnienie bezpieczeństwa usługi (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
-| Anonimowe statystyki użytkowania | Nasz serwer (Cloudflare Workers Analytics Engine) | Raz dziennie, tylko jeżeli je włączysz | Ustalenie, z których funkcji korzystają użytkownicy i co nie działa. Zliczanie na Twoim komputerze i wysyłanie wyników zliczania wymagają Twojej zgody (art. 5 ust. 3 dyrektywy 2002/58/WE o prywatności i łączności elektronicznej; w Polsce art. 399 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej). Raporty są anonimowe, więc po ich otrzymaniu nie stanowią danych osobowych |
+| Anonimowe statystyki użytkowania | Nasz serwer (Cloudflare Workers Analytics Engine) | Raz dziennie, tylko jeżeli je włączysz | Ustalenie, z których funkcji korzystają użytkownicy, czy nadal korzystają z Vela i co nie działa. Zliczanie na Twoim komputerze i wysyłanie wyników zliczania wymagają Twojej zgody (art. 5 ust. 3 dyrektywy 2002/58/WE o prywatności i łączności elektronicznej; w Polsce art. 399 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej). Raporty są anonimowe, więc po ich otrzymaniu nie stanowią danych osobowych |
 | Sprawdzanie dostępności i pobieranie aktualizacji | GitHub | Wkrótce po uruchomieniu Vela, a następnie mniej więcej co 6 godzin | Zapewnienie aktualności i bezpieczeństwa Vela (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
 | Stałe żądanie pobrania aktualnych kursów walut względem USD (jedynym parametrem jest waluta bazowa, USD) wraz z Twoim adresem IP i standardowymi danymi żądania | Frankfurter | Przy wczytaniu launchera (zwykle przy uruchomieniu Vela), chyba że Vela ma kursy z ostatnich 6 godzin, oraz gdy wybierzesz Refresh Currency Rates (Odśwież kursy walut) | Zapewnienie natychmiastowego przeliczania walut (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
 | Stałe żądanie aktualnych kursów kryptowalut względem USD; kody walut lub kryptowalut oraz daty przy pobieraniu historii kursów | Coinbase, Frankfurter | Gdy sprawdzasz kryptowalutę lub historię kursu | Udzielenie odpowiedzi na Twoje zapytanie (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
@@ -177,6 +177,14 @@ Dla każdego urządzenia nasz serwer przechowuje:
   indeksie, który pozwala nam na ich podstawie odnaleźć rekord urządzenia, np. aby zablokować komputer zgłoszony przez
   Anthropic. Indeks nie zawiera identyfikatorów urządzeń.
 
+Na podstawie tych rekordów nasz serwer tworzy też dwa rodzaje liczników bez żadnego identyfikatora: ile urządzeń
+zarejestrowało się każdego dnia oraz ile urządzeń wykorzystało w danym tygodniu jakiekolwiek kredyty i przekroczyło 10%,
+25%, 50%, 75%, 90% i 100% swoich tygodniowych kredytów. Każdy licznik zawiera wyłącznie dzień lub tydzień, próg oraz
+obowiązującą wówczas tygodniową liczbę kredytów, nigdy identyfikator urządzenia, skrót ani kwotę wydaną przez
+urządzenie, więc nie można go powiązać z komputerem. Wykorzystujemy je do ustalania uczciwych limitów kredytów (prawnie
+uzasadniony interes, art. 6 ust. 1 lit. f). Liczniki te powstają niezależnie od tego, czy statystyki użytkowania są
+włączone, ponieważ korzystają wyłącznie z danych, które nasz serwer już ma, i są przechowywane przez trzy miesiące.
+
 **Delete My Vela AI Data** (Usuń moje dane Vela AI; Settings → Beta lub Settings → AI) natychmiast usuwa rekord tego
 komputera z naszego serwera, w tym liczniki użycia tego komputera, znaczniki czasu odrzuconych zapytań oraz wpisy w
 indeksie. Pozostają dwie informacje, aby usuwania danych nie można było wykorzystać do obchodzenia limitów: liczba
@@ -204,23 +212,35 @@ usługi. Wyłączyliśmy logi żądań Cloudflare dla naszego serwera.
 
 ### Anonimowe statystyki użytkowania
 
-Statystyki użytkowania są **wyłączone, dopóki ich nie włączysz** (na ekranie Welcome lub w Settings → Advanced →
-Privacy). Gdy są włączone, Vela raz dziennie wysyła krótki raport, który pokazuje nam, z jakich funkcji korzystają
-użytkownicy i co nie działa. Raport zawiera:
+Statystyki użytkowania są **wyłączone, dopóki ich nie włączysz**: na ekranie Welcome, w Settings → Privacy lub gdy
+Vela zapyta o nie jeden raz w launcherze po kilku dniach korzystania, jeżeli nie odpowiedziano na ekranie Welcome
+(zignorowanie tego pytania pozostawia je wyłączone). Gdy są włączone, Vela raz dziennie wysyła krótki raport, który pokazuje nam, z jakich funkcji korzystają
+użytkownicy, czy nadal korzystają z Vela i co nie działa. Raport zawiera:
 
 - wersję aplikacji i kanał aktualizacji;
 - numer kompilacji systemu Windows, architekturę procesora i język wyświetlania;
 - styl interfejsu i motyw;
+- przybliżony czas od pierwszego uruchomienia Vela na tym komputerze, w przedziałach (np. „od 7 do 13 dni”);
+- w dniu, w którym korzystasz z Vela: informację, czy był to pierwszy dzień korzystania na tym komputerze w danym
+  tygodniu i w danym miesiącu, oraz w ilu z ostatnich 7 dni Vela była używana;
 - liczbę użyć każdej wbudowanej funkcji w danym dniu;
 - liczbę użyć poleceń rozszerzeń, jako jedną łączną liczbę dla wszystkich;
 - liczbę zainstalowanych rozszerzeń (bez wskazania, których);
+- liczbę otwarć launchera; rodzaj wybranego wyniku, np. aplikacja, polecenie lub wynik kalkulatora (nigdy który);
+  sposób uruchomienia (z launchera, aliasem, skrótem klawiszowym lub odnośnikiem); oraz liczbę zamknięć launchera bez
+  wybrania czegokolwiek, według tego, co pokazywał (nic nie wpisano, odpowiedź, wyniki lub brak wyników);
 - liczbę zapytań do AI wysłanych z każdej części aplikacji;
 - liczbę wystąpień każdego kodu błędu.
 
 Raport nie zawiera identyfikatora instalacji, identyfikatora urządzenia ani żadnych treści: wyszukiwań, zawartości
-schowka, plików ani promptów. Nasz punkt końcowy (endpoint) nie odczytuje Twojego adresu IP, nie tworzy jego skrótu,
-nie przechowuje go ani nie zapisuje w logach. Każdy raport jest przechowywany jako oddzielne liczniki, bez
-identyfikatora raportu, przez trzy miesiące. Raporty za dni, w których Vela nie mogła ich wysłać, są wysyłane później.
+schowka, plików ani promptów, ani nazw aplikacji, plików czy czegokolwiek innego, co wybierasz. Aby rozpoznać pierwszy
+dzień korzystania i policzyć dni, Vela przechowuje na tym komputerze tydzień i miesiąc ostatniego dnia korzystania oraz
+dni korzystania z ostatniego tygodnia; są one usuwane razem z licznikami, gdy wyłączysz statystyki użytkowania. Nasz
+punkt końcowy (endpoint) nie odczytuje Twojego adresu IP, nie tworzy jego skrótu, nie przechowuje go ani nie zapisuje w
+logach. Każdy raport jest przechowywany jako oddzielne wiersze, bez identyfikatora raportu: jeden z danymi o aplikacji i
+komputerze oraz po jednym dla każdego licznika lub informacji o dniu, zawierający wyłącznie tę informację, dzień, wersję
+aplikacji i kanał aktualizacji, więc wierszy nie można z powrotem połączyć w raport jednego komputera. Są one
+przechowywane przez trzy miesiące. Raporty za dni, w których Vela nie mogła ich wysłać, są wysyłane później.
 
 Zliczanie na Twoim komputerze i wysyłanie z niego raportów wymagają Twojej zgody, której udzielasz, włączając
 statystyki użytkowania (art. 5 ust. 3 dyrektywy 2002/58/WE; w Polsce art. 399 Prawa komunikacji elektronicznej). Same
@@ -359,7 +379,7 @@ Możesz otrzymać kopię dokumentów określających te zabezpieczenia, pisząc 
 | Logi serwera (bez treści, bez adresów IP) | Do 7 dni, zgodnie z zasadami przechowywania logów Cloudflare |
 | Wysyłane do nas e-maile z alertami (kwoty wydatków, kody błędów, skrót identyfikatora wstrzymanego komputera) | Do 90 dni |
 | E-maile, które do nas wysyłasz | Tak długo, jak jest to potrzebne do udzielenia odpowiedzi i obrony przed roszczeniami |
-| Statystyki użytkowania | Trzy miesiące |
+| Statystyki użytkowania oraz liczniki rejestracji i tygodniowego wykorzystania kredytów tworzone przez nasz serwer | Trzy miesiące |
 | Dane na Twoim komputerze | Do czasu ich usunięcia przez Ciebie |
 
 ## Twoje prawa

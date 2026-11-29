@@ -1,6 +1,6 @@
 # Vela Privacy Policy
 
-**Effective date:** 28 November 2026
+**Effective date:** 29 November 2026
 **Applies to:** Vela 0.9 beta for Windows, and the Vela AI service it uses.
 
 Polska wersja: [Polityka prywatności](https://github.com/ravenflake/vela-releases/blob/main/PRIVACY.pl.md)
@@ -17,8 +17,8 @@ Polska wersja: [Polityka prywatności](https://github.com/ravenflake/vela-releas
   Your IP address is used only in hashed form, to prevent abuse. You can delete this PC's record with **Delete My
   Vela AI Data**, and it is deleted automatically after 12 months without Vela AI use.
 - **Anonymous usage statistics are off unless you turn them on.** If you do, Vela sends counts once a day, such as
-  how often you used Clipboard History, with no id and no content. You can turn them on or off in Welcome or in
-  Settings → Privacy.
+  how often you used Clipboard History, with no id and no content. Vela asks in Welcome and, if you haven't answered,
+  once more after a few days of use. You can turn them on or off at any time in Settings → Privacy.
 - **You have rights under the GDPR**, including access, deletion and objection. Write to **contact@ferrate.app**.
 
 ## Who we are
@@ -59,7 +59,7 @@ When you uninstall Vela, you can choose to delete this folder. You can also dele
 | Device token and app version | Our server | With every Vela AI request, and when the balance is shown | To identify this PC's credits and keep Vela AI working with this version (contract, Art. 6(1)(b)) |
 | IP address, used only as a hash | Our server | With every Vela AI request and weather lookup | To prevent abuse of free credits and of the weather service (legitimate interest, Art. 6(1)(f)) |
 | Hashed device ids, declined-request times, blocks and pauses | Our server, our alert emails | When Vela AI is used | To enforce Vela AI's limits and Anthropic's Usage Policy, and to keep the service secure (legitimate interest, Art. 6(1)(f)) |
-| Anonymous usage statistics | Our server (Cloudflare Workers Analytics Engine) | Once a day, only if you turn them on | To learn which features are used and what fails. Counting on your PC and sending the counts need your consent (Art. 5(3) of the ePrivacy Directive 2002/58/EC; in Poland, art. 399 of the Electronic Communications Law). The reports are anonymous, so once we receive them they aren't personal data |
+| Anonymous usage statistics | Our server (Cloudflare Workers Analytics Engine) | Once a day, only if you turn them on | To learn which features are used, whether people keep using Vela, and what fails. Counting on your PC and sending the counts need your consent (Art. 5(3) of the ePrivacy Directive 2002/58/EC; in Poland, art. 399 of the Electronic Communications Law). The reports are anonymous, so once we receive them they aren't personal data |
 | Update checks and downloads | GitHub | Shortly after Vela starts, then about every 6 hours | To keep Vela up to date and secure (legitimate interest, Art. 6(1)(f)) |
 | Fixed request for the latest USD-based currency rates (only the base currency, USD, as a parameter), with your IP address and standard request data | Frankfurter | When the launcher loads (normally when Vela starts), unless Vela has rates from the last 6 hours, and when you choose Refresh Currency Rates | To have currency conversions ready at once (legitimate interest, Art. 6(1)(f)) |
 | Fixed USD-based request for current cryptocurrency rates; currency or coin codes and dates for price history | Coinbase, Frankfurter | When you look up a coin or a price history | To answer your request (contract, Art. 6(1)(b)) |
@@ -157,6 +157,13 @@ Our server stores, for each device:
   us find the device's record from them, for example to block a PC that Anthropic reports. The index holds no device
   ids.
 
+From these records our server also makes two kinds of counts without any id: how many devices registered each day, and
+how many devices spent anything in a week and passed 10%, 25%, 50%, 75%, 90% and 100% of their weekly credits. Each
+count holds only the day or the week, the step and the weekly credits at the time, never a device id, a hash or what a
+device spent, so it can't be linked to a PC. We use them to set fair credit limits (legitimate interest, Art. 6(1)(f)).
+They are made whether or not usage statistics are on, because they use only what our server already has, and they are
+kept for three months.
+
 **Delete My Vela AI Data** (Settings → Beta, or Settings → AI) deletes this PC's record on our server at once,
 including its usage counters, its declined requests and its entries in the index. Two things remain, so that
 deleting can't be used to get around limits: the amount of credits spent this week, as a single number, until the
@@ -180,22 +187,34 @@ service. We have turned off Cloudflare's request logs for our server.
 
 ### Anonymous usage statistics
 
-Usage statistics are **off unless you turn them on** (in Welcome or in Settings → Privacy). While they
-are on, Vela sends a small report once a day, to show us which features people use and what goes wrong. It
-contains:
+Usage statistics are **off unless you turn them on**: in Welcome, in Settings → Privacy, or when Vela asks once in
+the launcher after a few days of use, if you didn't answer in Welcome (ignoring that question leaves them off). While they
+are on, Vela sends a small report once a day, to show us which features people use, whether they keep using Vela,
+and what goes wrong. It contains:
 
 - the app version and update channel;
 - the Windows build, processor architecture and display language;
 - the interface style and theme;
+- roughly how long ago Vela first started on this PC, in steps (for example "7 to 13 days");
+- on a day you used Vela: whether it was this PC's first day of use that week and that month, and on how many of the
+  last 7 days you used it;
 - how many times each built-in feature was used that day;
 - how many times extension commands were used, as one number for all of them;
 - how many extensions are installed (not which ones);
+- how many times the launcher opened; what kind of result you picked, such as an app, a command or a calculator
+  answer (never which one); how you started it (from the launcher, by alias, by hotkey or by link); and how many
+  times you closed the launcher without picking anything, by what it showed (nothing typed, an answer, results, or
+  nothing found);
 - how many AI requests were made from each part of the app;
 - how many times each error code occurred.
 
-It contains no install id, no device id and no content: no searches, clipboard contents, files or prompts. Our
-endpoint doesn't read, hash, store or log your IP address. Each report is stored as separate counts, without a report
-id, and they are kept for three months. Reports for days when Vela couldn't send them are sent later.
+It contains no install id, no device id and no content: no searches, clipboard contents, files or prompts, and no names
+of the apps, files or anything else you pick. To tell a first day of use and count the days, Vela keeps on this PC the
+week and month of its last day of use and the days of use of the past week; they are deleted with the counts when you
+turn usage statistics off. Our endpoint doesn't read, hash, store or log your IP address. Each report is stored as
+separate rows, without a report id: one with the app and PC facts, and one for each count or day fact with only that
+fact, the day, the app version and the update channel, so the rows can't be joined back into one PC's report. They are
+kept for three months. Reports for days when Vela couldn't send them are sent later.
 
 Counting on your PC and sending the reports from it need your consent, which you give by turning usage statistics on
 (Art. 5(3) of the ePrivacy Directive; in Poland, art. 399 of the Electronic Communications Law). The reports
@@ -321,7 +340,7 @@ You can ask us for a copy of these safeguards at contact@ferrate.app.
 | Server logs (no content, no IP address) | Up to 7 days, under Cloudflare's log retention |
 | Alert emails to us (amounts spent, error codes, the hashed id of a paused PC) | Up to 90 days |
 | Emails you send us | As long as needed to answer and to defend legal claims |
-| Usage statistics | Three months |
+| Usage statistics, and our server's counts of registrations and weekly credit use | Three months |
 | Data on your PC | Until you delete it |
 
 ## Your rights
