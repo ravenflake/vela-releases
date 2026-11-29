@@ -27,7 +27,10 @@ carry a small PRO mark: Vela AI and AI tools. Settings → Beta shows what the b
 - **Open and close:** Alt+Space. Change the hotkey in Settings → General.
 - **Search:** type part of a name. Apps, commands, files, Windows Settings pages and quicklinks all show up, and
   results you pick often move up.
-- **Run:** Enter runs the selected result.
+- **Run:** Enter runs the selected result. An app that's already open comes to the front; Ctrl+Enter opens a new
+  window instead.
+- **Open and Save dialogs:** open Vela over one to send it to a folder: one open in File Explorer, Desktop or
+  Downloads, or any folder you type the name of.
 - **More actions:** Ctrl+K opens the action panel for the selected result.
 - **Quick keys:** hold Alt to see numbers on the rows, and press Alt+1…9 to open one.
 - **Back:** Esc goes back one step, then clears the search, then hides the launcher.
@@ -47,7 +50,8 @@ To give a command an alias, a hotkey or a place in Favorites, select it and pres
 ## Tools
 
 - **Clipboard History** keeps what you copy once you turn it on: text, links, colors, images and files. Pin and
-  rename entries, search the text in images, or paste several entries one after another. History stays on this PC
+  rename entries, edit text before you paste it (Ctrl+Shift+E), search the text in images, or paste several entries
+  one after another. History stays on this PC
   and isn't encrypted. Copies that password managers mark as private are skipped, and so are API keys and tokens
   that Vela recognizes. Other passwords you copy are recorded, so turn recording off when you need to.
 - **Snippets** expand as you type their keyword in any app. Create one with "Create Snippet".
@@ -123,7 +127,8 @@ closed, rename the copy Vela made before the update (`vela.db.bak-v<number>`, ne
 To copy your data, run "Export Data" in the launcher. Clipboard History is included only if you select it. Run
 history is included unless you deselect it; it records commands as you typed them, so their arguments may contain
 passwords. Recognized API keys and tokens are left out. Vela also keeps its last 7 daily database backups in
-`%APPDATA%\Vela\backups`.
+`%APPDATA%\Vela\backups`. To go back to one, use Settings → Privacy → Restore from Backup: your data returns to that
+day, your settings stay, and what you had is kept as "Before Last Restore" so you can undo it.
 
 ## Usage statistics
 
