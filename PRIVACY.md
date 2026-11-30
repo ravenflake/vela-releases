@@ -1,7 +1,7 @@
 # Vela Privacy Policy
 
-**Effective date:** 29 November 2026
-**Applies to:** Vela 0.9 beta for Windows, and the Vela AI service it uses.
+**Effective date:** 30 November 2026
+**Applies to:** Vela for Windows, the Vela AI service it uses, and our website vela.ferrate.app.
 
 Polska wersja: [Polityka prywatności](https://github.com/ravenflake/vela-releases/blob/main/PRIVACY.pl.md)
 
@@ -9,7 +9,10 @@ Polska wersja: [Polityka prywatności](https://github.com/ravenflake/vela-releas
 
 - **Most of what Vela stores never leaves your PC.** Settings, clipboard history, notes, snippets, quicklinks, AI
   chats, backups and logs stay on this PC. We can't see them.
-- **There are no accounts.** Vela doesn't ask for your name or email address.
+- **There are no accounts.** Vela doesn't ask for your name or email address. (Once Vela Pro is for sale: if
+  you buy it, Paddle, the merchant of record, handles the payment; our license server keeps your license key and
+  email only as keyed hashes, and the PCs on your license by their pseudonymous device ids. It reads your email
+  address from Paddle only to send your key and the notices about your subscription that the Terms of Sale promise.)
 - **Vela AI sends your requests to Anthropic.** When you use an AI feature, your prompt, your attachments and what AI
   tools read go through our server to Anthropic, which runs the Claude models. Our server doesn't store prompts or
   answers.
@@ -19,16 +22,19 @@ Polska wersja: [Polityka prywatności](https://github.com/ravenflake/vela-releas
 - **Anonymous usage statistics are off unless you turn them on.** If you do, Vela sends counts once a day, such as
   how often you used Clipboard History, with no id and no content. Vela asks in Welcome and, if you haven't answered,
   once more after a few days of use. You can turn them on or off at any time in Settings → Privacy.
+- **Our website sets no cookies and runs no analytics.** Cloudflare delivers it,
+  and Paddle's checkout loads only when you choose to buy.
 - **You have rights under the GDPR**, including access, deletion and objection. Write to **contact@ferrate.app**.
 
 ## Who we are
 
-Vela is published by **Ferrate**, a software developer based in Poland. Ferrate is a trading name. Ferrate is the
+Vela is published by **Marcin Wojtyniak, trading as Ferrate**, a software developer based in Poland, who is the
 controller of your personal data. For privacy requests and questions, write to **contact@ferrate.app**. We have not
 appointed a data protection officer.
 
-In this policy, "we" and "us" mean Ferrate. "Vela" means the Vela app for Windows. "Vela AI" means the AI service that
-Vela uses, which we run on Cloudflare and which is powered by Anthropic's Claude models.
+In this policy, "we" and "us" mean Marcin Wojtyniak, trading as Ferrate. "Vela" means the Vela app for Windows.
+"Vela AI" means the AI service that Vela uses, which we run on Cloudflare and which is powered by Anthropic's Claude
+models.
 
 ## What stays on your PC
 
@@ -59,6 +65,12 @@ When you uninstall Vela, you can choose to delete this folder. You can also dele
 | Device token and app version | Our server | With every Vela AI request, and when the balance is shown | To identify this PC's credits and keep Vela AI working with this version (contract, Art. 6(1)(b)) |
 | IP address, used only as a hash | Our server | With every Vela AI request and weather lookup | To prevent abuse of free credits and of the weather service (legitimate interest, Art. 6(1)(f)) |
 | Hashed device ids, declined-request times, blocks and pauses | Our server, our alert emails | When Vela AI is used | To enforce Vela AI's limits and Anthropic's Usage Policy, and to keep the service secure (legitimate interest, Art. 6(1)(f)) |
+| Once Vela Pro is for sale: your license key, the device id, app version and Windows build; then the license token | Our license server | When you activate the key, then about once a day, and when Settings → Account lists or removes PCs | To provide the Pro subscription you bought (contract, Art. 6(1)(b)) |
+| Once Vela Pro is for sale: your name, email, country, payment details, tax id | Paddle, the merchant of record | When you buy Vela Pro | Paddle's own purposes, under its privacy policy; we receive the subscription's ids, status and dates, and read your email when we send your key or a notice about your subscription (contract, Art. 6(1)(b); legal obligation, Art. 6(1)(c), for notices the law requires) |
+| Your IP address and standard request data, when you visit vela.ferrate.app | Cloudflare, which hosts the website | With every page you open | To deliver the website and protect it (legitimate interest, Art. 6(1)(f)) |
+| On the website, your IP address and standard request data, then what you enter at checkout | Paddle (its checkout script and checkout) | When you click Subscribe on the Pricing page, or open a payment link from Paddle | Paddle's own purposes, as merchant of record, under its privacy policy |
+| A random claim code and the Paddle transaction id, kept in the browser tab of the checkout's success page | Our license server | Right after you pay, until your key is shown (a minute at most) | To show you your new license key (contract, Art. 6(1)(b)) |
+| The email address you type on the website's Resend Key page | Our license server | When you send the form | To email a new key to the address the license was bought with (contract, Art. 6(1)(b)) |
 | Anonymous usage statistics | Our server (Cloudflare Workers Analytics Engine) | Once a day, only if you turn them on | To learn which features are used, whether people keep using Vela, and what fails. Counting on your PC and sending the counts need your consent (Art. 5(3) of the ePrivacy Directive 2002/58/EC; in Poland, art. 399 of the Electronic Communications Law). The reports are anonymous, so once we receive them they aren't personal data |
 | Update checks and downloads | GitHub | Shortly after Vela starts, then about every 6 hours | To keep Vela up to date and secure (legitimate interest, Art. 6(1)(f)) |
 | Fixed request for the latest USD-based currency rates (only the base currency, USD, as a parameter), with your IP address and standard request data | Frankfurter | When the launcher loads (normally when Vela starts), unless Vela has rates from the last 6 hours, and when you choose Refresh Currency Rates | To have currency conversions ready at once (legitimate interest, Art. 6(1)(f)) |
@@ -69,7 +81,8 @@ When you uninstall Vela, you can choose to delete this folder. You can also dele
 | Whatever an extension or MCP server sends | Its own services | When you use it | Governed by its own terms (see below) |
 
 Vela doesn't collect crash reports. If you write to us, we use your email and message to answer you (legitimate
-interest, Art. 6(1)(f)) and keep them as long as needed for that and to defend legal claims. We disclose data to
+interest, Art. 6(1)(f)); for a complaint, a withdrawal or a refund request, to handle it as consumer law requires
+(legal obligation, Art. 6(1)(c)). We keep them as long as needed for that and to defend legal claims. We disclose data to
 authorities only where the law requires it (legal obligation, Art. 6(1)(c)).
 
 You don't have to provide any of this data. Without the device id and device token, Vela AI can't work; the rest of
@@ -170,6 +183,71 @@ deleting can't be used to get around limits: the amount of credits spent this we
 week ends; and a block or a pause, if there is one (a pause until it ends). Your chats on this PC are not affected.
 The next time you use Vela AI, this PC registers again, which counts as a new device toward your network's limits.
 Deleted data can remain in Cloudflare's storage recovery history for up to 30 days.
+
+### Vela Pro: buying and licenses
+
+This applies once Vela Pro is for sale.
+
+**Buying.** Vela Pro is sold by **Paddle** (Paddle.com Market Limited), which is the merchant of record: it takes the
+payment, charges sales tax and sends the receipts. When you buy, you give your name, email address, country,
+payment details and, where needed, your tax id to Paddle, under [Paddle's privacy policy](https://www.paddle.com/legal/privacy).
+Paddle is an independent controller of that data. We never see your payment details or postal address.
+
+**From Paddle we receive** the ids of your subscription, customer account and transactions, the subscription's status
+and dates (when it renews, ends or is paused, a failed payment), and refunds and chargebacks. We use them to issue and
+end your license (contract, Art. 6(1)(b)).
+
+**Your license key.** Our license server makes a random license key and shows it once on the checkout's success page.
+It also emails it to you: for that it reads your email address from Paddle once, and sends the email through
+Cloudflare's email service. It then keeps only a keyed hash of the address (an HMAC with a secret key), so that
+**Resend Key** can send a new key to the address you type if it matches. Our server never stores a key itself, only
+its keyed hash (of the key from the purchase and of the last keys Resend Key sent, 5 at most); until the key has been emailed (and for an hour after, so the success page can show it again) it is
+kept encrypted, for 7 days at most.
+
+**Activating a PC.** When you activate the key, Vela sends the key, this PC's pseudonymous device id (see Your device
+id and credits), the app version and the Windows build to our license server. It stores, for the license: the device
+ids of up to 3 PCs with the dates each was activated and last checked, and for 30 days the PCs added (to limit how
+often a key moves between PCs). Our license server doesn't store the app version or the Windows build. It sends
+back a signed license token, which Vela stores encrypted on this PC and renews about once a day. With Vela Pro, Vela
+AI requests carry this token, so our server can apply Pro's credits, which belong to the license and are counted for
+all its PCs together.
+
+**Abuse protection.** Failed activations are counted per network under a keyed hash of the IP address for 2 days,
+and Cloudflare limits how many requests one network can send (legitimate interest, Art. 6(1)(f)).
+
+**Removing a PC.** Deactivating a PC in Settings → Account removes its device id from the license at once.
+
+**Notices about your subscription.** When we must tell you about a change to Vela Pro, its price or its terms, or
+about your license (for example before we end it), we read your email address from Paddle at that time and email you
+through Cloudflare Email Service, as with your key (contract, Art. 6(1)(b); legal obligation, Art. 6(1)(c), where the law requires the notice). We don't store the
+address for this. We send no marketing emails.
+
+### Our website
+
+**Visiting.** Cloudflare hosts our website, vela.ferrate.app, and processes your IP address and standard request data
+(such as the page you ask for, your browser and the time) for us, to deliver the website and protect it (legitimate
+interest, Art. 6(1)(f)). We have turned the website's logs off, so we keep nothing about your visit. The website sets
+no cookies, runs no analytics and loads nothing from other sites, except Paddle's checkout when you choose to buy.
+
+**Downloading.** The Download buttons link to the installer on GitHub, which receives your IP address and standard
+request data when you download, under the GitHub Privacy Statement (see Updates).
+
+**Buying.** The Pricing page loads Paddle's checkout script (Paddle.js) from Paddle only when you click Subscribe, or
+when you open a payment link from Paddle. From then on, Paddle receives your IP address, standard request data and
+what you enter at checkout, as an independent controller under
+[Paddle's privacy policy](https://www.paddle.com/legal/privacy), and its checkout may store data in your browser, for
+example to prevent fraud. See "Vela Pro: buying and licenses" for the purchase itself.
+
+**Showing your new key.** Before the checkout opens, the page makes a random claim code and keeps it in that browser
+tab (its session storage, which is cleared when you close the tab). The checkout carries only a one-way hash of the
+code, which our license server keeps with your new key. After you pay, the page also keeps the Paddle transaction id
+in the tab and sends both to our license server, vela-license.ferrate.app, which shows the key once the code matches
+(contract, Art. 6(1)(b)). The page never stores the key.
+
+**Resend Key.** The address you type is sent to our license server. It compares the address's keyed hash with the
+licenses' and, if it matches a live license, emails a new key to it (contract, Art. 6(1)(b)). To limit how often one
+address can ask, it counts the requests for each address per day under that keyed hash, and deletes the counts within
+2 days (legitimate interest, Art. 6(1)(f)). The page answers the same whether or not the address matched.
 
 ### Your IP address
 
@@ -304,11 +382,12 @@ processing agreements:
 
 | Provider | Purpose | Location |
 |---|---|---|
-| Cloudflare, Inc. | Hosts our server, its storage and usage statistics | Global network; company in the USA |
+| Cloudflare, Inc. | Hosts our server, its storage and usage statistics, and our website vela.ferrate.app; once Vela Pro is for sale, also our license server and the license key email | Global network; company in the USA |
 | Anthropic (Anthropic Ireland, Limited, and Anthropic, PBC) | Runs the Claude models, web search and web fetch for Vela AI | USA and other countries |
 
 These receive data directly from your PC and process it as independent controllers under their own privacy
-policies: GitHub (updates), Frankfurter and Coinbase (rates), Cloudflare (the public IP address lookup), Google and the websites extensions show images from, and the services of extensions and MCP servers you
+policies: Paddle (once Vela Pro is for sale: the purchase, as merchant of record, and its checkout on our
+website), GitHub (updates and the installer our website links to), Frankfurter and Coinbase (rates), Cloudflare (the public IP address lookup), Google and the websites extensions show images from, and the services of extensions and MCP servers you
 install.
 
 We may also disclose data where the law requires it.
@@ -341,6 +420,15 @@ You can ask us for a copy of these safeguards at contact@ferrate.app.
 | Alert emails to us (amounts spent, error codes, the hashed id of a paused PC) | Up to 90 days |
 | Emails you send us | As long as needed to answer and to defend legal claims |
 | Usage statistics, and our server's counts of registrations and weekly credit use | Three months |
+| Once Vela Pro is for sale: the license (Paddle's subscription and customer ids, status and dates, refunds and chargebacks, the key's and the email's keyed hashes) | While the subscription lasts, then 6 years after it ends, while claims about it can be made (art. 118 of the Polish Civil Code); then deleted |
+| Your email address for a notice about your subscription | Not stored; read from Paddle when we write to you |
+| A PC on a license (device id, activated, last checked) | Until it is deactivated, or with the license |
+| A new license key, encrypted, with the transaction id and the hash of the success page's claim code | Until it has been emailed and an hour has passed, 7 days at most |
+| PCs added to a license; failed activations per hashed network; Paddle event ids | 30 days; 2 days; 90 days |
+| A Pro license's weekly Vela AI credit spend (our Vela AI server, under a keyed hash of the license id, with the reservations of running requests) | Until the week has ended |
+| Resend Key requests per address (a daily count under the address's keyed hash) | Up to 2 days |
+| Visits to our website (Cloudflare) | Not logged or kept by us |
+| The claim code and transaction id on the website's success page | In that browser tab, until you close it |
 | Data on your PC | Until you delete it |
 
 ## Your rights
@@ -366,7 +454,9 @@ GDPR).
 the PC's device token and deletes its record on our server at once (see "Your device id and credits"). Data on your
 PC is deleted when you delete it in Vela or remove `%APPDATA%\Vela`.
 
-**Identifying you.** There are no accounts, so we can't find your data by name or email address. We can't identify you
+**Identifying you.** There are no accounts, so we can't find your data by name or email address. (Once Vela
+Pro is for sale: we can find your license from the email address you bought it with, by its keyed hash, or from
+your license key.) We can't identify you
 from hashed IP counters, or from a device record until you show which PC it belongs to. Where we can demonstrate that
 we can't identify you in such data, the rights in Art. 15 to 20 GDPR apply if you give us additional information that
 lets us identify you in them (Art. 11(2) GDPR). For this PC's Vela AI device record, the app does this for you: Delete
@@ -416,4 +506,4 @@ they take effect.
 
 ## Contact
 
-Ferrate, Poland · **contact@ferrate.app**
+Marcin Wojtyniak, trading as Ferrate · Poland · **contact@ferrate.app**

@@ -1,7 +1,8 @@
 # Polityka prywatności Vela
 
-**Data wejścia w życie:** 29 listopada 2026 r.
-**Dotyczy:** Vela 0.9 beta dla systemu Windows oraz usługi Vela AI, z której korzysta aplikacja.
+**Data wejścia w życie:** 30 listopada 2026 r.
+**Dotyczy:** Vela dla systemu Windows, usługi Vela AI, z której korzysta aplikacja, oraz naszej strony internetowej
+vela.ferrate.app.
 
 English version: [Privacy Policy](https://github.com/ravenflake/vela-releases/blob/main/PRIVACY.md)
 
@@ -10,7 +11,11 @@ English version: [Privacy Policy](https://github.com/ravenflake/vela-releases/bl
 - **Większość danych przechowywanych przez Vela nigdy nie opuszcza Twojego komputera.** Ustawienia, historia schowka,
   notatki, fragmenty tekstu (snippets), szybkie odnośniki (quicklinks), czaty AI, kopie zapasowe i logi pozostają na
   tym komputerze. Nie mamy do nich wglądu.
-- **Nie ma kont użytkowników.** Vela nie prosi o Twoje imię i nazwisko ani o adres e-mail.
+- **Nie ma kont użytkowników.** Vela nie prosi o Twoje imię i nazwisko ani o adres e-mail. (Gdy Vela Pro
+  będzie w sprzedaży: jeżeli ją kupisz, płatność obsługuje Paddle jako sprzedawca (merchant of record); nasz serwer
+  licencji przechowuje Twój klucz licencyjny i adres e-mail wyłącznie jako skróty z kluczem, a komputery objęte
+  licencją – pod ich pseudonimowymi identyfikatorami urządzeń. Odczytuje Twój adres e-mail z Paddle wyłącznie po to,
+  aby wysłać klucz i powiadomienia o Twojej subskrypcji przewidziane w Warunkach sprzedaży.)
 - **Vela AI przesyła Twoje zapytania do Anthropic.** Gdy korzystasz z funkcji AI, Twój prompt (polecenie), Twoje
   załączniki oraz treści odczytane przez narzędzia AI trafiają przez nasz serwer do firmy Anthropic, która obsługuje
   modele Claude. Nasz serwer nie przechowuje promptów ani odpowiedzi.
@@ -22,18 +27,20 @@ English version: [Privacy Policy](https://github.com/ravenflake/vela-releases/bl
   wysyła liczniki, np. ile razy użyto funkcji Clipboard History (historia schowka), bez identyfikatora i bez treści.
   Vela pyta o nie na ekranie Welcome (ekran powitalny) i, jeżeli nie udzielisz odpowiedzi, jeszcze raz po kilku dniach
   korzystania. W każdej chwili możesz je włączyć lub wyłączyć w Settings → Privacy (Ustawienia → Prywatność).
+- **Nasza strona internetowa nie używa plików cookie ani narzędzi analitycznych.** (Gdy strona zostanie
+  uruchomiona.) Dostarcza ją Cloudflare, a kasa Paddle wczytuje się dopiero wtedy, gdy zdecydujesz się na zakup.
 - **Przysługują Ci prawa wynikające z RODO** (rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 – ogólnego
   rozporządzenia o ochronie danych), w tym prawo dostępu do danych, ich usunięcia i wniesienia sprzeciwu. Napisz na
   adres **contact@ferrate.app**.
 
 ## Kim jesteśmy
 
-Vela jest wydawana przez **Ferrate**, twórcę oprogramowania z siedzibą w Polsce. Ferrate jest nazwą handlową. Ferrate
-jest administratorem Twoich danych osobowych. W sprawach dotyczących prywatności i w razie pytań pisz na adres
-**contact@ferrate.app**. Nie wyznaczyliśmy inspektora ochrony danych.
+Vela jest wydawana przez **Marcina Wojtyniaka, prowadzącego działalność pod nazwą Ferrate**, twórcę oprogramowania z
+Polski, który jest administratorem Twoich danych osobowych. W sprawach dotyczących prywatności i w razie pytań pisz na
+adres **contact@ferrate.app**. Nie wyznaczyliśmy inspektora ochrony danych.
 
-W niniejszej polityce „my” i „nas” oznaczają Ferrate. „Vela” oznacza aplikację Vela dla systemu Windows. „Vela AI”
-oznacza usługę AI, z której korzysta Vela, prowadzoną przez nas w infrastrukturze Cloudflare i opartą na modelach
+W niniejszej polityce „my” i „nas” oznaczają Marcina Wojtyniaka, prowadzącego działalność pod nazwą Ferrate. „Vela”
+oznacza aplikację Vela dla systemu Windows. „Vela AI” oznacza usługę AI, z której korzysta Vela, prowadzoną przez nas w infrastrukturze Cloudflare i opartą na modelach
 Claude firmy Anthropic.
 
 ## Co pozostaje na Twoim komputerze
@@ -67,6 +74,12 @@ samodzielnie.
 | Token urządzenia i wersja aplikacji | Nasz serwer | Przy każdym zapytaniu do Vela AI oraz przy wyświetlaniu salda | Ustalenie, która pula kredytów jest przypisana do tego komputera, i zapewnienie działania Vela AI z tą wersją (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
 | Adres IP, wykorzystywany wyłącznie w postaci skrótu | Nasz serwer | Przy każdym zapytaniu do Vela AI i każdym sprawdzeniu pogody | Zapobieganie nadużyciom bezpłatnych kredytów i usługi pogodowej (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
 | Skróty identyfikatorów urządzeń, znaczniki czasu odrzuconych zapytań, blokady i wstrzymania | Nasz serwer, wysyłane do nas e-maile z alertami | Podczas korzystania z Vela AI | Egzekwowanie limitów Vela AI i Usage Policy firmy Anthropic oraz zapewnienie bezpieczeństwa usługi (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
+| Gdy Vela Pro będzie w sprzedaży: Twój klucz licencyjny, identyfikator urządzenia, wersja aplikacji i kompilacja Windows, a następnie token licencji | Nasz serwer licencji | Przy aktywacji klucza, następnie mniej więcej raz dziennie oraz gdy Settings → Account wyświetla lub usuwa komputery | Świadczenie kupionej subskrypcji Pro (umowa, art. 6 ust. 1 lit. b RODO) |
+| Gdy Vela Pro będzie w sprzedaży: imię i nazwisko, e-mail, kraj, dane płatności, NIP | Paddle, sprzedawca (merchant of record) | Przy zakupie Vela Pro | Własne cele Paddle, zgodnie z jego polityką prywatności; my otrzymujemy identyfikatory, status i daty subskrypcji oraz odczytujemy Twój e-mail, gdy wysyłamy klucz lub powiadomienie o Twojej subskrypcji (umowa, art. 6 ust. 1 lit. b RODO; obowiązek prawny, art. 6 ust. 1 lit. c RODO, w przypadku powiadomień wymaganych przez prawo) |
+| Twój adres IP i standardowe dane żądania, gdy odwiedzasz vela.ferrate.app | Cloudflare, który hostuje stronę | Przy każdym otwarciu strony | Dostarczanie strony i jej ochrona (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
+| Na stronie internetowej Twój adres IP i standardowe dane żądania, a następnie dane wpisane w kasie | Paddle (skrypt kasy i kasa) | Gdy klikniesz Subscribe na stronie z cenami albo otworzysz link do płatności od Paddle | Własne cele Paddle jako sprzedawcy (merchant of record), zgodnie z jego polityką prywatności |
+| Losowy kod odbioru i identyfikator transakcji Paddle, przechowywane w karcie przeglądarki ze stroną potwierdzenia zakupu | Nasz serwer licencji | Zaraz po zapłacie, do wyświetlenia klucza (najwyżej przez minutę) | Pokazanie Ci nowego klucza licencyjnego (umowa, art. 6 ust. 1 lit. b RODO) |
+| Adres e-mail wpisany na stronie Resend Key | Nasz serwer licencji | Gdy wyślesz formularz | Wysłanie e-mailem nowego klucza na adres, z którego kupiono licencję (umowa, art. 6 ust. 1 lit. b RODO) |
 | Anonimowe statystyki użytkowania | Nasz serwer (Cloudflare Workers Analytics Engine) | Raz dziennie, tylko jeżeli je włączysz | Ustalenie, z których funkcji korzystają użytkownicy, czy nadal korzystają z Vela i co nie działa. Zliczanie na Twoim komputerze i wysyłanie wyników zliczania wymagają Twojej zgody (art. 5 ust. 3 dyrektywy 2002/58/WE o prywatności i łączności elektronicznej; w Polsce art. 399 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej). Raporty są anonimowe, więc po ich otrzymaniu nie stanowią danych osobowych |
 | Sprawdzanie dostępności i pobieranie aktualizacji | GitHub | Wkrótce po uruchomieniu Vela, a następnie mniej więcej co 6 godzin | Zapewnienie aktualności i bezpieczeństwa Vela (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
 | Stałe żądanie pobrania aktualnych kursów walut względem USD (jedynym parametrem jest waluta bazowa, USD) wraz z Twoim adresem IP i standardowymi danymi żądania | Frankfurter | Przy wczytaniu launchera (zwykle przy uruchomieniu Vela), chyba że Vela ma kursy z ostatnich 6 godzin, oraz gdy wybierzesz Refresh Currency Rates (Odśwież kursy walut) | Zapewnienie natychmiastowego przeliczania walut (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
@@ -77,8 +90,9 @@ samodzielnie.
 | Wszelkie dane wysyłane przez rozszerzenie lub serwer MCP | Jego własne usługi | Gdy z niego korzystasz | Na zasadach określonych w jego własnych warunkach (zob. niżej) |
 
 Vela nie zbiera raportów o awariach. Jeżeli do nas napiszesz, wykorzystujemy Twój adres e-mail i wiadomość, aby Ci
-odpowiedzieć (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO), i przechowujemy je tak długo, jak jest to
-potrzebne do tego celu oraz do obrony przed roszczeniami. Ujawniamy dane organom władzy publicznej wyłącznie wtedy,
+odpowiedzieć (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO), a w przypadku reklamacji, odstąpienia od umowy
+lub żądania zwrotu – aby rozpatrzyć je zgodnie z przepisami o ochronie konsumentów (obowiązek prawny, art. 6 ust. 1
+lit. c RODO). Przechowujemy je tak długo, jak jest to potrzebne do tego celu oraz do obrony przed roszczeniami. Ujawniamy dane organom władzy publicznej wyłącznie wtedy,
 gdy wymagają tego przepisy prawa (obowiązek prawny, art. 6 ust. 1 lit. c RODO).
 
 Podanie żadnych z tych danych nie jest obowiązkowe. Bez identyfikatora urządzenia i tokenu urządzenia Vela AI nie może
@@ -193,6 +207,80 @@ ewentualne wstrzymanie (wstrzymanie – do jego zakończenia). Nie ma to wpływu
 następnym razem skorzystasz z Vela AI, komputer zarejestruje się ponownie, co jest liczone jako nowe urządzenie w
 ramach limitów Twojej sieci. Usunięte dane mogą pozostawać w historii magazynu Cloudflare umożliwiającej odzyskiwanie
 danych przez maksymalnie 30 dni.
+
+### Vela Pro: zakup i licencje
+
+Ta część obowiązuje, gdy Vela Pro będzie w sprzedaży.
+
+**Zakup.** Vela Pro sprzedaje **Paddle** (Paddle.com Market Limited), które jest sprzedawcą (merchant of record):
+przyjmuje płatność, nalicza podatek od sprzedaży i wysyła potwierdzenia. Przy zakupie podajesz Paddle swoje imię i
+nazwisko, adres e-mail, kraj, dane płatności oraz, w razie potrzeby, numer identyfikacji podatkowej, zgodnie z
+[polityką prywatności Paddle](https://www.paddle.com/legal/privacy). Paddle jest niezależnym administratorem tych danych.
+Nigdy nie widzimy Twoich danych płatności ani adresu pocztowego.
+
+**Od Paddle otrzymujemy** identyfikatory Twojej subskrypcji, konta klienta i transakcji, status i daty subskrypcji
+(odnowienie, zakończenie lub wstrzymanie, nieudana płatność) oraz zwroty i obciążenia zwrotne (chargebacki).
+Wykorzystujemy je do wydania i zakończenia Twojej licencji (umowa, art. 6 ust. 1 lit. b RODO).
+
+**Twój klucz licencyjny.** Nasz serwer licencji tworzy losowy klucz licencyjny i pokazuje go jednorazowo na stronie
+potwierdzenia zakupu. Wysyła go też do Ciebie e-mailem: w tym celu jednorazowo odczytuje Twój adres e-mail z Paddle i
+wysyła wiadomość przez usługę poczty Cloudflare. Następnie przechowuje wyłącznie skrót adresu z kluczem (HMAC z
+tajnym kluczem), aby funkcja **Resend Key** mogła wysłać nowy klucz na podany przez Ciebie adres, jeżeli się zgadza.
+Nasz serwer nigdy nie przechowuje samego klucza, tylko jego skrót z kluczem (klucza z zakupu i ostatnich kluczy
+wysłanych przez Resend Key, najwyżej 5); do czasu wysłania klucza e-mailem (i
+przez godzinę później, aby strona potwierdzenia mogła go pokazać ponownie) jest on przechowywany w postaci
+zaszyfrowanej, najwyżej przez 7 dni.
+
+**Aktywacja komputera.** Gdy aktywujesz klucz, Vela wysyła do naszego serwera licencji klucz, pseudonimowy
+identyfikator urządzenia tego komputera (zob. „Twój identyfikator urządzenia i kredyty”), wersję aplikacji i
+kompilację Windows. Serwer przechowuje dla licencji: identyfikatory urządzeń maksymalnie 3 komputerów wraz z datą
+aktywacji i ostatniego sprawdzenia każdego z nich, a przez 30 dni – komputery dodane do licencji (aby ograniczyć, jak
+często klucz przechodzi między komputerami). Serwer licencji nie przechowuje wersji aplikacji ani kompilacji Windows.
+Odsyła podpisany token licencji, który Vela przechowuje w postaci zaszyfrowanej na tym komputerze i odnawia mniej
+więcej raz dziennie. W Vela Pro żądania Vela AI zawierają ten token, aby nasz serwer mógł zastosować kredyty Pro, które
+należą do licencji i są liczone łącznie dla wszystkich jej komputerów.
+
+**Ochrona przed nadużyciami.** Nieudane aktywacje są liczone dla sieci pod skrótem adresu IP z kluczem przez 2 dni, a
+Cloudflare ogranicza liczbę żądań wysyłanych z jednej sieci (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO).
+
+**Usunięcie komputera.** Dezaktywacja komputera w Settings → Account natychmiast usuwa jego identyfikator urządzenia z
+licencji.
+
+**Powiadomienia o Twojej subskrypcji.** Gdy musimy poinformować Cię o zmianie Vela Pro, jej ceny lub warunków albo o
+Twojej licencji (np. przed jej zakończeniem), odczytujemy w tym momencie Twój adres e-mail z Paddle i wysyłamy Ci
+wiadomość przez Cloudflare Email Service, tak jak klucz (umowa, art. 6 ust. 1 lit. b RODO; obowiązek prawny, art. 6 ust. 1 lit. c RODO, gdy powiadomienia wymagają
+przepisy). Nie przechowujemy adresu w tym celu. Nie wysyłamy e-maili marketingowych.
+
+### Nasza strona internetowa
+
+**Odwiedziny.** Naszą stronę internetową vela.ferrate.app hostuje Cloudflare, który w naszym imieniu przetwarza Twój
+adres IP i standardowe dane żądania (np. otwieraną stronę, przeglądarkę i czas), aby dostarczać stronę i ją chronić
+(prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO). Wyłączyliśmy logi strony, więc nie przechowujemy niczego o
+Twojej wizycie. Strona nie używa plików cookie ani narzędzi analitycznych i nie wczytuje niczego z innych witryn, z
+wyjątkiem kasy Paddle, gdy zdecydujesz się na zakup.
+
+**Pobieranie.** Przyciski Download (Pobierz) prowadzą do instalatora w serwisie GitHub, który przy pobieraniu
+otrzymuje Twój adres IP i standardowe dane żądania, na zasadach określonych w GitHub Privacy Statement (zob.
+„Aktualizacje”).
+
+**Zakup.** Strona z cenami (Pricing) wczytuje skrypt kasy Paddle (Paddle.js) z serwerów Paddle dopiero po kliknięciu
+Subscribe (Subskrybuj) albo po otwarciu linku do płatności od Paddle. Od tej chwili Paddle otrzymuje Twój adres IP,
+standardowe dane żądania i dane wpisane w kasie jako niezależny administrator, zgodnie z
+[polityką prywatności Paddle](https://www.paddle.com/legal/privacy), a jego kasa może zapisywać dane w Twojej
+przeglądarce, np. w celu zapobiegania oszustwom. Sam zakup opisuje część „Vela Pro: zakup i licencje”.
+
+**Wyświetlenie nowego klucza.** Przed otwarciem kasy strona tworzy losowy kod odbioru i przechowuje go w tej karcie
+przeglądarki (w jej pamięci sesji, czyszczonej po zamknięciu karty). Kasa otrzymuje wyłącznie jednokierunkowy skrót
+tego kodu, który nasz serwer licencji przechowuje razem z Twoim nowym kluczem. Po zapłacie strona przechowuje w karcie
+również identyfikator transakcji Paddle i wysyła oba do naszego serwera licencji, vela-license.ferrate.app, który
+pokazuje klucz, gdy kod się zgadza (umowa, art. 6 ust. 1 lit. b RODO). Strona nigdy nie zapisuje klucza.
+
+**Resend Key (Wyślij klucz ponownie).** Wpisany adres jest wysyłany do naszego serwera licencji. Serwer porównuje
+skrót tego adresu z kluczem ze skrótami zapisanymi dla licencji i, jeżeli pasuje on do aktywnej licencji, wysyła na
+niego e-mailem nowy klucz (umowa, art. 6 ust. 1 lit. b RODO). Aby ograniczyć, jak często można prosić o klucz dla
+jednego adresu, serwer liczy żądania dla każdego adresu w ciągu dnia pod tym skrótem z kluczem i usuwa te liczniki w
+ciągu 2 dni (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO). Strona odpowiada tak samo bez względu na to, czy
+adres pasował.
 
 ### Twój adres IP
 
@@ -340,11 +428,13 @@ naszym imieniu jako podmioty przetwarzające, na podstawie umów powierzenia prz
 
 | Dostawca | Cel | Lokalizacja |
 |---|---|---|
-| Cloudflare, Inc. | Hosting naszego serwera, jego magazynu danych i statystyk użytkowania | Sieć globalna; spółka w USA |
+| Cloudflare, Inc. | Hosting naszego serwera, jego magazynu danych i statystyk użytkowania oraz naszej strony internetowej vela.ferrate.app; gdy Vela Pro będzie w sprzedaży, także naszego serwera licencji i wiadomości e-mail z kluczem licencyjnym | Sieć globalna; spółka w USA |
 | Anthropic (Anthropic Ireland, Limited oraz Anthropic, PBC) | Obsługa modeli Claude, wyszukiwania w internecie i pobierania stron internetowych dla Vela AI | USA i inne państwa |
 
 Następujące podmioty otrzymują dane bezpośrednio z Twojego komputera i przetwarzają je jako odrębni administratorzy na
-podstawie własnych polityk prywatności: GitHub (aktualizacje), Frankfurter i Coinbase (kursy), Cloudflare
+podstawie własnych polityk prywatności: Paddle (gdy Vela Pro będzie w sprzedaży: zakup, jako sprzedawca,
+oraz jego kasa na naszej stronie internetowej), GitHub (aktualizacje oraz instalator, do którego prowadzi
+nasza strona internetowa), Frankfurter i Coinbase (kursy), Cloudflare
 (sprawdzanie publicznego adresu IP),
 Google i strony internetowe, z których rozszerzenia wyświetlają obrazy, oraz usługi instalowanych przez Ciebie
 rozszerzeń i serwerów MCP.
@@ -380,6 +470,15 @@ Możesz otrzymać kopię dokumentów określających te zabezpieczenia, pisząc 
 | Wysyłane do nas e-maile z alertami (kwoty wydatków, kody błędów, skrót identyfikatora wstrzymanego komputera) | Do 90 dni |
 | E-maile, które do nas wysyłasz | Tak długo, jak jest to potrzebne do udzielenia odpowiedzi i obrony przed roszczeniami |
 | Statystyki użytkowania oraz liczniki rejestracji i tygodniowego wykorzystania kredytów tworzone przez nasz serwer | Trzy miesiące |
+| Gdy Vela Pro będzie w sprzedaży: licencja (identyfikatory subskrypcji i klienta w Paddle, status i daty, zwroty i obciążenia zwrotne, skróty z kluczem klucza licencyjnego i adresu e-mail) | Przez czas trwania subskrypcji, a następnie przez 6 lat po jej zakończeniu, dopóki można zgłaszać roszczenia z nią związane (art. 118 Kodeksu cywilnego); potem dane są usuwane |
+| Twój adres e-mail na potrzeby powiadomienia o subskrypcji | Nie jest przechowywany; odczytujemy go z Paddle, gdy do Ciebie piszemy |
+| Komputer objęty licencją (identyfikator urządzenia, data aktywacji i ostatniego sprawdzenia) | Do jego dezaktywacji albo razem z licencją |
+| Nowy klucz licencyjny, zaszyfrowany, wraz z identyfikatorem transakcji i skrótem kodu odbioru ze strony potwierdzenia zakupu | Do wysłania go e-mailem i upływu godziny, najwyżej 7 dni |
+| Komputery dodane do licencji; nieudane aktywacje według skrótu sieci; identyfikatory zdarzeń Paddle | 30 dni; 2 dni; 90 dni |
+| Tygodniowe wykorzystanie kredytów Vela AI przez licencję Pro (nasz serwer Vela AI, pod skrótem identyfikatora licencji z kluczem, wraz z rezerwacjami trwających żądań) | Do końca tygodnia |
+| Żądania Resend Key dla adresu (dzienny licznik pod skrótem adresu z kluczem) | Do 2 dni |
+| Odwiedziny naszej strony internetowej (Cloudflare) | Nie są przez nas rejestrowane ani przechowywane |
+| Kod odbioru i identyfikator transakcji na stronie potwierdzenia zakupu | W tej karcie przeglądarki, do jej zamknięcia |
 | Dane na Twoim komputerze | Do czasu ich usunięcia przez Ciebie |
 
 ## Twoje prawa
@@ -407,7 +506,8 @@ urządzenia do potwierdzenia, którego komputera dotyczy żądanie, i natychmias
 usuniesz folder `%APPDATA%\Vela`.
 
 **Identyfikacja.** Nie ma kont użytkowników, więc nie możemy odnaleźć Twoich danych na podstawie imienia i nazwiska
-ani adresu e-mail. Nie jesteśmy w stanie zidentyfikować Cię na podstawie liczników powiązanych ze skrótem adresu IP
+ani adresu e-mail. (Gdy Vela Pro będzie w sprzedaży: licencję możemy odnaleźć na podstawie adresu e-mail
+podanego przy zakupie, poprzez jego skrót z kluczem, albo na podstawie klucza licencyjnego.) Nie jesteśmy w stanie zidentyfikować Cię na podstawie liczników powiązanych ze skrótem adresu IP
 ani na podstawie rekordu urządzenia, dopóki nie wykażesz, do którego komputera on należy. Jeżeli możemy wykazać, że
 nie jesteśmy w stanie zidentyfikować Cię na podstawie takich danych, prawa z art. 15–20 RODO mają zastosowanie, gdy
 przekażesz nam dodatkowe informacje umożliwiające Twoją identyfikację w tych danych (art. 11 ust. 2 RODO). W przypadku
@@ -461,4 +561,4 @@ Vela lub w informacjach o wydaniu, zanim wejdą w życie.
 
 ## Kontakt
 
-Ferrate, Polska · **contact@ferrate.app**
+Marcin Wojtyniak, prowadzący działalność pod nazwą Ferrate · Polska · **contact@ferrate.app**
