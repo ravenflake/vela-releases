@@ -14,7 +14,7 @@ English version: [Terms of Sale](https://github.com/ravenflake/vela-releases/blo
   każdego okresu do czasu jej anulowania. Możesz ją anulować w każdej chwili w portalu klienta: Pro działa do końca
   opłaconego okresu, a potem Vela wraca do planu bezpłatnego.
 - Licencja obejmuje do **3 komputerów** i daje 100 kredytów Vela AI tygodniowo, wspólnych dla tych komputerów.
-- **Cena założycielska:** jeżeli zasubskrybujesz Pro, gdy jest sprzedawana jako Vela Pro, Twoja cena nie wzrośnie,
+- **Cena założycielska:** jeżeli zasubskrybujesz Pro do 31 stycznia 2027 r., Twoja cena nie wzrośnie,
   dopóki trwa Twoja subskrypcja, także gdy Vela Pro stanie się Ferrate Pro (punkt 8).
 - Jeżeli jesteś konsumentem, możesz odstąpić od umowy w ciągu 14 dni od zakupu, a przy pierwszym zakupie otrzymasz
   pełny zwrot. Nasze [Zasady zwrotów](https://github.com/ravenflake/vela-releases/blob/main/REFUNDS.pl.md) przewidują
@@ -130,7 +130,7 @@ anuluj subskrypcję przed tym odnowieniem; jeżeli jej nie anulujesz, nowa cena 
 pobierzemy nową cenę, nie informując Cię o niej w terminie, możesz anulować subskrypcję i otrzymać zwrot za to
 odnowienie.
 
-**Cena założycielska.** Jeżeli zasubskrybowałeś Pro, gdy była sprzedawana jako Vela Pro, nie podniesiemy ceny Twojej
+**Cena założycielska.** Jeżeli zasubskrybowałeś Pro do 31 stycznia 2027 r. (do 23:59 UTC), nie podniesiemy ceny Twojej
 subskrypcji z żadnej przyczyny, dopóki ona trwa: przy każdym odnowieniu, przy zmianie rozliczenia z miesięcznego na
 roczne i odwrotnie (5,99 USD miesięcznie lub 59,99 USD rocznie) oraz gdy Vela Pro stanie się Ferrate Pro, obejmującą
 więcej aplikacji Ferrate bez dodatkowej opłaty. Ceną jest kwota w Twojej walucie z potwierdzenia Paddle, z podatkiem.
