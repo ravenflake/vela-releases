@@ -1,6 +1,6 @@
 # Warunki sprzedaży Vela Pro
 
-**Data wejścia w życie:** 30 listopada 2026 r.
+**Data wejścia w życie:** 1 grudnia 2026 r.
 **Dotyczy:** subskrypcji Vela Pro.
 
 English version: [Terms of Sale](https://github.com/ravenflake/vela-releases/blob/main/TERMS-OF-SALE.md)
@@ -14,6 +14,8 @@ English version: [Terms of Sale](https://github.com/ravenflake/vela-releases/blo
   każdego okresu do czasu jej anulowania. Możesz ją anulować w każdej chwili w portalu klienta: Pro działa do końca
   opłaconego okresu, a potem Vela wraca do planu bezpłatnego.
 - Licencja obejmuje do **3 komputerów** i daje 100 kredytów Vela AI tygodniowo, wspólnych dla tych komputerów.
+- **Cena założycielska:** jeżeli zasubskrybujesz Pro, gdy jest sprzedawana jako Vela Pro, Twoja cena nie wzrośnie,
+  dopóki trwa Twoja subskrypcja, także gdy Vela Pro stanie się Ferrate Pro (punkt 8).
 - Jeżeli jesteś konsumentem, możesz odstąpić od umowy w ciągu 14 dni od zakupu, a przy pierwszym zakupie otrzymasz
   pełny zwrot. Nasze [Zasady zwrotów](https://github.com/ravenflake/vela-releases/blob/main/REFUNDS.pl.md) przewidują
   też zwrot za odnowienie roczne, jeżeli poprosisz o niego w ciągu 14 dni.
@@ -127,6 +129,15 @@ którego nowa cena ma obowiązywać. Zmiana nigdy nie dotyczy okresu, za który 
 anuluj subskrypcję przed tym odnowieniem; jeżeli jej nie anulujesz, nowa cena obowiązuje od tego odnowienia. Jeżeli
 pobierzemy nową cenę, nie informując Cię o niej w terminie, możesz anulować subskrypcję i otrzymać zwrot za to
 odnowienie.
+
+**Cena założycielska.** Jeżeli zasubskrybowałeś Pro, gdy była sprzedawana jako Vela Pro, nie podniesiemy ceny Twojej
+subskrypcji z żadnej przyczyny, dopóki ona trwa: przy każdym odnowieniu, przy zmianie rozliczenia z miesięcznego na
+roczne i odwrotnie (5,99 USD miesięcznie lub 59,99 USD rocznie) oraz gdy Vela Pro stanie się Ferrate Pro, obejmującą
+więcej aplikacji Ferrate bez dodatkowej opłaty. Ceną jest kwota w Twojej walucie z potwierdzenia Paddle, z podatkiem.
+Subskrypcja trwa do jej zakończenia: gdy ją anulujesz i upłynie opłacony okres, gdy Paddle ją anuluje po kolejnych
+nieudanych płatnościach albo gdy zakończymy ją zgodnie z punktem 9. Jeżeli potem zasubskrybujesz ponownie, obowiązuje
+cena z tego momentu. Rabat, np. 30% dla testerów wersji beta na pierwszy rok, ma pierwszeństwo, a po nim obowiązuje cena
+założycielska.
 
 ## 9. Zawieszenie i zakończenie subskrypcji przez nas
 

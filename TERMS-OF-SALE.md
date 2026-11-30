@@ -1,6 +1,6 @@
 # Vela Pro Terms of Sale
 
-**Effective date:** 30 November 2026
+**Effective date:** 1 December 2026
 **Applies to:** Vela Pro subscriptions.
 
 Polska wersja: [Warunki sprzedaży](https://github.com/ravenflake/vela-releases/blob/main/TERMS-OF-SALE.pl.md)
@@ -13,6 +13,8 @@ Polska wersja: [Warunki sprzedaży](https://github.com/ravenflake/vela-releases/
   period until you cancel it. Cancel any time in the customer portal: Pro keeps working until the end of the period
   you paid for, then Vela goes back to the free plan.
 - A license covers up to **3 PCs** and comes with 100 Vela AI credits a week, shared by them.
+- **Founding price:** if you subscribe while Pro is sold as Vela Pro, your price never goes up for as long as your
+  subscription continues, also when Vela Pro becomes Ferrate Pro (section 8).
 - If you're a consumer, you can withdraw within 14 days of your purchase, and for your first purchase you get a full
   refund. Our [Refund Policy](https://github.com/ravenflake/vela-releases/blob/main/REFUNDS.md) also refunds a yearly
   renewal if you ask within 14 days.
@@ -120,6 +122,14 @@ in taxes, or in what Vela Pro includes. We'll tell you by email and in Vela **at
 which a new price applies. It never changes the price of a period you've already paid for. If you don't agree, cancel
 before that renewal; if you don't cancel, the new price applies from it. If we charge a new price without having told
 you in time, you can cancel and get that renewal refunded.
+
+**The founding price.** If you subscribed while Pro was sold as Vela Pro, we won't raise your subscription's price for
+any reason for as long as it continues: through every renewal, when you switch between monthly and yearly billing (at
+US$5.99 a month or US$59.99 a year), and when Vela Pro becomes Ferrate Pro, which will include more apps from Ferrate
+at no extra cost to you. The price is the one in your currency on your Paddle receipt, tax included. Your subscription
+continues until it ends: you cancel and the paid period runs out, Paddle cancels it after payments keep failing, or
+we end it under section 9. If you subscribe again after that, the price at that time applies. A discount, such as
+the beta testers' 30% off the first year, applies first, and the founding price follows it.
 
 ## 9. When we suspend or end a subscription
 
