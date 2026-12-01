@@ -10,7 +10,8 @@ English version: [Privacy Policy](https://github.com/ravenflake/vela-releases/bl
 
 - **Większość danych przechowywanych przez Vela nigdy nie opuszcza Twojego komputera.** Ustawienia, historia schowka,
   notatki, fragmenty tekstu (snippets), szybkie odnośniki (quicklinks), czaty AI, kopie zapasowe i logi pozostają na
-  tym komputerze. Nie mamy do nich wglądu.
+  tym komputerze. Nie mamy do nich wglądu. Historia schowka jest szyfrowana dla Twojego konta Windows, chyba że to
+  wyłączysz.
 - **Nie ma kont użytkowników.** Vela nie prosi o Twoje imię i nazwisko ani o adres e-mail. (Gdy Vela Pro
   będzie w sprzedaży: jeżeli ją kupisz, płatność obsługuje Paddle jako sprzedawca (merchant of record); nasz serwer
   licencji przechowuje Twój klucz licencyjny i adres e-mail wyłącznie jako skróty z kluczem, a komputery objęte
@@ -53,6 +54,8 @@ Claude firmy Anthropic.
 Vela przechowuje swoje dane w folderze `%APPDATA%\Vela` na Twoim komputerze:
 
 - ustawienia i skróty (shortcuts);
+- to, co otwierasz z paska wyszukiwania (aplikacje, polecenia, ustawienia i pliki), oraz to, co wpisano, aby to znaleźć,
+  aby częściej używane wyniki pojawiały się wyżej;
 - historię schowka, jeżeli ją włączysz (do tego czasu jest wyłączona);
 - notatki, fragmenty tekstu i szybkie odnośniki;
 - czaty AI i ich załączniki;
@@ -68,6 +71,18 @@ Twojego konta użytkownika (Windows Data Protection). Pozostałe dane może
 odczytać każdy, kto może zalogować się na tym komputerze jako Ty, oraz każdy uruchomiony przez Ciebie program.
 Wykonane przez Ciebie eksporty są zapisywane we wskazanym przez Ciebie miejscu. Nie otrzymujemy żadnych z tych danych,
 chyba że prześlesz je do Vela AI.
+
+Historia schowka również jest szyfrowana, dopóki włączone jest ustawienie Settings → Clipboard History → Encrypt
+Clipboard History (domyślnie jest włączone): jej tekst, tytuły, tekst rozpoznany na obrazach, aplikacje, z których
+kopiowano, listy plików i obrazy są szyfrowane kluczem, który Windows Data Protection wiąże z Twoim kontem
+użytkownika; dotyczy to także ich kopii w kopiach zapasowych Vela. Chroni to historię przed innymi kontami Windows na
+tym komputerze, przed osobą, która ma kopię folderu danych lub kopii zapasowej, oraz przed odczytem dysku na innym
+komputerze. Nie chroni jej przed Tobą, przed każdym, kto może zalogować się jako Ty, ani przed programami działającymi
+na Twoim koncie, które mogą poprosić system Windows o odszyfrowanie danych tak jak Vela. Bez szyfrowania Vela
+przechowuje to, czego potrzebuje do porządkowania historii: kiedy każdy wpis skopiowano i użyto, jego rodzaj i rozmiar
+oraz to, czy jest przypięty. Jeżeli Windows Data Protection nie jest dostępne na tym komputerze, Vela przechowuje
+historię schowka bez szyfrowania i informuje o tym w ustawieniach. Eksporty obejmujące historię schowka zawierają ją
+w postaci odszyfrowanej.
 
 Podczas odinstalowywania Vela możesz zdecydować o usunięciu tego folderu. Możesz go też w każdej chwili usunąć
 samodzielnie.

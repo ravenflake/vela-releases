@@ -8,7 +8,8 @@ Polska wersja: [Polityka prywatności](https://github.com/ravenflake/vela-releas
 ## Summary
 
 - **Most of what Vela stores never leaves your PC.** Settings, clipboard history, notes, snippets, quicklinks, AI
-  chats, backups and logs stay on this PC. We can't see them.
+  chats, backups and logs stay on this PC. We can't see them. Clipboard history is encrypted for your Windows account
+  unless you turn that off.
 - **There are no accounts.** Vela doesn't ask for your name or email address. (Once Vela Pro is for sale: if
   you buy it, Paddle, the merchant of record, handles the payment; our license server keeps your license key and
   email only as keyed hashes, and the PCs on your license by their pseudonymous device ids. It reads your email
@@ -45,6 +46,8 @@ models.
 Vela stores its data in `%APPDATA%\Vela` on your PC:
 
 - settings and shortcuts;
+- what you open from the search bar (apps, commands, settings and files) and what you typed to find it, so results you
+  use come first;
 - clipboard history, if you turn it on (it is off until you do);
 - notes, snippets and quicklinks;
 - AI chats and their attachments;
@@ -59,6 +62,16 @@ the API keys of your own AI providers and the Vela AI device token), which Windo
 (Windows Data Protection). Anyone who can sign in as you on this PC, and any
 program you run, can read the rest. Exports you make are saved where you choose. We don't receive any of this data
 unless you send it to Vela AI.
+
+Clipboard history is encrypted too, while Settings → Clipboard History → Encrypt Clipboard History is on (it is on by
+default): its text, titles, the text recognized in images, the apps you copied from, file lists and images are
+encrypted with a key that Windows Data Protection ties to your user account, and so are the copies of it in Vela's
+backups. This keeps other Windows accounts on the PC, someone with a copy of the data folder or a backup, and anyone
+reading the disk on another computer from reading it. It doesn't protect it from you, from anyone who can sign in as
+you, or from programs running under your account, which can ask Windows to decrypt it as Vela does. Vela keeps in the
+clear what it needs to sort and tidy the history: when each entry was copied and used, its kind and size, and whether
+it is pinned. If Windows Data Protection isn't available on the PC, Vela stores clipboard history unencrypted and
+Settings says so. Exports that include clipboard history contain it decrypted.
 
 When you uninstall Vela, you can choose to delete this folder. You can also delete it yourself at any time.
 
