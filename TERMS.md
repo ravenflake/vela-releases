@@ -135,8 +135,9 @@ in countries and regions where Anthropic makes its services available.
 
 ### How it works
 
-Vela AI is the only AI in Vela. Your requests go to our server and on to Anthropic, which runs the Claude models.
-The [Privacy Policy](https://github.com/ravenflake/vela-releases/blob/main/PRIVACY.md) explains what is sent and
+Vela AI is Vela's AI service. Your requests to it go to our server and on to Anthropic, which runs the Claude models.
+With Vela Pro you can also use your own API keys or local models; those requests go directly to the provider you
+chose, not to Vela AI, and section 7 and the Terms of Sale apply to them. The [Privacy Policy](https://github.com/ravenflake/vela-releases/blob/main/PRIVACY.md) explains what is sent and
 kept. We may replace a model with a newer model of a similar kind.
 
 ### Credits
@@ -203,7 +204,9 @@ them.
 
 Vela also relies on services of others: Anthropic and Cloudflare for Vela AI, GitHub for updates, rate providers for
 currency and cryptocurrency prices, and websites that extensions show images from. Links in Vela open other
-websites. We are not responsible for those services or websites, their availability or their content.
+websites. We are not responsible for those services or websites, their availability or their content. The same goes
+for AI providers you use with your own API keys or local models (Vela Pro): your agreement with each provider, its
+terms, fees and handling of your data apply to those requests.
 
 ## 8. Your data and backups
 

@@ -1,6 +1,6 @@
 # Polityka prywatności Vela
 
-**Data wejścia w życie:** 30 listopada 2026 r.
+**Data wejścia w życie:** 1 grudnia 2026 r.
 **Dotyczy:** Vela dla systemu Windows, usługi Vela AI, z której korzysta aplikacja, oraz naszej strony internetowej
 vela.ferrate.app.
 
@@ -19,6 +19,11 @@ English version: [Privacy Policy](https://github.com/ravenflake/vela-releases/bl
 - **Vela AI przesyła Twoje zapytania do Anthropic.** Gdy korzystasz z funkcji AI, Twój prompt (polecenie), Twoje
   załączniki oraz treści odczytane przez narzędzia AI trafiają przez nasz serwer do firmy Anthropic, która obsługuje
   modele Claude. Nasz serwer nie przechowuje promptów ani odpowiedzi.
+- **Twoje własne klucze AI pozostają na Twoim komputerze.** W Vela Pro możesz korzystać z własnego klucza API od
+  Anthropic lub usługi zgodnej z OpenAI albo z modeli lokalnych przez Ollama. Klucze są przechowywane na Twoim
+  komputerze w postaci zaszyfrowanej i nigdy nie są do nas wysyłane. Te zapytania trafiają bezpośrednio z Twojego
+  komputera do wybranego przez Ciebie dostawcy, na podstawie Twojej umowy z nim. Nigdy nie otrzymujemy ich treści ani
+  Twoich kluczy.
 - **Nasz serwer rozpoznaje ten komputer wyłącznie po pseudonimowym identyfikatorze urządzenia**, a nie po Twoim
   imieniu i nazwisku, i prowadzi ewidencję jego kredytów. Twój adres IP jest wykorzystywany wyłącznie w postaci skrótu
   (hash), w celu zapobiegania nadużyciom. Możesz usunąć rekord tego komputera za pomocą funkcji **Delete My Vela AI
@@ -51,13 +56,15 @@ Vela przechowuje swoje dane w folderze `%APPDATA%\Vela` na Twoim komputerze:
 - historię schowka, jeżeli ją włączysz (do tego czasu jest wyłączona);
 - notatki, fragmenty tekstu i szybkie odnośniki;
 - czaty AI i ich załączniki;
+- w Vela Pro klucze API i adresy serwerów Twoich własnych dostawców AI;
 - automatyczne kopie zapasowe swojej bazy danych;
 - zainstalowane przez Ciebie rozszerzenia, ich ustawienia i dane;
 - ostatnie prognozy pogody dla zaokrąglonych współrzędnych miejsc, dla których sprawdzano pogodę;
 - pliki logów, z których Vela usuwa ścieżki, nazwy użytkowników i komputerów, adresy e-mail, klucze i długie liczby.
 
-Dane te nie są szyfrowane, z wyjątkiem haseł i tokenów (takich jak hasła rozszerzeń, dane uwierzytelniające serwerów
-MCP i token urządzenia Vela AI), które system Windows szyfruje dla Twojego konta użytkownika. Pozostałe dane może
+Dane te nie są szyfrowane, z wyjątkiem haseł, kluczy i tokenów (takich jak hasła rozszerzeń, dane uwierzytelniające
+serwerów MCP, klucze API Twoich własnych dostawców AI i token urządzenia Vela AI), które system Windows szyfruje dla
+Twojego konta użytkownika (Windows Data Protection). Pozostałe dane może
 odczytać każdy, kto może zalogować się na tym komputerze jako Ty, oraz każdy uruchomiony przez Ciebie program.
 Wykonane przez Ciebie eksporty są zapisywane we wskazanym przez Ciebie miejscu. Nie otrzymujemy żadnych z tych danych,
 chyba że prześlesz je do Vela AI.
@@ -70,6 +77,8 @@ samodzielnie.
 | Jakie dane | Odbiorca | Kiedy | Cel i podstawa prawna |
 |---|---|---|---|
 | Zapytania do Vela AI: prompty, załączniki, wyniki działania narzędzi, wyszukiwania w internecie | Nasz serwer, a następnie Anthropic | Gdy korzystasz z funkcji AI | Udzielenie odpowiedzi na Twoje zapytanie (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
+| W Vela Pro zapytania z Twoim własnym kluczem lub do modelu lokalnego: prompty, załączniki, wyniki działania narzędzi oraz Twój klucz API | Wybrany przez Ciebie dostawca (Anthropic, usługa zgodna z OpenAI lub Ollama na Twoim komputerze albo w Twojej sieci), bezpośrednio; nigdy nasz serwer | Gdy korzystasz z jego modelu, zapisujesz lub sprawdzasz jego klucz albo pobierasz listę jego modeli | Przetwarzanie przez Twojego dostawcę na podstawie Twojej umowy z nim; my nie otrzymujemy żadnych z tych danych |
+| W funkcji Screen Awareness: zrzut ekranu okna, o które pytasz, zaznaczony w nim tekst oraz nazwa aplikacji i tytuł okna | Nasz serwer, a następnie Anthropic (przy Twoim własnym kluczu bezpośrednio ten dostawca, jak w wierszu powyżej) | Tylko gdy użyjesz Ask About the Focused Window, a potem wyślesz wiadomość; nigdy wcześniej | Udzielenie odpowiedzi na Twoje zapytanie (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
 | Identyfikator urządzenia, wersja aplikacji, numer kompilacji systemu Windows | Nasz serwer | Gdy ten komputer po raz pierwszy korzysta z Vela AI lub wyświetla swoje saldo | Przyznanie temu komputerowi własnej puli kredytów (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
 | Token urządzenia i wersja aplikacji | Nasz serwer | Przy każdym zapytaniu do Vela AI oraz przy wyświetlaniu salda | Ustalenie, która pula kredytów jest przypisana do tego komputera, i zapewnienie działania Vela AI z tą wersją (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
 | Adres IP, wykorzystywany wyłącznie w postaci skrótu | Nasz serwer | Przy każdym zapytaniu do Vela AI i każdym sprawdzeniu pogody | Zapobieganie nadużyciom bezpłatnych kredytów i usługi pogodowej (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO) |
@@ -107,8 +116,9 @@ podjętych na podstawie zgody przed jej wycofaniem (art. 7 ust. 3 RODO).
 
 ### Vela AI
 
-Vela AI to jedyne rozwiązanie oparte na AI dostępne w Vela. Obsługuje funkcje Quick AI, AI Chat, AI Commands,
-Translate, narzędzia AI oraz rozszerzenia, które korzystają z AI. Gdy korzystasz z którejkolwiek z nich, Vela wysyła
+Vela AI to usługa AI w Vela. Obsługuje funkcje Quick AI, AI Chat, AI Commands, Translate, narzędzia AI oraz
+rozszerzenia, które korzystają z AI, chyba że korzystasz z modelu jednego z Twoich własnych dostawców (Twoje własne
+klucze AI, niżej). Gdy korzystasz z Vela AI, Vela wysyła
 zapytanie do naszego serwera pod adresem `vela-ai.ferrate.app`, który przekazuje je do Anthropic i strumieniowo
 przesyła odpowiedź z powrotem.
 
@@ -165,6 +175,56 @@ z tymi warunkami, w brzmieniu opublikowanym w chwili sporządzania niniejszej po
 
 Anthropic odpowiada za własne przetwarzanie na podstawie tych warunków oraz swojego [Privacy
 Center](https://privacy.claude.com) (centrum prywatności). Nie mamy nad nim kontroli.
+
+### Twoje własne klucze AI (Vela Pro)
+
+W Vela Pro (oraz w okresie beta) możesz zamiast Vela AI korzystać z własnego klucza API od Anthropic lub usługi
+zgodnej z OpenAI (np. OpenAI, OpenRouter lub LM Studio) albo z modeli lokalnych przez Ollama.
+
+- **Twoje klucze pozostają na Twoim komputerze.** Vela przechowuje je zaszyfrowane za pomocą Windows Data Protection
+  dla Twojego konta użytkownika, wraz z wpisanymi przez Ciebie adresami serwerów. Nigdy nie są do nas wysyłane. Klucz
+  do usługi zgodnej z OpenAI jest wysyłany wyłącznie do serwera, dla którego go wpisano.
+- **Zapytania trafiają bezpośrednio do Twojego dostawcy.** Gdy korzystasz z jego modelu, Vela wysyła zapytanie,
+  zawierające te same rodzaje treści co zapytanie do Vela AI (to, co wpisujesz, wcześniejsze wiadomości rozmowy,
+  załączniki oraz to, co zwracają narzędzia AI i serwery MCP), wraz z Twoim kluczem, bezpośrednio z Twojego komputera
+  do wybranego przez Ciebie dostawcy (w przypadku Ollama pod ustawiony przez Ciebie adres, zwykle na tym komputerze).
+  Vela łączy się z nim także wtedy, gdy zapisujesz lub sprawdzasz klucz, oraz aby pobrać listę jego modeli. Nic z tego
+  nie przechodzi przez nasz serwer i nie otrzymujemy z tych zapytań niczego: ani ich treści, ani Twojego klucza. Nie
+  zużywają one kredytów Vela AI. (Jeżeli włączysz anonimowe statystyki użytkowania, ich dzienne liczniki zapytań AI
+  obejmują także te zapytania, bez dostawcy, modelu ani jakiejkolwiek treści.)
+- **Twój dostawca przetwarza je na podstawie Twojej umowy z nim.** Dostawca przetwarza te zapytania jako Twój własny
+  dostawca, w zależności od jego warunków jako Twój podmiot przetwarzający albo jako odrębny administrator, na
+  podstawie swoich warunków i polityki prywatności, a nie naszych. Nie jesteśmy stroną tej umowy i nie mamy wpływu na
+  to, jak, gdzie ani jak długo przetwarza on Twoje dane. Zapoznaj się z jego warunkami przed rozpoczęciem korzystania,
+  zwłaszcza w przypadku danych osobowych.
+
+Bez Vela Pro zapisane klucze pozostają na Twoim komputerze, zaszyfrowane i nieużywane, a Vela korzysta z Vela AI.
+Klucz możesz w każdej chwili usunąć w Settings → AI.
+
+### Screen Awareness
+
+Funkcja Screen Awareness (**Ask About the Focused Window**) pozwala zapytać Vela AI o aplikację, w której pracujesz.
+Jest częścią Vela Pro, a w okresie beta można ją bezpłatnie wypróbować.
+
+**Co odczytuje i kiedy.** Tylko gdy z niej skorzystasz (z launchera lub za pomocą jej skrótu klawiszowego), Vela
+odczytuje na Twoim komputerze okno, które masz na pierwszym planie: zrzut ekranu tego okna, zaznaczony w nim tekst
+oraz nazwę aplikacji i tytuł okna. Dołączane jest tylko to jedno okno, a nie cały ekran. Vela pokazuje te dane w AI
+Chat jako załączniki, a każdy z nich możesz usunąć.
+
+**Kiedy dane opuszczają Twój komputer.** Gdy Vela odczytuje okno, nic nie jest wysyłane. Dopiero gdy wyślesz
+wiadomość, pozostawione załączniki trafiają wraz z nią do Vela AI, jak opisano powyżej: przez nasz serwer, który ich
+nie przechowuje, do Anthropic. Jeżeli czat korzysta z Twojego własnego klucza (Vela Pro), trafiają bezpośrednio do tego
+dostawcy, jak opisano w części „Twoje własne klucze AI”. Jeżeli ich nie wyślesz, nigdy nie opuszczą Twojego komputera. Jeżeli je wyślesz, zostaną
+zapisane wraz z czatem na Twoim komputerze, tak jak inne załączniki.
+
+**Twój wybór.** Przed pierwszym użyciem Vela informuje, co i dokąd wysyła, i niczego nie odczytuje, dopóki na to nie
+pozwolisz. Funkcję Screen Awareness możesz w każdej chwili wyłączyć w Settings → AI → Use Screen Awareness.
+
+**Czego nigdy nie odczytuje.** Własnych okien Vela, menedżerów haseł, okien logowania systemu Windows, okien
+przeglądania prywatnego oraz okien, które proszą system Windows, aby ich nie przechwytywać.
+
+Zrzut ekranu może zawierać informacje o innych osobach, np. nazwiska w wiadomości e-mail. Wysyłaj go tylko wtedy, gdy
+możesz je udostępnić.
 
 ### Twój identyfikator urządzenia i kredyty
 
@@ -437,7 +497,8 @@ oraz jego kasa na naszej stronie internetowej), GitHub (aktualizacje oraz instal
 nasza strona internetowa), Frankfurter i Coinbase (kursy), Cloudflare
 (sprawdzanie publicznego adresu IP),
 Google i strony internetowe, z których rozszerzenia wyświetlają obrazy, oraz usługi instalowanych przez Ciebie
-rozszerzeń i serwerów MCP.
+rozszerzeń i serwerów MCP. W Vela Pro dostawca AI, z którego korzystasz za pomocą własnego klucza, otrzymuje Twoje
+zapytania bezpośrednio z Twojego komputera i przetwarza je na podstawie Twojej umowy z nim, a nie w naszym imieniu.
 
 Możemy również ujawniać dane, jeżeli wymagają tego przepisy prawa.
 
@@ -549,8 +610,9 @@ danych osobowych zgłosimy je organowi nadzorczemu i zawiadomimy osoby, których
 ## Nasza odpowiedzialność
 
 Odpowiadamy za przetwarzanie przez nas Twoich danych w sposób opisany w niniejszej polityce. To, co postanowisz
-przesłać do Vela AI, rozszerzeń, serwerów MCP lub innych usług, zależy od Twojej decyzji. Niezależni dostawcy, tacy
-jak GitHub, dostawcy kursów, Google, autorzy rozszerzeń i serwerów MCP oraz strony internetowe, odpowiadają za własne
+przesłać do Vela AI, Twoich własnych dostawców AI, rozszerzeń, serwerów MCP lub innych usług, zależy od Twojej
+decyzji. Niezależni dostawcy, tacy jak GitHub, dostawcy kursów, Google, dostawcy AI, z których korzystasz za pomocą
+własnych kluczy, autorzy rozszerzeń i serwerów MCP oraz strony internetowe, odpowiadają za własne
 przetwarzanie, podobnie jak Anthropic odpowiada za przetwarzanie, którego dokonuje na podstawie własnych warunków.
 
 ## Zmiany niniejszej polityki

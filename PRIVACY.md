@@ -1,6 +1,6 @@
 # Vela Privacy Policy
 
-**Effective date:** 30 November 2026
+**Effective date:** 1 December 2026
 **Applies to:** Vela for Windows, the Vela AI service it uses, and our website vela.ferrate.app.
 
 Polska wersja: [Polityka prywatności](https://github.com/ravenflake/vela-releases/blob/main/PRIVACY.pl.md)
@@ -16,6 +16,10 @@ Polska wersja: [Polityka prywatności](https://github.com/ravenflake/vela-releas
 - **Vela AI sends your requests to Anthropic.** When you use an AI feature, your prompt, your attachments and what AI
   tools read go through our server to Anthropic, which runs the Claude models. Our server doesn't store prompts or
   answers.
+- **Your own AI keys stay on your PC.** With Vela Pro you can use your own API key from Anthropic or an
+  OpenAI-compatible service, or local models with Ollama. Keys are stored encrypted on your PC and never sent to us.
+  Those requests go directly from your PC to the provider you chose, under your agreement with it. We never receive
+  their content or your keys.
 - **Our server knows this PC only by a pseudonymous device id**, not by your name, and keeps track of its credits.
   Your IP address is used only in hashed form, to prevent abuse. You can delete this PC's record with **Delete My
   Vela AI Data**, and it is deleted automatically after 12 months without Vela AI use.
@@ -44,13 +48,15 @@ Vela stores its data in `%APPDATA%\Vela` on your PC:
 - clipboard history, if you turn it on (it is off until you do);
 - notes, snippets and quicklinks;
 - AI chats and their attachments;
+- with Vela Pro, the API keys and server addresses of your own AI providers;
 - automatic backups of its database;
 - extensions you install, their settings and their data;
 - recent weather forecasts, for the rounded coordinates of the places you looked up;
 - log files, from which Vela removes paths, user and PC names, email addresses, keys and long numbers.
 
-This data is not encrypted, except passwords and tokens (such as extension passwords, MCP server credentials and the
-Vela AI device token), which Windows encrypts for your user account. Anyone who can sign in as you on this PC, and any
+This data is not encrypted, except passwords, keys and tokens (such as extension passwords, MCP server credentials,
+the API keys of your own AI providers and the Vela AI device token), which Windows encrypts for your user account
+(Windows Data Protection). Anyone who can sign in as you on this PC, and any
 program you run, can read the rest. Exports you make are saved where you choose. We don't receive any of this data
 unless you send it to Vela AI.
 
@@ -61,6 +67,8 @@ When you uninstall Vela, you can choose to delete this folder. You can also dele
 | What | Sent to | When | Purpose and legal basis |
 |---|---|---|---|
 | Vela AI requests: prompts, attachments, tool results, web searches | Our server, then Anthropic | When you use an AI feature | To answer your request (contract, Art. 6(1)(b) GDPR) |
+| With Vela Pro, requests with your own key or local model: prompts, attachments, tool results, and your API key | The provider you chose (Anthropic, an OpenAI-compatible service, or Ollama on your PC or network), directly; never our server | When you use one of its models, save or check its key, or list its models | Your provider's processing under your agreement with it; we receive none of it |
+| With Screen Awareness: a screenshot of the window you ask about, the text selected in it, and the app's name and window title | Our server, then Anthropic (with your own key, that provider directly, as in the row above) | Only when you use Ask About the Focused Window and then send your message, never before | To answer your request (contract, Art. 6(1)(b)) |
 | Device id, app version, Windows build | Our server | When this PC first uses Vela AI or shows its balance | To give this PC its own credits (contract, Art. 6(1)(b)) |
 | Device token and app version | Our server | With every Vela AI request, and when the balance is shown | To identify this PC's credits and keep Vela AI working with this version (contract, Art. 6(1)(b)) |
 | IP address, used only as a hash | Our server | With every Vela AI request and weather lookup | To prevent abuse of free credits and of the weather service (legitimate interest, Art. 6(1)(f)) |
@@ -97,8 +105,8 @@ basis of your consent before you withdrew it (Art. 7(3) GDPR).
 
 ### Vela AI
 
-Vela AI is the only AI in Vela. It powers Quick AI, AI Chat, AI Commands, Translate, AI tools and extensions that ask
-AI. When you use one of these, Vela sends the request to our server at `vela-ai.ferrate.app`, which forwards it to
+Vela AI is Vela's AI service. It powers Quick AI, AI Chat, AI Commands, Translate, AI tools and extensions that ask
+AI, unless you use one of your own providers' models (Your own AI keys, below). When you use Vela AI, Vela sends the request to our server at `vela-ai.ferrate.app`, which forwards it to
 Anthropic and streams the answer back.
 
 **A request can contain:**
@@ -146,6 +154,53 @@ when this policy was written:
 
 Anthropic is responsible for its own processing under those terms and its
 [Privacy Center](https://privacy.claude.com). We don't control it.
+
+### Your own AI keys (Vela Pro)
+
+With Vela Pro (and during the beta) you can use your own API key from Anthropic or an OpenAI-compatible service (such
+as OpenAI, OpenRouter or LM Studio), or local models with Ollama, instead of Vela AI.
+
+- **Your keys stay on your PC.** Vela stores them encrypted with Windows Data Protection for your user account, with
+  the server addresses you enter. They are never sent to us. A key for an OpenAI-compatible service is only ever sent
+  to the server it was entered for.
+- **Requests go directly to your provider.** When you use one of its models, Vela sends the request, with the same
+  kinds of content as a Vela AI request (what you type, the conversation, attachments, and what AI tools and MCP
+  servers return) and your key, straight from your PC to the provider you chose (for Ollama, to the address you set,
+  usually this PC). Vela also contacts it when you save or check a key and to list its models. None of this goes
+  through our server, and we receive nothing from these requests: not their content and not your key. They use no
+  Vela AI credits. (If you turn on anonymous usage statistics, their daily counts of AI requests include these too,
+  without the provider, the model or any content.)
+- **Your provider handles them under your agreement with it.** The provider processes these requests as your own
+  provider, as your processor or as a controller in its own right, depending on its terms, under its terms and
+  privacy policy, not ours. We aren't a party to that agreement, and we don't control how it processes your data,
+  where, or for how long. Check its terms before you use it, especially for personal data.
+
+Without Vela Pro, saved keys stay on your PC, encrypted and unused, and Vela uses Vela AI. You can remove a key in
+Settings → AI at any time.
+
+### Screen Awareness
+
+Screen Awareness (**Ask About the Focused Window**) lets you ask Vela AI about the app you're working in. It is part of
+Vela Pro and free to try during the beta.
+
+**What it reads, and when.** Only when you use it (from the launcher or its hotkey), Vela reads the window in front of
+you on your PC: a screenshot of that window, the text selected in it, and the app's name and the window's title. Only
+that window is attached, not your whole screen. Vela shows these in AI Chat as attachments, and you can remove any of
+them.
+
+**When it leaves your PC.** Nothing is sent when Vela reads the window. Only when you send your message do the
+attachments you kept go with it to Vela AI, as described above: through our server, which doesn't store them, to
+Anthropic. If the chat uses one of your own keys (Vela Pro), they go directly to that provider instead, as described in
+"Your own AI keys". If you don't send them, they never leave your PC. If you send them, they are saved with the chat on your
+PC, like other attachments.
+
+**Your choice.** Before the first use, Vela tells you what it sends and where, and reads nothing until you allow it.
+You can turn Screen Awareness off at any time in Settings → AI → Use Screen Awareness.
+
+**What it never reads.** Vela's own windows, password managers, Windows sign-in prompts, private browsing windows,
+and windows that ask Windows not to be captured.
+
+A screenshot can show other people's information, such as names in an email. Send it only if you may share it.
 
 ### Your device id and credits
 
@@ -388,7 +443,8 @@ processing agreements:
 These receive data directly from your PC and process it as independent controllers under their own privacy
 policies: Paddle (once Vela Pro is for sale: the purchase, as merchant of record, and its checkout on our
 website), GitHub (updates and the installer our website links to), Frankfurter and Coinbase (rates), Cloudflare (the public IP address lookup), Google and the websites extensions show images from, and the services of extensions and MCP servers you
-install.
+install. With Vela Pro, the AI provider you use with your own key receives your requests directly from your PC and
+handles them under your agreement with it, not for us.
 
 We may also disclose data where the law requires it.
 
@@ -494,9 +550,9 @@ secure. If a breach occurs, we'll notify the supervisory authority and affected 
 ## Our responsibility
 
 We are responsible for our processing of your data as described in this policy. What you choose to send to Vela AI,
-extensions, MCP servers or other services is your decision. Independent providers, such as GitHub, the rate
-providers, Google, extension and MCP server authors and websites, are responsible for their own processing, and so
-is Anthropic for processing it does under its own terms.
+your own AI providers, extensions, MCP servers or other services is your decision. Independent providers, such as
+GitHub, the rate providers, Google, the AI providers you use with your own keys, extension and MCP server authors and
+websites, are responsible for their own processing, and so is Anthropic for processing it does under its own terms.
 
 ## Changes to this policy
 

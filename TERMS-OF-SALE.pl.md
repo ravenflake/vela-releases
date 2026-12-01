@@ -48,6 +48,15 @@ jest ta organizacja, a Ty potwierdzasz, że możesz zaakceptować niniejsze waru
   AI tygodniowo** na licencję, wspólnych dla jej komputerów (sekcja 6).
 - **Narzędzia AI**: wbudowane narzędzia Vela, dostęp do internetu i serwery MCP w Quick AI i AI Chat, z Twoją zgodą na
   każde działanie, które wywołuje skutki.
+- **Screen Awareness**: pytania do Vela AI o aplikację, w której pracujesz, ze zrzutem ekranu jej okna, zaznaczonym
+  tekstem i tytułem okna, wysyłanymi dopiero wtedy, gdy wyślesz wiadomość.
+- **Własne klucze** („bring your own key”): korzystanie w funkcjach AI Vela z własnego klucza API od Anthropic lub
+  usługi zgodnej z OpenAI albo z modeli lokalnych przez Ollama. Te żądania trafiają bezpośrednio z Twojego komputera do
+  wybranego przez Ciebie dostawcy, a nie przez nasze serwery; nie zużywają kredytów Vela AI i nie obowiązują ich limity
+  Vela AI. Podlegają one Twojej umowie z tym dostawcą: stosuje się jego warunki, zasady korzystania, opłaty i zasady
+  przetwarzania Twoich danych, a ewentualne opłaty uiszczasz bezpośrednio na jego rzecz. Nie świadczymy, nie prowadzimy
+  ani nie kontrolujemy usług tych dostawców ani ich modeli i nie odpowiadamy za ich usługi, dostępność, wyniki, opłaty
+  ani za to, jak przetwarzają Twoje dane.
 - Kolejne funkcje Pro, gdy je udostępnimy, opisane w Vela w miejscach, w których się pojawią.
 
 Vela AI w Vela Pro nie podlega limitom dla sieci obowiązującym w bezpłatnym planie. Pozostałe limity z pkt 6

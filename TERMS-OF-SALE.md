@@ -45,6 +45,14 @@ customer, and you confirm that you may accept these terms for it.
   week** per license, shared by its PCs (section 6).
 - **AI tools**: Vela's built-in tools, web access and MCP servers in Quick AI and AI Chat, with your approval for
   anything with side effects.
+- **Screen Awareness**: ask Vela AI about the app you're working in, with a screenshot of its window, the selected
+  text and its title, sent only when you send your message.
+- **Your own keys** ("bring your own key"): use your own API key from Anthropic or an OpenAI-compatible service, or
+  local models with Ollama, in Vela's AI features. These requests go directly from your PC to the provider you chose,
+  not through our servers; they use no Vela AI credits and Vela AI's limits don't apply to them. Your agreement with
+  that provider governs them: its terms, usage policies, fees and handling of your data apply, and you pay it any
+  fees directly. We don't provide, operate or control those providers or their models, and we aren't responsible for
+  their services, availability, output, fees or how they handle your data.
 - Further Pro features when we release them, described in Vela where they appear.
 
 Vela Pro's Vela AI is outside the per-network limits that apply to the free plan. The other limits in section 6 of

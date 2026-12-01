@@ -44,7 +44,8 @@ Vela" in the launcher.
 ## The beta
 
 Vela 0.9 is a beta. Vela Pro isn't for sale yet, and while Vela is in beta its Pro features are free to try. They
-carry a small PRO mark: Vela AI and AI tools. Settings → Beta shows what the beta includes and your Vela AI credits.
+carry a small PRO mark: Vela AI, Screen Awareness, AI tools and your own keys. Settings → Beta shows what the beta includes and your
+Vela AI credits.
 
 ## The launcher
 
@@ -103,13 +104,22 @@ answers, images and web searches use more.
 
 - **Quick AI:** type a question in the launcher and press Tab.
 - **AI Chat:** a window for longer conversations. Type "AI Chat" in the launcher.
+- **Attachments:** add photos, PDFs, Word, Excel and PowerPoint files with "+" or Ctrl+U, or drop them in. Claude
+  reads every page of a PDF, so a long PDF uses more credits; Vela shows how many before you send.
 - **AI Commands:** select text in any app, then run a command such as "Fix Spelling and Grammar".
 - **Translate:** translate text you type or select.
 - **AI tools:** with tools on, the AI can search your files, your clipboard history (while Clipboard History is on)
   and more, without asking each time. Anything that changes your PC asks first. Once an answer has read your data,
   Vela asks before the AI uses the web again, so your data can't leave your PC through a search without your OK.
 
-Every AI feature in Vela runs on Vela AI, including extensions that ask AI.
+Every AI feature in Vela runs on Vela AI, including extensions that ask AI, unless you use your own keys (below).
+
+**Your own keys (Vela Pro).** With Vela Pro, and during the beta, you can also use your own API key from Anthropic,
+any OpenAI-compatible service (OpenAI, OpenRouter, LM Studio and others) or local models with Ollama. Set them up in
+Settings → AI → Your Keys and Local Models; their models then show in every model menu, next to Vela AI's. Requests
+with your own key go straight from your PC to that provider, under your agreement with them, and use no Vela AI
+credits. Keys are stored encrypted on your PC (Windows Data Protection) and never sent to Ferrate. Without Pro, saved
+keys stay on your PC, unused, and Vela uses Vela AI.
 
 **Credits.** Your balance is in Settings → AI, Settings → Beta and AI Chat's model menu, and each answer shows what
 it used. When a request needs more credits than you have left, Vela tells you when they renew. If you send many
@@ -118,10 +128,25 @@ requests in a row, or Vela AI is busy, Vela tells you when to try again.
 **When Vela AI can't help.** Claude declines requests that break Anthropic's Usage Policy. Three declined requests
 within 24 hours pause Vela AI on that PC for 24 hours.
 
-**Privacy.** What you send to AI goes through Ferrate's server to Anthropic and isn't stored by Ferrate. Vela AI
+**Privacy.** What you send to Vela AI goes through Ferrate's server to Anthropic and isn't stored by Ferrate; what
+you send with your own key goes only to that provider. Vela AI
 knows this PC only by a device id, not by your name, and uses your IP address only as a salted hash to limit abuse.
 **Delete My Vela AI Data** (Settings → Beta or Settings → AI) deletes this PC's record on Ferrate's server; this
 week's spent credits stay counted until the week ends. Your chats stay on your PC.
+
+## Screen Awareness
+
+Ask AI about the app you're working in. Run **Ask About the Focused Window** from the launcher, or press its hotkey
+(Ctrl twice, if you choose it) in any app: AI Chat opens with a screenshot of that window, the text selected in it and
+its title, each as a chip you can remove. Nothing is sent until you send your question; then it goes through
+Ferrate's server, which doesn't store it, to Anthropic, like any Vela AI request.
+
+- The first time, Vela tells you exactly this and asks before it reads anything.
+- It never captures Vela's own windows, password managers, private browsing windows or windows that ask not to be
+  captured. A minimized window, or an app running as administrator, is said plainly.
+- Turn it off in Settings → AI → Use Screen Awareness. Its hotkey is there too.
+
+Screen Awareness is part of Vela Pro, free to try during the beta.
 
 ## Extensions
 

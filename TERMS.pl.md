@@ -160,8 +160,10 @@ udostępnia swoje usługi.
 
 ### Jak to działa
 
-Vela AI to jedyne rozwiązanie oparte na AI dostępne w Vela. Twoje zapytania trafiają do naszego serwera, a następnie
-do firmy Anthropic, która obsługuje modele Claude. [Polityka
+Vela AI to usługa AI w Vela. Twoje zapytania do niej trafiają do naszego serwera, a następnie do firmy Anthropic, która
+obsługuje modele Claude. W Vela Pro możesz także korzystać z własnych kluczy API lub modeli lokalnych; te zapytania
+trafiają bezpośrednio do wybranego przez Ciebie dostawcy, a nie do Vela AI, i stosuje się do nich pkt 7 oraz Warunki
+sprzedaży. [Polityka
 prywatności](https://github.com/ravenflake/vela-releases/blob/main/PRIVACY.pl.md) wyjaśnia, jakie dane są przesyłane i
 przechowywane. Możemy zastąpić model nowszym modelem podobnego rodzaju.
 
@@ -235,7 +237,9 @@ inne osoby. Nie tworzymy ich, nie weryfikujemy ani nie kontrolujemy.
 Vela korzysta również z usług innych podmiotów: Anthropic i Cloudflare w przypadku Vela AI, GitHub w przypadku
 aktualizacji, dostawców kursów w przypadku cen walut i kryptowalut oraz stron internetowych, z których rozszerzenia
 wyświetlają obrazy. Odnośniki w Vela otwierają inne strony internetowe. Nie ponosimy odpowiedzialności za te usługi
-ani strony internetowe, ich dostępność ani ich treść.
+ani strony internetowe, ich dostępność ani ich treść. To samo dotyczy dostawców AI, z których korzystasz za pomocą
+własnych kluczy API lub modeli lokalnych (Vela Pro): do tych zapytań stosuje się Twoja umowa z danym dostawcą, jego
+warunki, opłaty i zasady przetwarzania Twoich danych.
 
 ## 8. Twoje dane i kopie zapasowe
 
