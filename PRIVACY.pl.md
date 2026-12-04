@@ -1,6 +1,6 @@
 # Polityka prywatności Vela
 
-**Data wejścia w życie:** 1 grudnia 2026 r.
+**Data wejścia w życie:** 4 grudnia 2026 r.
 **Dotyczy:** Vela dla systemu Windows, usługi Vela AI, z której korzysta aplikacja, oraz naszej strony internetowej
 vela.ferrate.app.
 
@@ -91,7 +91,7 @@ samodzielnie.
 
 | Jakie dane | Odbiorca | Kiedy | Cel i podstawa prawna |
 |---|---|---|---|
-| Zapytania do Vela AI: prompty, załączniki, wyniki działania narzędzi, wyszukiwania w internecie | Nasz serwer, a następnie Anthropic | Gdy korzystasz z funkcji AI | Udzielenie odpowiedzi na Twoje zapytanie (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
+| Zapytania do Vela AI: prompty, załączniki, wyniki działania narzędzi, wyszukiwania w internecie | Nasz serwer, a następnie Anthropic | Gdy korzystasz z funkcji AI oraz w godzinach ustawionych dla zaplanowanego zadania | Udzielenie odpowiedzi na Twoje zapytanie (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
 | W Vela Pro zapytania z Twoim własnym kluczem lub do modelu lokalnego: prompty, załączniki, wyniki działania narzędzi oraz Twój klucz API | Wybrany przez Ciebie dostawca (Anthropic, usługa zgodna z OpenAI lub Ollama na Twoim komputerze albo w Twojej sieci), bezpośrednio; nigdy nasz serwer | Gdy korzystasz z jego modelu, zapisujesz lub sprawdzasz jego klucz albo pobierasz listę jego modeli | Przetwarzanie przez Twojego dostawcę na podstawie Twojej umowy z nim; my nie otrzymujemy żadnych z tych danych |
 | W funkcji Screen Awareness: zrzut ekranu okna, o które pytasz, zaznaczony w nim tekst oraz nazwa aplikacji i tytuł okna | Nasz serwer, a następnie Anthropic (przy Twoim własnym kluczu bezpośrednio ten dostawca, jak w wierszu powyżej) | Tylko gdy użyjesz Ask About the Focused Window, a potem wyślesz wiadomość; nigdy wcześniej | Udzielenie odpowiedzi na Twoje zapytanie (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
 | Identyfikator urządzenia, wersja aplikacji, numer kompilacji systemu Windows | Nasz serwer | Gdy ten komputer po raz pierwszy korzysta z Vela AI lub wyświetla swoje saldo | Przyznanie temu komputerowi własnej puli kredytów (wykonanie umowy, art. 6 ust. 1 lit. b RODO) |
@@ -143,16 +143,24 @@ przesyła odpowiedź z powrotem.
 - dodane przez Ciebie załączniki, takie jak obrazy, pliki i zrzuty ekranu;
 - listę narzędzi, z których AI może korzystać, oraz treści odczytane przez te narzędzia. Po włączeniu narzędzi AI albo
   wybraniu narzędzi za pomocą „@” dla danego zapytania AI może odczytywać dane bez pytania za każdym razem: może
-  przeszukiwać historię schowka (gdy funkcja Clipboard History jest włączona), wyszukiwać pliki po nazwie i odczytywać
-  pliki tekstowe w Twoim folderze użytkownika, przeszukiwać Twoje fragmenty tekstu i szybkie odnośniki, pobierać listę
-  tytułów otwartych okien, wykonywać obliczenia oraz sprawdzać datę i godzinę. Narzędzia, które coś zmieniają, np.
-  tworzą notatkę, kopiują lub otwierają odnośnik, przed wykonaniem czynności proszą Cię o potwierdzenie; tak samo
-  narzędzia serwerów MCP, chyba że serwer oznacza je jako tylko do odczytu lub wybrano dla nich opcję Always Allow
-  (Zawsze zezwalaj);
+  przeszukiwać historię schowka (gdy funkcja Clipboard History jest włączona), wyszukiwać pliki po nazwie, odczytywać
+  pliki tekstowe w Twoim folderze użytkownika i w folderach, w których pozwolisz AI wprowadzać zmiany, wyświetlać
+  zawartość tych folderów, przeszukiwać Twoje fragmenty tekstu i szybkie odnośniki, pobierać listę tytułów otwartych
+  okien, wykonywać obliczenia oraz sprawdzać datę i godzinę. Narzędzia, które coś zmieniają, np. edytują plik w
+  dozwolonym folderze, tworzą notatkę, kopiują, otwierają aplikację lub odnośnik, przed wykonaniem czynności proszą
+  Cię o potwierdzenie, chyba że wybrano dla nich opcję Always Allow (Zawsze zezwalaj); tak samo narzędzia serwerów
+  MCP, chyba że serwer oznacza je jako tylko do odczytu. Same zmiany są wprowadzane na Twoim komputerze; to, co AI
+  zapisuje w pliku, jest częścią jego odpowiedzi;
 - dane zwracane przez skonfigurowane przez Ciebie serwery MCP. Serwery MCP otrzymują to, o co prosi je AI, na zasadach
   określonych w ich własnych warunkach;
 - wyszukiwania w internecie i strony internetowe, o które prosi AI. Wyszukiwania te wykonuje i strony te pobiera
   Anthropic, a nie Twój komputer, więc strony internetowe otrzymują żądania od Anthropic, a nie Twój adres IP.
+
+**Zaplanowane zadania.** Jeśli skonfigurujesz zaplanowane zadanie w Settings → AI → Scheduled Tasks
+(Ustawienia → AI → Zaplanowane zadania), Vela wysyła jego pytanie jako zapytanie do Vela AI w wybranych przez Ciebie godzinach,
+gdy Vela działa, bez pytania Cię za każdym razem. Narzędzia takiego zadania wyłącznie odczytują dane, jak opisano
+powyżej, a z internetu korzystają tylko wtedy, gdy włączysz to dla danego zadania. Odpowiedzi pozostają na Twoim
+komputerze, w AI Chat.
 
 Przesyłaj wyłącznie treści, których przetwarzanie przez Anthropic Ci odpowiada. Zapytanie zawiera dane osobowe
 dotyczące Ciebie lub innych osób tylko wtedy, gdy podasz je w zapytaniu lub znajdują się one w udostępnianych przez

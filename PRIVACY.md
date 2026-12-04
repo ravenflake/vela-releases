@@ -1,6 +1,6 @@
 # Vela Privacy Policy
 
-**Effective date:** 1 December 2026
+**Effective date:** 4 December 2026
 **Applies to:** Vela for Windows, the Vela AI service it uses, and our website vela.ferrate.app.
 
 Polska wersja: [Polityka prywatności](https://github.com/ravenflake/vela-releases/blob/main/PRIVACY.pl.md)
@@ -79,7 +79,7 @@ When you uninstall Vela, you can choose to delete this folder. You can also dele
 
 | What | Sent to | When | Purpose and legal basis |
 |---|---|---|---|
-| Vela AI requests: prompts, attachments, tool results, web searches | Our server, then Anthropic | When you use an AI feature | To answer your request (contract, Art. 6(1)(b) GDPR) |
+| Vela AI requests: prompts, attachments, tool results, web searches | Our server, then Anthropic | When you use an AI feature, and at the times you set for a scheduled task | To answer your request (contract, Art. 6(1)(b) GDPR) |
 | With Vela Pro, requests with your own key or local model: prompts, attachments, tool results, and your API key | The provider you chose (Anthropic, an OpenAI-compatible service, or Ollama on your PC or network), directly; never our server | When you use one of its models, save or check its key, or list its models | Your provider's processing under your agreement with it; we receive none of it |
 | With Screen Awareness: a screenshot of the window you ask about, the text selected in it, and the app's name and window title | Our server, then Anthropic (with your own key, that provider directly, as in the row above) | Only when you use Ask About the Focused Window and then send your message, never before | To answer your request (contract, Art. 6(1)(b)) |
 | Device id, app version, Windows build | Our server | When this PC first uses Vela AI or shows its balance | To give this PC its own credits (contract, Art. 6(1)(b)) |
@@ -128,13 +128,19 @@ Anthropic and streams the answer back.
 - attachments you add, such as images, files and screenshots;
 - the list of tools the AI may use, and what those tools read. Once you turn AI tools on, or pick tools with "@" for
   a request, the AI can read without asking each time: it can search your clipboard history (while Clipboard History
-  is on), find files by name and read text files in your user folder, search your snippets and quicklinks, list the
-  titles of your open windows, calculate, and get the date and time. Tools that change something, such as creating a
-  note, copying or opening a link, ask you first, and so do MCP server tools unless the server marks them as
-  read-only or you chose Always Allow for them;
+  is on), find files by name, read text files in your user folder and in folders you let AI change, list what is in
+  those folders, search your snippets and quicklinks, list the titles of your open windows, calculate, and get the
+  date and time. Tools that change something, such as editing a file in a folder you allowed, creating a note,
+  copying, opening an app or opening a link, ask you first unless you chose Always Allow for them, and so do MCP
+  server tools unless the server marks them as read-only. The changes themselves happen on your PC; what the AI
+  writes into a file is part of its answer;
 - what MCP servers you set up return. MCP servers receive what the AI asks of them, under their own terms;
 - web searches and web pages the AI asks for. Anthropic runs these searches and fetches these pages, not your PC, so
   the websites receive Anthropic's requests, not your IP address.
+
+**Scheduled tasks.** If you set up a scheduled task (Settings → AI → Scheduled Tasks), Vela sends its question as a
+Vela AI request at the times you chose, while Vela runs, without you asking each time. Its tools only read, as
+listed above, and use the web only if you turned that on for the task. The answers stay on your PC, in AI Chat.
 
 Send only what you are comfortable having processed by Anthropic. A request contains personal data about you or
 others only if you or the content you share puts it there.
