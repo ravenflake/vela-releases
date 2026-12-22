@@ -1,6 +1,6 @@
 # Vela Terms of Use
 
-**Effective date:** 21 December 2026
+**Effective date:** 22 December 2026
 **Applies to:** Vela for Windows, the Vela AI service it uses, and Vela's free plan. Vela Pro is also governed by its
 [Terms of Sale](https://github.com/ravenflake/vela-releases/blob/main/TERMS-OF-SALE.md).
 
@@ -10,7 +10,7 @@ Polska wersja: [Regulamin](https://github.com/ravenflake/vela-releases/blob/main
 
 - Vela is free. Its free plan includes Vela AI on Claude Haiku with a weekly allowance of credits. Vela Pro, a paid
   subscription, adds more under its own Terms of Sale.
-- Until the beta ends on 21 December 2026, every PC can try the Pro features free, with 100 credits a week.
+- Until the beta ends on 1 February 2027, every PC can try the Pro features free, with 100 credits a week.
 - Credits have no cash value, can't be transferred and expire at the end of each week.
 - AI answers can be wrong. Check them before you rely on them, and follow Anthropic's Usage Policy.
 - Extensions, MCP servers and scripts are yours to choose and run at your own risk. Keep your own backups.
@@ -75,7 +75,7 @@ its credits, Vela stores a device token on your PC, as the Privacy Policy explai
 Vela 0.9 is a pre-release version, made available before version 1.0. It may contain errors, and it may lose or
 damage data.
 
-**The beta.** Until 21 December 2026, 00:00 UTC, every PC can try the features marked PRO free of charge, with 100
+**The beta.** Until 1 February 2027, 00:00 UTC, every PC can try the features marked PRO free of charge, with 100
 Vela AI credits a week. Vela Pro isn't for sale during the beta.
 After the beta, Vela stays free: everything that runs on your PC, and Vela AI on Claude Haiku with a smaller weekly
 allowance. Its other models, AI tools, web access, MCP servers and a larger allowance come with Vela Pro, a paid plan

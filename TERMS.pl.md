@@ -1,6 +1,6 @@
 # Regulamin Vela
 
-**Data wejścia w życie:** 21 grudnia 2026 r.
+**Data wejścia w życie:** 22 grudnia 2026 r.
 **Dotyczy:** Vela dla systemu Windows, usługi Vela AI, z której korzysta aplikacja, oraz bezpłatnego planu Vela. Vela
 Pro podlega również [Warunkom sprzedaży](https://github.com/ravenflake/vela-releases/blob/main/TERMS-OF-SALE.pl.md).
 
@@ -10,7 +10,7 @@ English version: [Terms of Use](https://github.com/ravenflake/vela-releases/blob
 
 - Vela jest bezpłatna. Bezpłatny plan obejmuje Vela AI z modelem Claude Haiku i tygodniową pulą kredytów. Vela Pro,
   płatna subskrypcja, daje więcej na podstawie odrębnych Warunków sprzedaży.
-- Do końca okresu beta, czyli do 21 grudnia 2026 r., każdy komputer może bezpłatnie wypróbować funkcje Pro, ze 100
+- Do końca okresu beta, czyli do 1 lutego 2027 r., każdy komputer może bezpłatnie wypróbować funkcje Pro, ze 100
   kredytami tygodniowo.
 - Kredyty nie mają wartości pieniężnej, nie można ich przenosić i wygasają z końcem każdego tygodnia.
 - Odpowiedzi AI mogą być błędne. Sprawdzaj je, zanim się na nich oprzesz, i przestrzegaj Usage Policy (zasad
@@ -86,7 +86,7 @@ urządzenia, zgodnie z wyjaśnieniem zawartym w Polityce prywatności.
 Vela 0.9 jest wersją przedpremierową, udostępnioną przed wydaniem wersji 1.0. Może zawierać błędy i może spowodować
 utratę lub uszkodzenie danych.
 
-**Okres beta.** Do 21 grudnia 2026 r., godz. 00:00 UTC, każdy komputer może bezpłatnie wypróbować funkcje oznaczone
+**Okres beta.** Do 1 lutego 2027 r., godz. 00:00 UTC, każdy komputer może bezpłatnie wypróbować funkcje oznaczone
 jako PRO, ze 100 kredytami Vela AI tygodniowo. Vela Pro nie jest sprzedawana w okresie beta.
 Po zakończeniu okresu beta Vela pozostaje bezpłatna: wszystko, co działa na Twoim komputerze, oraz Vela AI w modelu
 Claude Haiku z mniejszą tygodniową pulą kredytów. Pozostałe modele, narzędzia AI, dostęp do internetu, serwery MCP i
